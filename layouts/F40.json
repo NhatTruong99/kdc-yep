@@ -1,0 +1,35 @@
+{
+  "board": 6,
+  "panel": 4,
+  "start": 226,
+  "end": 231,
+  "action": "Thầy cô và học sinh vẫy tay tạm biệt trước cổng trường.",
+  "speaker": "Học sinh",
+  "subtitle": "Tạm biệt thầy cô ạ! Hẹn gặp lại các em!",
+  "voiceStart": 226.45,
+  "voiceEnd": 229.85,
+  "id": "F40",
+  "layers": [],
+  "frame": "F40.webp",
+  "renderer": "farewell",
+  "assets": [
+    "art/bye.webp",
+    "background/school.webp",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "vehicles/bike1.png",
+    "vehicles/bike2.png"
+  ],
+  "conversation": [
+    {
+      "start": 226,
+      "end": 227.7,
+      "text": "Tạm biệt thầy cô ạ!"
+    },
+    {
+      "start": 227.7,
+      "end": 229.85,
+      "text": "Hẹn gặp lại các em!"
+    }
+  ]
+}

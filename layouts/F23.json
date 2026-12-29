@@ -1,0 +1,55 @@
+{
+  "board": 3,
+  "panel": 6,
+  "start": 123.6,
+  "end": 129.75,
+  "action": "Đào tạo",
+  "speaker": "Đào tạo",
+  "subtitle": "Mình thử đóng vai nhé? Được, tôi sẽ làm học sinh!",
+  "voiceStart": 125.19999999999999,
+  "voiceEnd": 129.59,
+  "id": "F23",
+  "layers": [],
+  "frame": "F23.webp",
+  "conversation": [
+    {
+      "text": "Mình thử đóng vai nhé?",
+      "start": 125.19999999999999,
+      "end": 127.38999999999999
+    },
+    {
+      "text": "Được, tôi sẽ làm học sinh!",
+      "start": 127.39999999999999,
+      "end": 129.59
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

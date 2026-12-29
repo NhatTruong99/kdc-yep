@@ -1,0 +1,144 @@
+{
+  "board": 4,
+  "panel": 5,
+  "start": 153,
+  "end": 158,
+  "action": "Ba bạn đi sang trái lên xe khách đón tại mép đường.",
+  "speaker": "KDI",
+  "subtitle": "Xong chuyến tham quan, tới giờ mình đi Kick-off rồi!",
+  "voiceStart": 153.35,
+  "voiceEnd": 157.15,
+  "id": "F28",
+  "layers": [
+    {
+      "id": "hq-0",
+      "src": "background/hq.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 878,
+      "y": 843,
+      "width": 132,
+      "height": 20,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-2",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 2,
+      "x": 877,
+      "y": 633,
+      "width": 134,
+      "height": 220,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1047,
+      "y": 843,
+      "width": 132,
+      "height": 20,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-4",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 4,
+      "x": 1040,
+      "y": 633,
+      "width": 147,
+      "height": 220,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 1216,
+      "y": 843,
+      "width": 132,
+      "height": 20,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-6",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 6,
+      "x": 1214,
+      "y": 633,
+      "width": 136,
+      "height": 220,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "shadow-7",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 7,
+      "x": -1126,
+      "y": 885,
+      "width": 1450,
+      "height": 218,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bus-8",
+      "src": "vehicles/bus.png",
+      "group": "vehicles",
+      "z": 8,
+      "x": -1126,
+      "y": 572,
+      "width": 1450,
+      "height": 422,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F28.webp"
+}

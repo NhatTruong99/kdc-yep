@@ -1,0 +1,57 @@
+{
+  "board": 0,
+  "panel": 4,
+  "start": 20,
+  "end": 25,
+  "action": "Zoom vào ảnh nam KDI bên trái và nữ KDC bên phải.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F04",
+  "layers": [
+    {
+      "id": "portrait-0",
+      "src": "background/portrait.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-hand-1",
+      "src": "characters/kdi-hand.png",
+      "group": "characters",
+      "z": 1,
+      "x": 20,
+      "y": 229,
+      "width": 912,
+      "height": 861,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-hand-2",
+      "src": "characters/kdc-hand.png",
+      "group": "characters",
+      "z": 2,
+      "x": 1003,
+      "y": 229,
+      "width": 939,
+      "height": 861,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F04.webp"
+}

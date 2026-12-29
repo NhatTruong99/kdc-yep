@@ -1,0 +1,539 @@
+{
+  "board": 0,
+  "panel": 3,
+  "start": 14,
+  "end": 20,
+  "action": "Ảnh bay từ nhiều độ sâu rồi ghép thành tường ảnh.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F03",
+  "layers": [
+    {
+      "id": "gallery-0",
+      "src": "background/gallery.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "card-1",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 1,
+      "x": 46,
+      "y": 21,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-1"
+    },
+    {
+      "id": "event-2",
+      "src": "background/event.webp",
+      "group": "background",
+      "z": 2,
+      "x": 55,
+      "y": 30,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-1"
+    },
+    {
+      "id": "card-3",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 3,
+      "x": 556,
+      "y": 21,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-3"
+    },
+    {
+      "id": "beach-4",
+      "src": "background/beach.webp",
+      "group": "background",
+      "z": 4,
+      "x": 565,
+      "y": 30,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-3"
+    },
+    {
+      "id": "card-5",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 5,
+      "x": 1066,
+      "y": 21,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-5"
+    },
+    {
+      "id": "final-6",
+      "src": "background/final.webp",
+      "group": "background",
+      "z": 6,
+      "x": 1075,
+      "y": 30,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-5"
+    },
+    {
+      "id": "card-7",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 7,
+      "x": 1576,
+      "y": 21,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-7"
+    },
+    {
+      "id": "portrait-8",
+      "src": "background/portrait.webp",
+      "group": "background",
+      "z": 8,
+      "x": 1585,
+      "y": 30,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-7"
+    },
+    {
+      "id": "card-9",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 9,
+      "x": 46,
+      "y": 281,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-9"
+    },
+    {
+      "id": "lab-10",
+      "src": "background/lab.webp",
+      "group": "background",
+      "z": 10,
+      "x": 55,
+      "y": 290,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-9"
+    },
+    {
+      "id": "card-11",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 11,
+      "x": 556,
+      "y": 281,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-11"
+    },
+    {
+      "id": "rooms-12",
+      "src": "background/rooms.webp",
+      "group": "background",
+      "z": 12,
+      "x": 565,
+      "y": 290,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-11"
+    },
+    {
+      "id": "card-13",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 13,
+      "x": 1066,
+      "y": 281,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-13"
+    },
+    {
+      "id": "class-14",
+      "src": "background/class.webp",
+      "group": "background",
+      "z": 14,
+      "x": 1075,
+      "y": 290,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-13"
+    },
+    {
+      "id": "card-15",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 15,
+      "x": 1576,
+      "y": 281,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-15"
+    },
+    {
+      "id": "hotram-16",
+      "src": "background/hotram.webp",
+      "group": "background",
+      "z": 16,
+      "x": 1585,
+      "y": 290,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-15"
+    },
+    {
+      "id": "card-17",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 17,
+      "x": 46,
+      "y": 541,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-17"
+    },
+    {
+      "id": "river-18",
+      "src": "background/river.webp",
+      "group": "background",
+      "z": 18,
+      "x": 55,
+      "y": 550,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-17"
+    },
+    {
+      "id": "card-19",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 19,
+      "x": 556,
+      "y": 541,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-19"
+    },
+    {
+      "id": "resort-20",
+      "src": "background/resort.webp",
+      "group": "background",
+      "z": 20,
+      "x": 565,
+      "y": 550,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-19"
+    },
+    {
+      "id": "card-21",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 21,
+      "x": 1066,
+      "y": 541,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-21"
+    },
+    {
+      "id": "lobby-22",
+      "src": "background/lobby.webp",
+      "group": "background",
+      "z": 22,
+      "x": 1075,
+      "y": 550,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-21"
+    },
+    {
+      "id": "card-23",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 23,
+      "x": 1576,
+      "y": 541,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-23"
+    },
+    {
+      "id": "stage-24",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 24,
+      "x": 1585,
+      "y": 550,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-23"
+    },
+    {
+      "id": "card-25",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 25,
+      "x": 46,
+      "y": 801,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-25"
+    },
+    {
+      "id": "bridge-26",
+      "src": "background/bridge.webp",
+      "group": "background",
+      "z": 26,
+      "x": 55,
+      "y": 810,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-25"
+    },
+    {
+      "id": "card-27",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 27,
+      "x": 556,
+      "y": 801,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-27"
+    },
+    {
+      "id": "sky-28",
+      "src": "background/sky.webp",
+      "group": "background",
+      "z": 28,
+      "x": 565,
+      "y": 810,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-27"
+    },
+    {
+      "id": "card-29",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 29,
+      "x": 1066,
+      "y": 801,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-29"
+    },
+    {
+      "id": "school-30",
+      "src": "background/school.webp",
+      "group": "background",
+      "z": 30,
+      "x": 1075,
+      "y": 810,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-29"
+    },
+    {
+      "id": "card-31",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 31,
+      "x": 1576,
+      "y": 801,
+      "width": 301,
+      "height": 179,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-31"
+    },
+    {
+      "id": "it-32",
+      "src": "background/it.webp",
+      "group": "background",
+      "z": 32,
+      "x": 1585,
+      "y": 810,
+      "width": 282,
+      "height": 159,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-31"
+    },
+    {
+      "id": "card-33",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 33,
+      "x": 440,
+      "y": 240,
+      "width": 1040,
+      "height": 618,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-33"
+    },
+    {
+      "id": "pair-34",
+      "src": "media/pair.webp",
+      "group": "media",
+      "z": 34,
+      "x": 473,
+      "y": 272,
+      "width": 974,
+      "height": 548,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-33"
+    }
+  ],
+  "frame": "F03.webp"
+}

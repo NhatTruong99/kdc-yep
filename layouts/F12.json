@@ -1,0 +1,31 @@
+{
+  "board": 2,
+  "panel": 1,
+  "start": 60,
+  "end": 68,
+  "action": "Kỷ niệm hiện qua cửa sổ bên phải.",
+  "speaker": "KDC",
+  "subtitle": "Còn nhớ trò tiếp sức trên biển không?",
+  "voiceStart": 61.4,
+  "voiceEnd": 65.5,
+  "id": "F12",
+  "layers": [],
+  "frame": "F12.webp",
+  "renderer": "coach",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

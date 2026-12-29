@@ -1,0 +1,57 @@
+{
+  "board": 0,
+  "panel": 5,
+  "start": 25,
+  "end": 30,
+  "action": "Giữ tư thế, chuyển ảnh sang tranh hoạt hình rồi bắt đầu cử động.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F05",
+  "layers": [
+    {
+      "id": "sky-0",
+      "src": "background/sky.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-palm-1",
+      "src": "characters/kdi-palm.png",
+      "group": "characters",
+      "z": 1,
+      "x": 259,
+      "y": 230,
+      "width": 682,
+      "height": 884,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-palm-2",
+      "src": "characters/kdc-palm.png",
+      "group": "characters",
+      "z": 2,
+      "x": 1020,
+      "y": 230,
+      "width": 814,
+      "height": 884,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F05.webp"
+}

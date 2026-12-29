@@ -1,0 +1,172 @@
+{
+  "board": 7,
+  "panel": 6,
+  "start": 288,
+  "end": 300,
+  "action": "Ba người hội ngộ, lùi ra tập thể, ảnh ghép chữ NEW YEAR – NEW WE – WE ARE ONE",
+  "speaker": "Cả ba",
+  "subtitle": "New year. New we. We are one!",
+  "voiceStart": 288.35,
+  "voiceEnd": 291.2,
+  "id": "F48",
+  "layers": [
+    {
+      "id": "final-0",
+      "src": "background/final.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "team-1",
+      "src": "characters/team.png",
+      "group": "characters",
+      "z": 1,
+      "x": 7,
+      "y": 869,
+      "width": 641,
+      "height": 122,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "team-2",
+      "src": "characters/team.png",
+      "group": "characters",
+      "z": 2,
+      "x": 1276,
+      "y": 869,
+      "width": 641,
+      "height": 122,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 702,
+      "y": 988,
+      "width": 186,
+      "height": 28,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-wave-4",
+      "src": "characters/kdi-wave.png",
+      "group": "characters",
+      "z": 4,
+      "x": 719,
+      "y": 692,
+      "width": 152,
+      "height": 310,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 867,
+      "y": 988,
+      "width": 186,
+      "height": 28,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-wave-6",
+      "src": "characters/kdc-wave.png",
+      "group": "characters",
+      "z": 6,
+      "x": 871,
+      "y": 692,
+      "width": 178,
+      "height": 310,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-7",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 7,
+      "x": 1032,
+      "y": 988,
+      "width": 186,
+      "height": 28,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-wave-8",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 8,
+      "x": 1047,
+      "y": 692,
+      "width": 157,
+      "height": 310,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "end-9",
+      "src": "ui/end.png",
+      "group": "ui",
+      "z": 9,
+      "x": 295,
+      "y": 95,
+      "width": 1330,
+      "height": 223,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "confetti-10",
+      "src": "fx/confetti.png",
+      "group": "fx",
+      "z": 10,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F48.webp"
+}

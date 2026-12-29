@@ -1,0 +1,156 @@
+{
+  "board": 5,
+  "panel": 4,
+  "start": 175,
+  "end": 187,
+  "action": "Anh Thành trình bày tăng trưởng, doanh thu, kế hoạch. Thay bằng slide và phát biểu duyệt sau",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F33",
+  "layers": [
+    {
+      "id": "stage-0",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "beam-1",
+      "src": "fx/beam.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "chart-2",
+      "src": "ui/chart.png",
+      "group": "ui",
+      "z": 2,
+      "x": 592,
+      "y": 181,
+      "width": 714,
+      "height": 441,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1416,
+      "y": 800,
+      "width": 164,
+      "height": 25,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "presenter-4",
+      "src": "characters/presenter.png",
+      "group": "characters",
+      "z": 4,
+      "x": 1418,
+      "y": 539,
+      "width": 161,
+      "height": 274,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "audience-5",
+      "src": "characters/audience.png",
+      "group": "characters",
+      "z": 5,
+      "x": 0,
+      "y": 824,
+      "width": 1920,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-back-6",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 6,
+      "x": 681,
+      "y": 799,
+      "width": 225,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-back-7",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 7,
+      "x": 823,
+      "y": 799,
+      "width": 275,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-back-8",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 8,
+      "x": 1014,
+      "y": 799,
+      "width": 227,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rail-9",
+      "src": "vehicles/rail.png",
+      "group": "vehicles",
+      "z": 9,
+      "x": 0,
+      "y": 1039,
+      "width": 1920,
+      "height": 208,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F33.webp"
+}

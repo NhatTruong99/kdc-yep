@@ -1,0 +1,31 @@
+{
+  "board": 1,
+  "panel": 4,
+  "start": 50,
+  "end": 54,
+  "action": "Đón cả ba sát lề. Xe khách rời khung sang trái.",
+  "speaker": "KDI",
+  "subtitle": "Đủ ba rồi. Đi Hồ Tràm thôi!",
+  "voiceStart": 50.35,
+  "voiceEnd": 53.2,
+  "id": "F10",
+  "layers": [],
+  "frame": "F10.webp",
+  "renderer": "coach",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

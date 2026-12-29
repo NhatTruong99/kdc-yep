@@ -1,0 +1,86 @@
+{
+  "board": 6,
+  "panel": 1,
+  "start": 204,
+  "end": 212,
+  "action": "Lớp Công dân số, chiếu ảnh nhóm",
+  "speaker": "KDC",
+  "subtitle": "Cô có một tấm ảnh cả lớp rất đẹp. Cô đăng lên mạng ngay được không?",
+  "voiceStart": 204.35,
+  "voiceEnd": 210.04,
+  "id": "F37",
+  "layers": [
+    {
+      "id": "class-0",
+      "src": "background/class.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 641,
+      "y": 856,
+      "width": 256,
+      "height": 38,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-2",
+      "src": "characters/kdc.png",
+      "group": "characters",
+      "z": 2,
+      "x": 662,
+      "y": 449,
+      "width": 214,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "lesson-3",
+      "src": "ui/lesson.png",
+      "group": "ui",
+      "z": 3,
+      "x": 1008,
+      "y": 193,
+      "width": 636,
+      "height": 377,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pupils-4",
+      "src": "characters/pupils.png",
+      "group": "characters",
+      "z": 4,
+      "x": 60,
+      "y": 742,
+      "width": 1800,
+      "height": 375,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F37.webp"
+}

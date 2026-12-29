@@ -1,0 +1,31 @@
+{
+  "board": 2,
+  "panel": 4,
+  "start": 80,
+  "end": 84,
+  "action": "Nhìn qua cửa sổ thấy KDI Holdings.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F15",
+  "layers": [],
+  "frame": "F15.webp",
+  "renderer": "coach",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

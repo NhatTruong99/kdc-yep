@@ -1,0 +1,85 @@
+{
+  "board": 6,
+  "panel": 6,
+  "start": 238,
+  "end": 246,
+  "action": "Trượt ngã nhẹ, giúp nhau đứng dậy, kiểm tra xe",
+  "speaker": "KDC",
+  "subtitle": "Mình ổn rồi. Đi chậm lại, cùng nhau nhé.",
+  "voiceStart": 238.35,
+  "voiceEnd": 241.84,
+  "id": "F42",
+  "layers": [
+    {
+      "id": "river-0",
+      "src": "background/river.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bike2-1",
+      "src": "vehicles/bike2.png",
+      "group": "vehicles",
+      "z": 1,
+      "x": 1274,
+      "y": 666,
+      "width": 417,
+      "height": 300,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "sit-2",
+      "src": "characters/sit.png",
+      "group": "characters",
+      "z": 2,
+      "x": 860,
+      "y": 636,
+      "width": 381,
+      "height": 340,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "help-3",
+      "src": "characters/help.png",
+      "group": "characters",
+      "z": 3,
+      "x": 596,
+      "y": 630,
+      "width": 316,
+      "height": 352,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rain-4",
+      "src": "fx/rain.png",
+      "group": "fx",
+      "z": 4,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F42.webp"
+}

@@ -1,0 +1,86 @@
+{
+  "board": 6,
+  "panel": 5,
+  "start": 231,
+  "end": 238,
+  "action": "Góc lái xe, mưa, dừng theo hiệu lệnh rồi đi tiếp",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F41",
+  "layers": [
+    {
+      "id": "street-0",
+      "src": "background/street.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 793,
+      "y": 742,
+      "width": 230,
+      "height": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "police-2",
+      "src": "characters/police.png",
+      "group": "characters",
+      "z": 2,
+      "x": 801,
+      "y": 376,
+      "width": 214,
+      "height": 383,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "rain-3",
+      "src": "fx/rain.png",
+      "group": "fx",
+      "z": 3,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "handle-4",
+      "src": "vehicles/handle.png",
+      "group": "vehicles",
+      "z": 4,
+      "x": 155,
+      "y": 677,
+      "width": 1610,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F41.webp"
+}

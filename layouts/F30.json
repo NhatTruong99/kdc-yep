@@ -1,0 +1,113 @@
+{
+  "board": 5,
+  "panel": 1,
+  "start": 162,
+  "end": 165,
+  "action": "Lùi về sau lưng ba bạn, giữ toàn sân khấu.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F30",
+  "layers": [
+    {
+      "id": "stage-0",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "beam-1",
+      "src": "fx/beam.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "audience-2",
+      "src": "characters/audience.png",
+      "group": "characters",
+      "z": 2,
+      "x": 0,
+      "y": 824,
+      "width": 1920,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-back-3",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 3,
+      "x": 681,
+      "y": 799,
+      "width": 225,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-back-4",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 4,
+      "x": 823,
+      "y": 799,
+      "width": 275,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-back-5",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 5,
+      "x": 1014,
+      "y": 799,
+      "width": 227,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rail-6",
+      "src": "vehicles/rail.png",
+      "group": "vehicles",
+      "z": 6,
+      "x": 0,
+      "y": 1039,
+      "width": 1920,
+      "height": 208,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F30.webp"
+}

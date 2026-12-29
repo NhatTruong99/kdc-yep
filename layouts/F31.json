@@ -1,0 +1,490 @@
+{
+  "board": 5,
+  "panel": 2,
+  "start": 165,
+  "end": 169,
+  "action": "Máy đặt sau ba nhân vật chính ngồi trong khán phòng. 12 đồng nghiệp thuộc KDI, KDC và STEM Town lần lượt lên sân khấu.",
+  "speaker": "MC",
+  "subtitle": "Xin mời các đồng nghiệp được vinh danh hôm nay bước lên sân khấu!",
+  "voiceStart": 165.35,
+  "voiceEnd": 168.65,
+  "id": "F31",
+  "layers": [
+    {
+      "id": "stage-0",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "beam-1",
+      "src": "fx/beam.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-2",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 2,
+      "x": 91,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-3",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 3,
+      "x": 90,
+      "y": 629,
+      "width": 104,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-4",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 4,
+      "x": 209,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-5",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 5,
+      "x": 208,
+      "y": 629,
+      "width": 104,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-6",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 6,
+      "x": 327,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-7",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 7,
+      "x": 326,
+      "y": 629,
+      "width": 104,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-8",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 8,
+      "x": 445,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-9",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 9,
+      "x": 444,
+      "y": 629,
+      "width": 104,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-10",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 10,
+      "x": 563,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-11",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 11,
+      "x": 557,
+      "y": 629,
+      "width": 114,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-12",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 12,
+      "x": 681,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-13",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 13,
+      "x": 675,
+      "y": 629,
+      "width": 114,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-14",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 14,
+      "x": 799,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-15",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 15,
+      "x": 793,
+      "y": 629,
+      "width": 114,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-16",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 16,
+      "x": 917,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-17",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 17,
+      "x": 911,
+      "y": 629,
+      "width": 114,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-18",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 18,
+      "x": 1035,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-19",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 19,
+      "x": 1033,
+      "y": 629,
+      "width": 106,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-20",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 20,
+      "x": 1153,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-21",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 21,
+      "x": 1151,
+      "y": 629,
+      "width": 106,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-22",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 22,
+      "x": 1271,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-23",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 23,
+      "x": 1269,
+      "y": 629,
+      "width": 106,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-24",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 24,
+      "x": 1389,
+      "y": 793,
+      "width": 103,
+      "height": 15,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-25",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 25,
+      "x": 1387,
+      "y": 629,
+      "width": 106,
+      "height": 171,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-26",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 26,
+      "x": 1653,
+      "y": 787,
+      "width": 118,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "presenter-27",
+      "src": "characters/presenter.png",
+      "group": "characters",
+      "z": 27,
+      "x": 1655,
+      "y": 600,
+      "width": 115,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "audience-28",
+      "src": "characters/audience.png",
+      "group": "characters",
+      "z": 28,
+      "x": 0,
+      "y": 824,
+      "width": 1920,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-back-29",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 29,
+      "x": 681,
+      "y": 799,
+      "width": 225,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-back-30",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 30,
+      "x": 823,
+      "y": 799,
+      "width": 275,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-back-31",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 31,
+      "x": 1014,
+      "y": 799,
+      "width": 227,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rail-32",
+      "src": "vehicles/rail.png",
+      "group": "vehicles",
+      "z": 32,
+      "x": 0,
+      "y": 1039,
+      "width": 1920,
+      "height": 208,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F31.webp"
+}

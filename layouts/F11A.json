@@ -1,0 +1,28 @@
+{
+  "id": "F11A",
+  "board": 1,
+  "panel": 6,
+  "start": 56.4,
+  "end": 60,
+  "action": "Tiến qua cổng Resort Emerald Hồ Tràm rồi quay sang phải.",
+  "layers": [],
+  "subtitle": "",
+  "renderer": "coach",
+  "frame": "F11A.webp",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

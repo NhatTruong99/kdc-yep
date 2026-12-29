@@ -1,0 +1,116 @@
+{
+  "board": 5,
+  "panel": 6,
+  "start": 192,
+  "end": 198,
+  "action": "Lùi máy ra trước Thông tấn xã. STEM Town lên xe khách 45 chỗ và vẫy tay qua cửa kính. Xe khách rời khung sang trái trước. KDI và KDC đội mũ, mỗi người lên một xe máy riêng.",
+  "speaker": "STEM Town",
+  "subtitle": "Hẹn gặp lại hai bạn nhé!",
+  "voiceStart": 192.35,
+  "voiceEnd": 194.89,
+  "id": "F35",
+  "layers": [
+    {
+      "id": "press-0",
+      "src": "background/press.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": -240,
+      "y": 900,
+      "width": 1280,
+      "height": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bus-2",
+      "src": "vehicles/bus.png",
+      "group": "vehicles",
+      "z": 2,
+      "x": -240,
+      "y": 624,
+      "width": 1280,
+      "height": 372,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-wave-3",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 3,
+      "x": 497,
+      "y": 686,
+      "width": 119,
+      "height": 234,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "cropBottom": 139
+    },
+    {
+      "id": "glass-seat-4",
+      "src": "vehicles/glass-seat.png",
+      "group": "vehicles",
+      "z": 4,
+      "x": 455,
+      "y": 776,
+      "width": 195,
+      "height": 10,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-scooter-5",
+      "src": "vehicles/kdi-scooter.png",
+      "group": "vehicles",
+      "z": 5,
+      "x": 1120,
+      "y": 694,
+      "width": 322,
+      "height": 315,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "kdc-scooter-6",
+      "src": "vehicles/kdc-scooter.png",
+      "group": "vehicles",
+      "z": 6,
+      "x": 1502,
+      "y": 694,
+      "width": 324,
+      "height": 315,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    }
+  ],
+  "frame": "F35.webp"
+}

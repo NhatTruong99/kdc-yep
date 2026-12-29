@@ -1,0 +1,71 @@
+{
+  "board": 1,
+  "panel": 2,
+  "start": 40,
+  "end": 45,
+  "action": "Ảnh bay lên, hai nhân vật rơi xuống trước tòa nhà.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F08",
+  "layers": [
+    {
+      "id": "tower-0",
+      "src": "background/tower.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "speed-1",
+      "src": "fx/speed.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-fall-2",
+      "src": "characters/kdi-fall.png",
+      "group": "characters",
+      "z": 2,
+      "x": 762,
+      "y": 272,
+      "width": 270,
+      "height": 315,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-fall-3",
+      "src": "characters/kdc-fall.png",
+      "group": "characters",
+      "z": 3,
+      "x": 1195,
+      "y": 373,
+      "width": 271,
+      "height": 315,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F08.webp"
+}

@@ -1,0 +1,55 @@
+{
+  "board": 4,
+  "panel": 2,
+  "start": 135.9,
+  "end": 142.05,
+  "action": "Tài chính – Kế toán",
+  "speaker": "Tài chính – Kế toán",
+  "subtitle": "Chi phí đã được duyệt chưa? Xong rồi, triển khai thôi!",
+  "voiceStart": 137.5,
+  "voiceEnd": 141.89,
+  "id": "F25",
+  "layers": [],
+  "frame": "F25.webp",
+  "conversation": [
+    {
+      "text": "Chi phí đã được duyệt chưa?",
+      "start": 137.5,
+      "end": 139.69
+    },
+    {
+      "text": "Xong rồi, triển khai thôi!",
+      "start": 139.7,
+      "end": 141.89
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

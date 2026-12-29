@@ -1,0 +1,242 @@
+{
+  "board": 7,
+  "panel": 5,
+  "start": 279,
+  "end": 288,
+  "action": "Ánh sáng từ viên Đồng hành hiện thành hình STEM Town bên cạnh hai bạn. Sáu viên vào sáu vị trí, cửa mở tràn sáng",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F47",
+  "layers": [
+    {
+      "id": "gate-0",
+      "src": "background/gate.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "light-1",
+      "src": "fx/light.png",
+      "group": "fx",
+      "z": 1,
+      "x": 550,
+      "y": 80,
+      "width": 820,
+      "height": 820,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem5-2",
+      "src": "fx/gem5.png",
+      "group": "fx",
+      "z": 2,
+      "x": 863,
+      "y": 30,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem3-3",
+      "src": "fx/gem3.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1159,
+      "y": 201,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem1-4",
+      "src": "fx/gem1.png",
+      "group": "fx",
+      "z": 4,
+      "x": 1159,
+      "y": 543,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem0-5",
+      "src": "fx/gem0.png",
+      "group": "fx",
+      "z": 5,
+      "x": 863,
+      "y": 714,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem2-6",
+      "src": "fx/gem2.png",
+      "group": "fx",
+      "z": 6,
+      "x": 567,
+      "y": 543,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem4-7",
+      "src": "fx/gem4.png",
+      "group": "fx",
+      "z": 7,
+      "x": 567,
+      "y": 201,
+      "width": 194,
+      "height": 194,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bike1-8",
+      "src": "vehicles/bike1.png",
+      "group": "vehicles",
+      "z": 8,
+      "x": 107,
+      "y": 821,
+      "width": 223,
+      "height": 163,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "bike2-9",
+      "src": "vehicles/bike2.png",
+      "group": "vehicles",
+      "z": 9,
+      "x": 323,
+      "y": 826,
+      "width": 220,
+      "height": 158,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "shadow-10",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 10,
+      "x": 782,
+      "y": 1033,
+      "width": 124,
+      "height": 19,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-back-11",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 11,
+      "x": 809,
+      "y": 836,
+      "width": 71,
+      "height": 207,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-12",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 12,
+      "x": 901,
+      "y": 1033,
+      "width": 124,
+      "height": 19,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-back-13",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 13,
+      "x": 920,
+      "y": 836,
+      "width": 86,
+      "height": 207,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-14",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 14,
+      "x": 1020,
+      "y": 1033,
+      "width": 124,
+      "height": 19,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-back-15",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 15,
+      "x": 1047,
+      "y": 836,
+      "width": 71,
+      "height": 207,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    }
+  ],
+  "frame": "F47.webp"
+}

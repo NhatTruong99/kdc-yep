@@ -1,0 +1,489 @@
+{
+  "board": 5,
+  "panel": 5,
+  "start": 187,
+  "end": 192,
+  "action": "Pháo giấy, vỗ tay, LED chào năm học mới",
+  "speaker": "MC",
+  "subtitle": "Chào mừng năm học mới!",
+  "voiceStart": 187.35,
+  "voiceEnd": 189.57,
+  "id": "F34",
+  "layers": [
+    {
+      "id": "stage-0",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "beam-1",
+      "src": "fx/beam.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "welcome-2",
+      "src": "ui/welcome.png",
+      "group": "ui",
+      "z": 2,
+      "x": 540,
+      "y": 368,
+      "width": 830,
+      "height": 153,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 153,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-wave-4",
+      "src": "characters/kdi-wave.png",
+      "group": "characters",
+      "z": 4,
+      "x": 164,
+      "y": 606,
+      "width": 95,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 283,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-wave-6",
+      "src": "characters/kdi-wave.png",
+      "group": "characters",
+      "z": 6,
+      "x": 294,
+      "y": 606,
+      "width": 95,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-7",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 7,
+      "x": 413,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-wave-8",
+      "src": "characters/kdi-wave.png",
+      "group": "characters",
+      "z": 8,
+      "x": 424,
+      "y": 606,
+      "width": 95,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-9",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 9,
+      "x": 543,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-wave-10",
+      "src": "characters/kdi-wave.png",
+      "group": "characters",
+      "z": 10,
+      "x": 554,
+      "y": 606,
+      "width": 95,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-11",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 11,
+      "x": 673,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-wave-12",
+      "src": "characters/kdc-wave.png",
+      "group": "characters",
+      "z": 12,
+      "x": 675,
+      "y": 606,
+      "width": 112,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-13",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 13,
+      "x": 803,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-wave-14",
+      "src": "characters/kdc-wave.png",
+      "group": "characters",
+      "z": 14,
+      "x": 805,
+      "y": 606,
+      "width": 112,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-15",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 15,
+      "x": 933,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-wave-16",
+      "src": "characters/kdc-wave.png",
+      "group": "characters",
+      "z": 16,
+      "x": 935,
+      "y": 606,
+      "width": 112,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-17",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 17,
+      "x": 1063,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-wave-18",
+      "src": "characters/kdc-wave.png",
+      "group": "characters",
+      "z": 18,
+      "x": 1065,
+      "y": 606,
+      "width": 112,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-19",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 19,
+      "x": 1193,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-wave-20",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 20,
+      "x": 1202,
+      "y": 606,
+      "width": 99,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-21",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 21,
+      "x": 1323,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-wave-22",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 22,
+      "x": 1332,
+      "y": 606,
+      "width": 99,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-23",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 23,
+      "x": 1453,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-wave-24",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 24,
+      "x": 1462,
+      "y": 606,
+      "width": 99,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-25",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 25,
+      "x": 1583,
+      "y": 792,
+      "width": 117,
+      "height": 18,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-wave-26",
+      "src": "characters/stem-wave.png",
+      "group": "characters",
+      "z": 26,
+      "x": 1592,
+      "y": 606,
+      "width": 99,
+      "height": 195,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "audience-27",
+      "src": "characters/audience.png",
+      "group": "characters",
+      "z": 27,
+      "x": 0,
+      "y": 824,
+      "width": 1920,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-back-28",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 28,
+      "x": 681,
+      "y": 799,
+      "width": 225,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-back-29",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 29,
+      "x": 823,
+      "y": 799,
+      "width": 275,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-back-30",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 30,
+      "x": 1014,
+      "y": 799,
+      "width": 227,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rail-31",
+      "src": "vehicles/rail.png",
+      "group": "vehicles",
+      "z": 31,
+      "x": 0,
+      "y": 1039,
+      "width": 1920,
+      "height": 208,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "confetti-32",
+      "src": "fx/confetti.png",
+      "group": "fx",
+      "z": 32,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F34.webp"
+}

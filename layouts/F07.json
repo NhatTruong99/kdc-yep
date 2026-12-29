@@ -1,0 +1,251 @@
+{
+  "board": 1,
+  "panel": 1,
+  "start": 36,
+  "end": 40,
+  "action": "Đập tay, bung ảnh tổng kết 2025–2026",
+  "speaker": "KDC",
+  "subtitle": "Hết năm học rồi! Nhìn lại xem tụi mình đã đi được bao xa này!",
+  "voiceStart": 36.35,
+  "voiceEnd": 39.65,
+  "id": "F07",
+  "layers": [
+    {
+      "id": "sky-0",
+      "src": "background/sky.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "card-1",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 1,
+      "x": 48,
+      "y": 72,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-1"
+    },
+    {
+      "id": "event-2",
+      "src": "background/event.webp",
+      "group": "background",
+      "z": 2,
+      "x": 57,
+      "y": 80,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-1"
+    },
+    {
+      "id": "card-3",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 3,
+      "x": 360,
+      "y": 117,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-3"
+    },
+    {
+      "id": "beach-4",
+      "src": "background/beach.webp",
+      "group": "background",
+      "z": 4,
+      "x": 369,
+      "y": 125,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-3"
+    },
+    {
+      "id": "card-5",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 5,
+      "x": 672,
+      "y": 72,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-5"
+    },
+    {
+      "id": "final-6",
+      "src": "background/final.webp",
+      "group": "background",
+      "z": 6,
+      "x": 681,
+      "y": 80,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-5"
+    },
+    {
+      "id": "card-7",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 7,
+      "x": 984,
+      "y": 117,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-7"
+    },
+    {
+      "id": "portrait-8",
+      "src": "background/portrait.webp",
+      "group": "background",
+      "z": 8,
+      "x": 993,
+      "y": 125,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-7"
+    },
+    {
+      "id": "card-9",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 9,
+      "x": 1296,
+      "y": 72,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-9"
+    },
+    {
+      "id": "lab-10",
+      "src": "background/lab.webp",
+      "group": "background",
+      "z": 10,
+      "x": 1305,
+      "y": 80,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-9"
+    },
+    {
+      "id": "card-11",
+      "src": "props/card.png",
+      "group": "props",
+      "z": 11,
+      "x": 1608,
+      "y": 117,
+      "width": 262,
+      "height": 156,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-11"
+    },
+    {
+      "id": "rooms-12",
+      "src": "background/rooms.webp",
+      "group": "background",
+      "z": 12,
+      "x": 1617,
+      "y": 125,
+      "width": 245,
+      "height": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "parent": "photo-11"
+    },
+    {
+      "id": "kdi-leap-13",
+      "src": "characters/kdi-leap.png",
+      "group": "characters",
+      "z": 13,
+      "x": 582,
+      "y": 370,
+      "width": 416,
+      "height": 519,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-leap-14",
+      "src": "characters/kdc-leap.png",
+      "group": "characters",
+      "z": 14,
+      "x": 928,
+      "y": 370,
+      "width": 404,
+      "height": 519,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "hit-15",
+      "src": "fx/hit.png",
+      "group": "fx",
+      "z": 15,
+      "x": 828,
+      "y": 240,
+      "width": 265,
+      "height": 265,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F07.webp"
+}

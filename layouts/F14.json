@@ -1,0 +1,31 @@
+{
+  "board": 2,
+  "panel": 3,
+  "start": 75,
+  "end": 80,
+  "action": "Quay ra kính lái và qua cổng Đảo Kim Cương.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F14",
+  "layers": [],
+  "frame": "F14.webp",
+  "renderer": "coach",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

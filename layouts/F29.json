@@ -1,0 +1,144 @@
+{
+  "board": 4,
+  "panel": 6,
+  "start": 158,
+  "end": 162,
+  "action": "Đến Thông tấn xã, zoom vào hội trường",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F29",
+  "layers": [
+    {
+      "id": "press-0",
+      "src": "background/press.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 901,
+      "y": 864,
+      "width": 137,
+      "height": 21,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-walk-2",
+      "src": "characters/kdi-walk.png",
+      "group": "characters",
+      "z": 2,
+      "x": 900,
+      "y": 647,
+      "width": 139,
+      "height": 228,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1062,
+      "y": 864,
+      "width": 137,
+      "height": 21,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-walk-4",
+      "src": "characters/kdc-walk.png",
+      "group": "characters",
+      "z": 4,
+      "x": 1054,
+      "y": 647,
+      "width": 152,
+      "height": 228,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 1223,
+      "y": 864,
+      "width": 137,
+      "height": 21,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-walk-6",
+      "src": "characters/stem-walk.png",
+      "group": "characters",
+      "z": 6,
+      "x": 1221,
+      "y": 647,
+      "width": 141,
+      "height": 228,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-7",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 7,
+      "x": -1077,
+      "y": 875,
+      "width": 1460,
+      "height": 219,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bus-8",
+      "src": "vehicles/bus.png",
+      "group": "vehicles",
+      "z": 8,
+      "x": -1077,
+      "y": 559,
+      "width": 1460,
+      "height": 425,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F29.webp"
+}

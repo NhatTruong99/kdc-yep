@@ -1,0 +1,116 @@
+{
+  "board": 1,
+  "panel": 3,
+  "start": 45,
+  "end": 50,
+  "action": "Nam STEM Town chạy tới từ bên trái. Cả ba đứng thẳng cao bằng nhau.",
+  "speaker": "STEM Town",
+  "subtitle": "Khoan, còn mình nữa chứ!",
+  "voiceStart": 45.35,
+  "voiceEnd": 47.58,
+  "id": "F09",
+  "layers": [
+    {
+      "id": "hq-0",
+      "src": "background/hq.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 424,
+      "y": 839,
+      "width": 139,
+      "height": 21,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-run-2",
+      "src": "characters/stem-run.png",
+      "group": "characters",
+      "z": 2,
+      "x": 398,
+      "y": 618,
+      "width": 191,
+      "height": 232,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 948,
+      "y": 839,
+      "width": 144,
+      "height": 22,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-4",
+      "src": "characters/kdi.png",
+      "group": "characters",
+      "z": 4,
+      "x": 977,
+      "y": 610,
+      "width": 86,
+      "height": 240,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 1128,
+      "y": 839,
+      "width": 144,
+      "height": 22,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-6",
+      "src": "characters/kdc.png",
+      "group": "characters",
+      "z": 6,
+      "x": 1140,
+      "y": 610,
+      "width": 121,
+      "height": 240,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    }
+  ],
+  "frame": "F09.webp"
+}

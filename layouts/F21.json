@@ -1,0 +1,55 @@
+{
+  "board": 3,
+  "panel": 4,
+  "start": 111.3,
+  "end": 117.45,
+  "action": "R&D",
+  "speaker": "R&D",
+  "subtitle": "Cho học sinh tự chọn nhé! Rồi hỏi vì sao các em chọn vậy.",
+  "voiceStart": 112.89999999999999,
+  "voiceEnd": 117.28999999999999,
+  "id": "F21",
+  "layers": [],
+  "frame": "F21.webp",
+  "conversation": [
+    {
+      "text": "Cho học sinh tự chọn nhé!",
+      "start": 112.89999999999999,
+      "end": 115.08999999999999
+    },
+    {
+      "text": "Rồi hỏi vì sao các em chọn vậy.",
+      "start": 115.1,
+      "end": 117.28999999999999
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

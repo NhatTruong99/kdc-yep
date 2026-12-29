@@ -1,0 +1,490 @@
+{
+  "board": 5,
+  "panel": 3,
+  "start": 169,
+  "end": 175,
+  "action": "Cả nhóm giơ bằng chụp hình, sau đó rời sân khấu trước khi anh Thành lên.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F32",
+  "layers": [
+    {
+      "id": "stage-0",
+      "src": "background/stage.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "beam-1",
+      "src": "fx/beam.png",
+      "group": "fx",
+      "z": 1,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-2",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 2,
+      "x": 114,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-award-3",
+      "src": "characters/kdi-award.png",
+      "group": "characters",
+      "z": 3,
+      "x": 156,
+      "y": 521,
+      "width": 88,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-4",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 4,
+      "x": 236,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-award-5",
+      "src": "characters/kdi-award.png",
+      "group": "characters",
+      "z": 5,
+      "x": 278,
+      "y": 521,
+      "width": 88,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-6",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 6,
+      "x": 358,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-award-7",
+      "src": "characters/kdi-award.png",
+      "group": "characters",
+      "z": 7,
+      "x": 400,
+      "y": 521,
+      "width": 88,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-8",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 8,
+      "x": 480,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-award-9",
+      "src": "characters/kdi-award.png",
+      "group": "characters",
+      "z": 9,
+      "x": 522,
+      "y": 521,
+      "width": 88,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-10",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 10,
+      "x": 602,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-award-11",
+      "src": "characters/kdc-award.png",
+      "group": "characters",
+      "z": 11,
+      "x": 645,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-12",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 12,
+      "x": 724,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-award-13",
+      "src": "characters/kdc-award.png",
+      "group": "characters",
+      "z": 13,
+      "x": 767,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-14",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 14,
+      "x": 846,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-award-15",
+      "src": "characters/kdc-award.png",
+      "group": "characters",
+      "z": 15,
+      "x": 889,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-16",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 16,
+      "x": 968,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-award-17",
+      "src": "characters/kdc-award.png",
+      "group": "characters",
+      "z": 17,
+      "x": 1011,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-18",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 18,
+      "x": 1090,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-award-19",
+      "src": "characters/stem-award.png",
+      "group": "characters",
+      "z": 19,
+      "x": 1133,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-20",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 20,
+      "x": 1212,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-award-21",
+      "src": "characters/stem-award.png",
+      "group": "characters",
+      "z": 21,
+      "x": 1255,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-22",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 22,
+      "x": 1334,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-award-23",
+      "src": "characters/stem-award.png",
+      "group": "characters",
+      "z": 23,
+      "x": 1377,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-24",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 24,
+      "x": 1456,
+      "y": 797,
+      "width": 173,
+      "height": 26,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-award-25",
+      "src": "characters/stem-award.png",
+      "group": "characters",
+      "z": 25,
+      "x": 1499,
+      "y": 521,
+      "width": 87,
+      "height": 289,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-26",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 26,
+      "x": 1665,
+      "y": 797,
+      "width": 127,
+      "height": 19,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "presenter-27",
+      "src": "characters/presenter.png",
+      "group": "characters",
+      "z": 27,
+      "x": 1666,
+      "y": 594,
+      "width": 124,
+      "height": 212,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": true
+    },
+    {
+      "id": "audience-28",
+      "src": "characters/audience.png",
+      "group": "characters",
+      "z": 28,
+      "x": 0,
+      "y": 824,
+      "width": 1920,
+      "height": 196,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdi-back-29",
+      "src": "characters/kdi-back.png",
+      "group": "characters",
+      "z": 29,
+      "x": 681,
+      "y": 799,
+      "width": 225,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-back-30",
+      "src": "characters/kdc-back.png",
+      "group": "characters",
+      "z": 30,
+      "x": 823,
+      "y": 799,
+      "width": 275,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stem-back-31",
+      "src": "characters/stem-back.png",
+      "group": "characters",
+      "z": 31,
+      "x": 1014,
+      "y": 799,
+      "width": 227,
+      "height": 661,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rail-32",
+      "src": "vehicles/rail.png",
+      "group": "vehicles",
+      "z": 32,
+      "x": 0,
+      "y": 1039,
+      "width": 1920,
+      "height": 208,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F32.webp"
+}

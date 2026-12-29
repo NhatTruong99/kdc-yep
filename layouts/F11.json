@@ -1,0 +1,31 @@
+{
+  "board": 1,
+  "panel": 5,
+  "start": 54,
+  "end": 56.4,
+  "action": "Qua cầu bên sông Sài Gòn.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F11",
+  "layers": [],
+  "frame": "F11.webp",
+  "renderer": "coach",
+  "assets": [
+    "art/bus.webp",
+    "art/cockpit.webp",
+    "art/window.webp",
+    "background/trip.webp",
+    "background/bridge.webp",
+    "background/coast.webp",
+    "background/drive.webp",
+    "background/diamond.webp",
+    "background/beach.webp",
+    "background/hq.webp",
+    "background/resort.webp",
+    "fx/shadow.png",
+    "art/side.png",
+    "background/river.webp"
+  ]
+}

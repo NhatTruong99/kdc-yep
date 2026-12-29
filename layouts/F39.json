@@ -1,0 +1,87 @@
+{
+  "board": 6,
+  "panel": 3,
+  "start": 219,
+  "end": 226,
+  "action": "Phòng BGH, trao đổi kế hoạch",
+  "speaker": "KDC",
+  "subtitle": "Buổi sau, mình cho các em thực hành cách từ chối khi không muốn chia sẻ ảnh nhé.",
+  "voiceStart": 219.35,
+  "voiceEnd": 225.65,
+  "id": "F39",
+  "layers": [
+    {
+      "id": "principalRoom-0",
+      "src": "background/principalRoom.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 400,
+      "y": 882,
+      "width": 276,
+      "height": 41,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-2",
+      "src": "characters/kdc.png",
+      "group": "characters",
+      "z": 2,
+      "x": 423,
+      "y": 442,
+      "width": 231,
+      "height": 460,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1310,
+      "y": 872,
+      "width": 280,
+      "height": 42,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "principal-4",
+      "src": "characters/principal.png",
+      "group": "characters",
+      "z": 4,
+      "x": 1366,
+      "y": 427,
+      "width": 169,
+      "height": 466,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    }
+  ],
+  "frame": "F39.webp"
+}

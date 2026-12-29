@@ -1,0 +1,99 @@
+{
+  "board": 0,
+  "panel": 6,
+  "start": 30,
+  "end": 36,
+  "action": "Nhảy đập tay giữa ký ức, hiện tiêu đề tổng kết 2025–2026 và ba logo đồng hạng.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F06",
+  "layers": [
+    {
+      "id": "sky-0",
+      "src": "background/sky.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "title-1",
+      "src": "ui/title.png",
+      "group": "ui",
+      "z": 1,
+      "x": 160,
+      "y": 51,
+      "width": 1600,
+      "height": 224,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-leap-2",
+      "src": "characters/kdi-leap.png",
+      "group": "characters",
+      "z": 2,
+      "x": 606,
+      "y": 467,
+      "width": 390,
+      "height": 486,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-leap-3",
+      "src": "characters/kdc-leap.png",
+      "group": "characters",
+      "z": 3,
+      "x": 930,
+      "y": 467,
+      "width": 379,
+      "height": 486,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "hit-4",
+      "src": "fx/hit.png",
+      "group": "fx",
+      "z": 4,
+      "x": 836,
+      "y": 345,
+      "width": 248,
+      "height": 248,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "confetti-5",
+      "src": "fx/confetti.png",
+      "group": "fx",
+      "z": 5,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F06.webp"
+}

@@ -1,0 +1,57 @@
+{
+  "board": 5,
+  "panel": 7,
+  "start": 198,
+  "end": 204,
+  "action": "Hai xe máy riêng, camera tiến qua cổng trường",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F36",
+  "layers": [
+    {
+      "id": "school-0",
+      "src": "background/school.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-away-1",
+      "src": "vehicles/kdi-away.png",
+      "group": "vehicles",
+      "z": 1,
+      "x": 759,
+      "y": 706,
+      "width": 139,
+      "height": 287,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-away-2",
+      "src": "vehicles/kdc-away.png",
+      "group": "vehicles",
+      "z": 2,
+      "x": 1000,
+      "y": 706,
+      "width": 140,
+      "height": 287,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F36.webp"
+}

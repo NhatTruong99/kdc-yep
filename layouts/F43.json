@@ -1,0 +1,71 @@
+{
+  "board": 7,
+  "panel": 1,
+  "start": 246,
+  "end": 252,
+  "action": "Hai xe tới HẦM 85 – 86, đèn dẫn đường luôn sáng",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F43",
+  "layers": [
+    {
+      "id": "entrance-0",
+      "src": "background/entrance.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-scooter-1",
+      "src": "vehicles/kdi-scooter.png",
+      "group": "vehicles",
+      "z": 1,
+      "x": 311,
+      "y": 701,
+      "width": 254,
+      "height": 248,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "kdc-scooter-2",
+      "src": "vehicles/kdc-scooter.png",
+      "group": "vehicles",
+      "z": 2,
+      "x": 646,
+      "y": 673,
+      "width": 255,
+      "height": 248,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "rain-3",
+      "src": "fx/rain.png",
+      "group": "fx",
+      "z": 3,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F43.webp"
+}

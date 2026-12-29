@@ -1,0 +1,55 @@
+{
+  "board": 4,
+  "panel": 3,
+  "start": 142.05,
+  "end": 148.2,
+  "action": "STEM Town",
+  "speaker": "STEM Town",
+  "subtitle": "Robot đã đi đúng đường chưa? Đúng rồi, sẵn sàng đón các em!",
+  "voiceStart": 143.65,
+  "voiceEnd": 148.04,
+  "id": "F26",
+  "layers": [],
+  "frame": "F26.webp",
+  "conversation": [
+    {
+      "text": "Robot đã đi đúng đường chưa?",
+      "start": 143.65,
+      "end": 145.84
+    },
+    {
+      "text": "Đúng rồi, sẵn sàng đón các em!",
+      "start": 145.85,
+      "end": 148.04
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

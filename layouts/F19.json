@@ -1,0 +1,55 @@
+{
+  "board": 3,
+  "panel": 2,
+  "start": 99,
+  "end": 105.15,
+  "action": "Sales",
+  "speaker": "Sales",
+  "subtitle": "Nhà trường muốn dạy các em điều gì? Cách chia sẻ ảnh an toàn.",
+  "voiceStart": 100.6,
+  "voiceEnd": 104.99,
+  "id": "F19",
+  "layers": [],
+  "frame": "F19.webp",
+  "conversation": [
+    {
+      "text": "Nhà trường muốn dạy các em điều gì?",
+      "start": 100.6,
+      "end": 102.78999999999999
+    },
+    {
+      "text": "Cách chia sẻ ảnh an toàn.",
+      "start": 102.8,
+      "end": 104.99
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

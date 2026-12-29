@@ -1,0 +1,113 @@
+{
+  "board": 7,
+  "panel": 3,
+  "start": 261,
+  "end": 270,
+  "action": "Tránh đá vụn và nước từ đường ống vỡ bên phải. Đi trái. Nhận Thích ứng và Kiên trì, xe ổn định, xuất hiện lớp bảo vệ",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F45",
+  "layers": [
+    {
+      "id": "dark-0",
+      "src": "background/dark.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "rubble-1",
+      "src": "props/rubble.png",
+      "group": "props",
+      "z": 1,
+      "x": 107,
+      "y": 572,
+      "width": 343,
+      "height": 145,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pipe-2",
+      "src": "props/pipe.png",
+      "group": "props",
+      "z": 2,
+      "x": 1288,
+      "y": 466,
+      "width": 477,
+      "height": 301,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem2-3",
+      "src": "fx/gem2.png",
+      "group": "fx",
+      "z": 3,
+      "x": 189,
+      "y": 386,
+      "width": 316,
+      "height": 316,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem3-4",
+      "src": "fx/gem3.png",
+      "group": "fx",
+      "z": 4,
+      "x": 1130,
+      "y": 371,
+      "width": 292,
+      "height": 292,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "headlight-5",
+      "src": "fx/headlight.png",
+      "group": "fx",
+      "z": 5,
+      "x": 243,
+      "y": 442,
+      "width": 1435,
+      "height": 728,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "handle-6",
+      "src": "vehicles/handle.png",
+      "group": "vehicles",
+      "z": 6,
+      "x": 155,
+      "y": 677,
+      "width": 1610,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F45.webp"
+}

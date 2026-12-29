@@ -1,0 +1,55 @@
+{
+  "board": 4,
+  "panel": 1,
+  "start": 129.75,
+  "end": 135.9,
+  "action": "Nội vụ",
+  "speaker": "Nội vụ",
+  "subtitle": "Đã đủ người cho ngày mai chưa? Đủ rồi, bảy giờ gặp nhau nhé!",
+  "voiceStart": 131.35,
+  "voiceEnd": 135.73999999999998,
+  "id": "F24",
+  "layers": [],
+  "frame": "F24.webp",
+  "conversation": [
+    {
+      "text": "Đã đủ người cho ngày mai chưa?",
+      "start": 131.35,
+      "end": 133.54
+    },
+    {
+      "text": "Đủ rồi, bảy giờ gặp nhau nhé!",
+      "start": 133.54999999999998,
+      "end": 135.73999999999998
+    }
+  ],
+  "renderer": "building",
+  "assets": [
+    "art/cockpit.webp",
+    "background/beach.webp",
+    "background/school.webp",
+    "background/rooms.webp",
+    "background/salesRoom.webp",
+    "background/marketing.webp",
+    "background/training.webp",
+    "background/it.webp",
+    "background/hr.webp",
+    "background/finance.webp",
+    "background/lab.webp",
+    "characters/sales.png",
+    "characters/staff.png",
+    "characters/kdc.png",
+    "characters/trainer.png",
+    "characters/kdi.png",
+    "characters/principal.png",
+    "characters/stem.png",
+    "characters/stem-walk.png",
+    "characters/kid1.png",
+    "characters/kid2.png",
+    "characters/kid3.png",
+    "characters/kdi-wave.png",
+    "characters/kdc-wave.png",
+    "ui/lesson.png",
+    "art/walk.png"
+  ]
+}

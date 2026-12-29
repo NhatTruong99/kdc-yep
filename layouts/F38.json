@@ -1,0 +1,100 @@
+{
+  "board": 6,
+  "panel": 2,
+  "start": 212,
+  "end": 219,
+  "action": "Học sinh giơ tay",
+  "speaker": "Học sinh",
+  "subtitle": "Mình cần hỏi các bạn trong ảnh trước ạ. Có bạn không thích lên mạng đâu cô!",
+  "voiceStart": 212.35,
+  "voiceEnd": 218.35,
+  "id": "F38",
+  "layers": [
+    {
+      "id": "class-0",
+      "src": "background/class.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 641,
+      "y": 856,
+      "width": 256,
+      "height": 38,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-2",
+      "src": "characters/kdc.png",
+      "group": "characters",
+      "z": 2,
+      "x": 662,
+      "y": 449,
+      "width": 214,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "lesson-3",
+      "src": "ui/lesson.png",
+      "group": "ui",
+      "z": 3,
+      "x": 1008,
+      "y": 193,
+      "width": 636,
+      "height": 377,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pupils-4",
+      "src": "characters/pupils.png",
+      "group": "characters",
+      "z": 4,
+      "x": 60,
+      "y": 742,
+      "width": 1800,
+      "height": 375,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "answer-5",
+      "src": "characters/answer.png",
+      "group": "characters",
+      "z": 5,
+      "x": 461,
+      "y": 732,
+      "width": 265,
+      "height": 448,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F38.webp"
+}

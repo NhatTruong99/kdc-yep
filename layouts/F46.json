@@ -1,0 +1,127 @@
+{
+  "board": 7,
+  "panel": 4,
+  "start": 270,
+  "end": 279,
+  "action": "Lướt qua quạt thông gió đổ, dây điện phát tia sáng và mặt đường vỡ. Lách qua khoảng trống giữa quạt và đoạn đường vỡ. Nhận Đồng hành và Bứt phá, hai luồng đèn nhập lại",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F46",
+  "layers": [
+    {
+      "id": "tunnel-lit-0",
+      "src": "background/tunnel-lit.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "fan-1",
+      "src": "props/fan.png",
+      "group": "props",
+      "z": 1,
+      "x": 68,
+      "y": 492,
+      "width": 399,
+      "height": 288,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "asphalt-2",
+      "src": "props/asphalt.png",
+      "group": "props",
+      "z": 2,
+      "x": 1054,
+      "y": 489,
+      "width": 569,
+      "height": 237,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "sparks-3",
+      "src": "fx/sparks.png",
+      "group": "fx",
+      "z": 3,
+      "x": 1154,
+      "y": 14,
+      "width": 567,
+      "height": 342,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem4-4",
+      "src": "fx/gem4.png",
+      "group": "fx",
+      "z": 4,
+      "x": 309,
+      "y": 366,
+      "width": 345,
+      "height": 345,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem5-5",
+      "src": "fx/gem5.png",
+      "group": "fx",
+      "z": 5,
+      "x": 1437,
+      "y": 335,
+      "width": 399,
+      "height": 399,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "headlight-6",
+      "src": "fx/headlight.png",
+      "group": "fx",
+      "z": 6,
+      "x": 112,
+      "y": 364,
+      "width": 1697,
+      "height": 861,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "handle-7",
+      "src": "vehicles/handle.png",
+      "group": "vehicles",
+      "z": 7,
+      "x": 155,
+      "y": 677,
+      "width": 1610,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F46.webp"
+}

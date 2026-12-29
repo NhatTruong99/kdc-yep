@@ -1,0 +1,169 @@
+{
+  "board": 7,
+  "panel": 2,
+  "start": 252,
+  "end": 261,
+  "action": "Tránh ổ gà ngập nước, cọc tiêu và rào chắn bên trái. Đi phải. Tự né ổ gà, nhận Đoàn kết và Sáng tạo, đèn mở rộng và hiện lối đi",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F44",
+  "layers": [
+    {
+      "id": "dark-0",
+      "src": "background/dark.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 730,
+      "y": 656,
+      "width": 276,
+      "height": 41,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-2",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 2,
+      "x": 463,
+      "y": 703,
+      "width": 405,
+      "height": 61,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 778,
+      "y": 798,
+      "width": 494,
+      "height": 74,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "barrier-4",
+      "src": "props/barrier.png",
+      "group": "props",
+      "z": 4,
+      "x": 226,
+      "y": 417,
+      "width": 328,
+      "height": 267,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "cone-5",
+      "src": "props/cone.png",
+      "group": "props",
+      "z": 5,
+      "x": 479,
+      "y": 676,
+      "width": 184,
+      "height": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "cone-6",
+      "src": "props/cone.png",
+      "group": "props",
+      "z": 6,
+      "x": 748,
+      "y": 574,
+      "width": 131,
+      "height": 91,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem0-7",
+      "src": "fx/gem0.png",
+      "group": "fx",
+      "z": 7,
+      "x": 106,
+      "y": 340,
+      "width": 276,
+      "height": 276,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "gem1-8",
+      "src": "fx/gem1.png",
+      "group": "fx",
+      "z": 8,
+      "x": 1490,
+      "y": 358,
+      "width": 327,
+      "height": 327,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "headlight-9",
+      "src": "fx/headlight.png",
+      "group": "fx",
+      "z": 9,
+      "x": 379,
+      "y": 600,
+      "width": 1163,
+      "height": 590,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "handle-10",
+      "src": "vehicles/handle.png",
+      "group": "vehicles",
+      "z": 10,
+      "x": 155,
+      "y": 677,
+      "width": 1610,
+      "height": 426,
+      "anchor": [
+        0.5,
+        1
+      ]
+    }
+  ],
+  "frame": "F44.webp"
+}

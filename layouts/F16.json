@@ -1,0 +1,158 @@
+{
+  "board": 2,
+  "panel": 5,
+  "start": 84,
+  "end": 89,
+  "action": "Xe đi trái sát lề trên nhựa, ba bạn trên vỉa hè. Đồng hồ 08:28 sang 08:29.",
+  "speaker": "",
+  "subtitle": "",
+  "voiceStart": null,
+  "voiceEnd": null,
+  "id": "F16",
+  "layers": [
+    {
+      "id": "hq-0",
+      "src": "background/hq.webp",
+      "group": "background",
+      "z": 0,
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 1080,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "shadow-1",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 1,
+      "x": 682,
+      "y": 843,
+      "width": 146,
+      "height": 22,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdi-2",
+      "src": "characters/kdi.png",
+      "group": "characters",
+      "z": 2,
+      "x": 712,
+      "y": 610,
+      "width": 87,
+      "height": 244,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-3",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 3,
+      "x": 852,
+      "y": 843,
+      "width": 146,
+      "height": 22,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "kdc-4",
+      "src": "characters/kdc.png",
+      "group": "characters",
+      "z": 4,
+      "x": 864,
+      "y": 610,
+      "width": 123,
+      "height": 244,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-5",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 5,
+      "x": 1022,
+      "y": 843,
+      "width": 146,
+      "height": 22,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "stem-6",
+      "src": "characters/stem.png",
+      "group": "characters",
+      "z": 6,
+      "x": 1051,
+      "y": 610,
+      "width": 88,
+      "height": 244,
+      "anchor": [
+        0.5,
+        1
+      ],
+      "flip": false
+    },
+    {
+      "id": "shadow-7",
+      "src": "fx/shadow.png",
+      "group": "fx",
+      "z": 7,
+      "x": -897,
+      "y": 871,
+      "width": 1410,
+      "height": 212,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "bus-8",
+      "src": "vehicles/bus.png",
+      "group": "vehicles",
+      "z": 8,
+      "x": -897,
+      "y": 567,
+      "width": 1410,
+      "height": 410,
+      "anchor": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "t29-9",
+      "src": "ui/t29.png",
+      "group": "ui",
+      "z": 9,
+      "x": 41,
+      "y": 56,
+      "width": 244,
+      "height": 92,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "frame": "F16.webp"
+}
