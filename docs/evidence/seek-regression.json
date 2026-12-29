@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "test": "Near-boundary and far seek give identical pixels at F04"
+}

@@ -1,0 +1,93 @@
+{
+  "browser": "159.0.4402.78",
+  "date": "2026-12-29T08:07:04.296Z",
+  "mode": "full playback",
+  "checks": [
+    "Explore starts paused",
+    "Wheel advances master timeline",
+    "Keyboard travel",
+    "Auto mode / pause",
+    "Subtitle toggle",
+    "Audio toggle",
+    "Three complete runs: 1x, 2x, 2x; all 49 scenes and six gems each run"
+  ],
+  "errors": [],
+  "failed": [],
+  "initialLoadMs": 429,
+  "runs": [
+    {
+      "run": 1,
+      "speed": 1,
+      "wallMs": 303855,
+      "scenes": 49,
+      "metrics": {
+        "frames": 17894,
+        "averageFPS": 58.71674992584114,
+        "onePercentLowFPS": 58.47953216372279,
+        "meanFrameMs": 17.030915390633734,
+        "p95FrameMs": 16.800000000046566,
+        "p99FrameMs": 17.10000000000582,
+        "meanRenderMs": 1.045999105175425,
+        "longTasks": 49,
+        "heapBytes": 9732711
+      },
+      "imageCacheBytes": 247825268,
+      "failed": [],
+      "gems": 6,
+      "activeAudioNodes": 0
+    },
+    {
+      "run": 2,
+      "speed": 2,
+      "wallMs": 153446,
+      "scenes": 49,
+      "metrics": {
+        "frames": 18000,
+        "averageFPS": 58.48878623745861,
+        "onePercentLowFPS": 58.8235294117647,
+        "meanFrameMs": 17.097294444444447,
+        "p95FrameMs": 16.800000000046566,
+        "p99FrameMs": 17,
+        "meanRenderMs": 1.0320722222328187,
+        "longTasks": 88,
+        "heapBytes": 9209825
+      },
+      "imageCacheBytes": 248712976,
+      "failed": [],
+      "gems": 6,
+      "activeAudioNodes": 0
+    },
+    {
+      "run": 3,
+      "speed": 2,
+      "wallMs": 152853,
+      "scenes": 49,
+      "metrics": {
+        "frames": 18000,
+        "averageFPS": 58.18326629866828,
+        "onePercentLowFPS": 58.8235294117647,
+        "meanFrameMs": 17.187072222222223,
+        "p95FrameMs": 16.800000000046566,
+        "p99FrameMs": 17,
+        "meanRenderMs": 1.131233333494928,
+        "longTasks": 127,
+        "heapBytes": 10389403
+      },
+      "imageCacheBytes": 247825268,
+      "failed": [],
+      "gems": 6,
+      "activeAudioNodes": 0
+    }
+  ],
+  "performance": {
+    "frames": 18000,
+    "averageFPS": 58.18324749149391,
+    "onePercentLowFPS": 58.8235294117647,
+    "meanFrameMs": 17.187077777777784,
+    "p95FrameMs": 16.800000000046566,
+    "p99FrameMs": 17,
+    "meanRenderMs": 1.13118333348963,
+    "longTasks": 127,
+    "heapBytes": 10389403
+  }
+}

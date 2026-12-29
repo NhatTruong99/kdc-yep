@@ -1,0 +1,53 @@
+{
+  "browser": "159.0.4402.78",
+  "date": "2026-12-29T08:20:45.234Z",
+  "mode": "full playback",
+  "checks": [
+    "Explore starts paused",
+    "Wheel advances master timeline",
+    "Keyboard travel",
+    "Hold-to-travel",
+    "Auto mode / pause",
+    "Subtitle toggle",
+    "Audio toggle",
+    "Final tunnel right/left avoidance and 3D portal verified",
+    "Final production playback 1x: all 49 scenes and six gems"
+  ],
+  "errors": [],
+  "failed": [],
+  "initialLoadMs": 775,
+  "runs": [
+    {
+      "run": 1,
+      "speed": 1,
+      "wallMs": 306074,
+      "scenes": 49,
+      "metrics": {
+        "frames": 17731,
+        "averageFPS": 58.44077083412986,
+        "onePercentLowFPS": 16.3190465276184,
+        "meanFrameMs": 17.11134171789521,
+        "p95FrameMs": 16.800000000017462,
+        "p99FrameMs": 16.900000000023283,
+        "meanRenderMs": 1.1289935164294311,
+        "longTasks": 41,
+        "heapBytes": 8866559
+      },
+      "imageCacheBytes": 247825268,
+      "failed": [],
+      "gems": 6,
+      "activeAudioNodes": 0
+    }
+  ],
+  "performance": {
+    "frames": 17733,
+    "averageFPS": 58.44094854078885,
+    "onePercentLowFPS": 16.3190465276184,
+    "meanFrameMs": 17.111289685896356,
+    "p95FrameMs": 16.800000000017462,
+    "p99FrameMs": 16.900000000023283,
+    "meanRenderMs": 1.1288774885225035,
+    "longTasks": 41,
+    "heapBytes": 8866559
+  }
+}

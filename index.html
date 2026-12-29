@@ -2,40 +2,43 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>We Are One • KDI · KDC · STEM Town</title>
-<style>
-*{box-sizing:border-box}body{margin:0;color:#edf6ff;background:#080e17;font:15px/1.5 system-ui,sans-serif}
-main{max-width:1680px;width:min(95vw, max(860px, (100dvh - 176px)*1.77778));margin:auto}
-header,nav,footer,section,button,a{display:flex;align-items:center;gap:12px}header{height:62px;justify-content:space-between}
-h1{margin:0;font-size:16px;letter-spacing:2px}h1:before{content:"";display:inline-block;background:#69e1c7;height:12px;width:12px;transform:rotate(45deg);margin:0 14px 0 4px}small{font-size:12px;letter-spacing:1.1px;color:#90a5b9}
-#theater{width:100%;position:relative;background:#030609;overflow:hidden;border-radius:9px;box-shadow:0 8px 55px #0005}
-canvas{background:black;width:100%;aspect-ratio:16/9;display:block;object-fit:contain}
-#status{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#b3c7d7;background:#0d1823;letter-spacing:.6px}
-#status[hidden]{display:none}progress{accent-color:#66dfc7;width:220px;margin:12px auto}
-nav{padding:11px 14px;background:#111f2e;gap:9px}button,select,a{cursor:pointer;border:1px solid #314051;color:#edf6ff;background:#152536;border-radius:7px;padding:6px 11px;font:inherit;font-size:14px;height:36px;white-space:nowrap;text-decoration:none}
-button:hover,select:hover,a:hover{border-color:#60dec8}
-#play{color:#08212a;background:#77ebcd;min-width:76px;justify-content:center;font-weight:bold}
-#seek{flex:1;min-width:60px;accent-color:#68e6cc;cursor:pointer}
-#clock{font-variant-numeric:tabular-nums;font-size:14px}select{max-width:220px}
-footer{padding:16px 0;flex-wrap:wrap;gap:8px}footer button,footer a{background:none;color:#c7d6e4}
-footer a{margin-left:auto}footer small{margin-right:5px}
-#theater:fullscreen{border-radius:0;display:grid;place-items:center;background:#000}
-#theater:fullscreen canvas{width:100vw;height:100vh}
-#theater:fullscreen nav{position:absolute;bottom:0;left:0;right:0;background:#0c1a29df;transition:opacity .25s}
-#theater.hide:fullscreen{cursor:none}#theater.hide:fullscreen nav{opacity:0;pointer-events:none}
-@media(max-width:840px){header small,footer small{display:none}main{width:100%}header,footer{padding:0 12px}footer{padding-top:12px}nav{flex-wrap:wrap;gap:5px;padding:7px}select{max-width:145px}button,a,select{font-size:12px;padding:4px 8px}h1{font-size:13px}#clock{font-size:12px}#seek{order:-1;flex-basis:100%;height:12px}#theater{border-radius:0}footer a{margin-left:0}}
-</style>
-</head><body>
-<main>
-<header><section><h1>WE ARE ONE</h1><small>KDI　·　KDC　·　STEM TOWN</small></section><select id="scene" aria-label="Chọn cảnh"></select></header>
-<div id="theater">
-<canvas id="screen" width="2304" height="1296" aria-label="Hành trình tổng kết năm học"></canvas>
-<nav><button id="play">Phát</button><button id="prev" aria-label="Cảnh trước">←</button><button id="next" aria-label="Cảnh sau">→</button>
-<input id="seek" type="range" min="0" max="300" step=".01" value="0" aria-label="Thời gian">
-<span id="clock">00:00 / 05:00</span><button id="audio" aria-pressed="false">Bật tiếng</button><button id="cc" aria-pressed="true" title="Hiện hoặc ẩn phụ đề">CC ✓</button><button id="full">Toàn màn hình</button></nav>
-<div id="status"><span id="message">Đang tải hình ảnh…</span><progress id="loading"></progress></div>
-</div>
-<footer><small>XEM NHANH</small><button data-id="F10">Xe khách</button><button data-id="F11A">Cổng Hồ Tràm</button><button data-id="F15">Cửa sổ</button><button data-id="F18">8 phòng ban</button><button data-id="F44">Hầm 85 – 86</button><button data-id="F40">Tạm biệt</button><a href="layers.html">Bố cục lớp ↗</a></footer>
+<meta name="theme-color" content="#0b141b"><meta name="description" content="Hành trình một năm của KDI, KDC Education và STEM Town. Một trải nghiệm điện ảnh tương tác 5 phút.">
+<title>WE ARE ONE — Hành trình 2025–2026</title>
+<link rel="stylesheet" href="ui/experience.css"><link rel="icon" href="data:,">
+</head>
+<body>
+<main id="theater" class="loading">
+ <canvas id="screen" width="1920" height="1080" aria-label="Hành trình tổng kết năm học của KDI, KDC Education và STEM Town"></canvas>
+ <header class="chrome topbar">
+  <a class="wordmark" href="./" aria-label="We Are One — về đầu"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>WE ARE ONE<span class="edition">2025—2026</span></a>
+  <div class="top-actions"><button id="mode" class="mode-button" title="Chuyển giữa khám phá và tự chạy">↔ Khám phá</button><button id="audio" class="icon-button" aria-label="Bật tiếng" aria-pressed="false" title="Bật tiếng">◌</button><button id="cc" class="icon-button" aria-label="Phụ đề" aria-pressed="true" title="Phụ đề">CC</button><button id="full" class="icon-button" aria-label="Toàn màn hình" title="Toàn màn hình (F)">⛶</button><button id="settings" class="icon-button" aria-label="Tùy chọn trình chiếu" aria-expanded="false" title="Tùy chọn">☷</button></div>
+ </header>
+ <div id="chapter-label" class="chrome chapter-label"><span id="chapter-number">01 / 09</span><span id="chapter-name">Ký ức</span></div>
+ <div id="hint" class="chrome gesture-hint"><span>↕</span> Cuộn để bước vào hành trình</div>
+ <section id="gate" aria-label="Bắt đầu hành trình">
+  <div class="gate-wash"></div>
+  <div class="gate-content"><p class="eyebrow">YEAR END PARTY <span>2025 — 2026</span></p><h1>WE ARE<br><em>ONE.</em></h1><p class="gate-description">Ba sắc áo. Một hành trình.<br>Cùng nhìn lại những khoảnh khắc đã làm nên chúng ta.</p>
+   <div class="company-list"><span><i class="kdi"></i>KDI</span><span><i class="kdc"></i>KDC EDUCATION</span><span><i class="stem"></i>STEM TOWN</span></div>
+   <div class="start-actions"><button id="start-auto" class="primary">Bắt đầu tự chạy <span>↗</span></button><button id="start-explore" class="secondary">Tự khám phá <span>→</span></button></div>
+   <p class="gate-note">05 phút <b>·</b> Nên bật âm thanh <b>·</b> Cuộn hoặc dùng phím ← → để khám phá</p>
+  </div><div class="gate-index" aria-hidden="true">MỖI KHOẢNH KHẮC<br>LÀ MỘT PHẦN CỦA CHÚNG TA.</div>
+ </section>
+ <div id="status" role="status"><div class="loader-emblem"><i></i><i></i><i></i></div><p id="message">Đang chuẩn bị hành trình</p><progress id="loading" max="100" value="0"></progress><span id="load-caption">KDI · KDC Education · STEM Town</span></div>
+ <div id="buffer" hidden aria-label="Đang chuẩn bị cảnh tiếp theo"></div>
+ <div id="toast" role="status" hidden></div>
+ <aside id="options" class="panel" hidden aria-label="Tùy chọn">
+  <div class="panel-heading">Trình chiếu <button id="close-options" aria-label="Đóng tùy chọn">×</button></div>
+  <label>Chuyển đến cảnh<select id="scene" aria-label="Chọn cảnh"></select></label>
+  <div class="option-row"><label>Tốc độ<select id="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><label>Chất lượng<select id="quality"><option value="auto">Tự động</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="ultra">Ultra</option></select></label></div>
+  <button id="restart" class="panel-action">↺ Phát lại từ đầu</button><button id="present" class="panel-action">⛶ Trình chiếu toàn màn hình</button><a href="?debug=true" class="panel-link">Mở chế độ phát triển ↗</a><p>Space: phát / dừng · F: toàn màn hình<br>M: âm thanh · C: phụ đề · Esc: đóng tùy chọn</p>
+ </aside>
+ <aside id="debug" hidden><div class="debug-title">V7 · DEVELOPER <span id="debug-scene"></span></div><pre id="stats"></pre><div class="debug-buttons"><button id="frame-back">−1 frame</button><button id="frame-next">+1 frame</button><button id="bounds" aria-pressed="false">Bounds / path</button><button id="export-stats">Xuất số đo</button></div><div id="layer-list"></div><a href="layers.html">Mở công cụ bố cục ↗</a></aside>
+ <footer class="chrome journey-controls">
+  <div class="transport"><button id="back" class="travel" aria-label="Đi lại, giữ để lùi liên tục">← <span>Đi lại</span></button><div class="playback"><button id="play" aria-label="Phát hành trình">▶</button><span id="clock">00:00 <small>/ 05:00</small></span></div><button id="forward" class="travel" aria-label="Đi tiếp, giữ để tiến liên tục"><span>Đi tiếp</span> →</button></div>
+  <div class="timeline-row"><input id="seek" type="range" min="0" max="300" step=".01" value="0" aria-label="Tiến độ hành trình"><span id="percent">0%</span></div>
+  <nav id="chapters" aria-label="Các chặng hành trình"></nav>
+ </footer>
+ <div id="aria-scene" class="sr-only" role="status" aria-live="polite"></div>
 </main>
-<script src="data.js"></script><script src="sound.js"></script><script src="road.js"></script><script src="engine.js"></script><script src="preview.js"></script>
+<script src="data.js"></script><script src="config/experience.js"></script><script src="config/media.js"></script><script src="config/characters.js"></script><script src="src/core.js"></script><script src="src/visual.js"></script><script src="vendor/road-webgl.js"></script><script src="sound.js"></script><script src="road.js"></script><script src="engine.js"></script><script src="preview.js"></script>
 </body></html>

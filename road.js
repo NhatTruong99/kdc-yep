@@ -1,6 +1,7 @@
 // Perspective software renderer. World units in metres, camera looks along +Z.
 // Geometry projected slice by slice, painter order from far to near.
 function road3D(c,t,mode,bg,rect,text){
+ if(globalThis.YEPWebGL?.render(c,t,mode))return
  const tunnel=mode==='tunnel',city=mode==='city',home=mode==='home'
  const sec=t-(tunnel?252:city?231:home?74.45:56.4)
  const distance=(mode==='bus'?sec*(.45+.26*sec):sec)*(tunnel?12:city?5:home?7:9)

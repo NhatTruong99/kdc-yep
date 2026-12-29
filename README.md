@@ -1,43 +1,72 @@
-# We Are One · YEP V6
+# WE ARE ONE · YEP V7
 
-Giải nén toàn bộ rồi mở index.html bằng Chrome hoặc Edge trên máy tính. Bản dựng tự phát trong 5 phút. Không cần cài gói, kết nối mạng hoặc máy chủ. Nên dùng chế độ toàn màn hình trên màn chiếu 16:9.
+Hành trình KDI · KDC Education · STEM Town, giữ nguyên 49 phân cảnh V6 và timeline 300 giây.
 
-- Nhấn phím cách hoặc nhấp vào khung phim để dừng và phát tiếp. Hai phím mũi tên trái, phải chuyển cảnh. F bật hoặc tắt toàn màn hình.
-- Kéo thanh thời gian để dừng ở một thời điểm. Chọn cảnh trong danh sách để giữ trạng thái phát hoặc dừng. Các nút xem nhanh luôn phát từ đầu đoạn tương ứng.
-- CC điều khiển dòng phụ đề dưới hình. Bong bóng hội thoại thuộc hình ảnh và luôn hiện khi đến lượt nói.
-- Mở index.html?t=50&pause=1 qua máy chủ tĩnh để dừng ở giây 50.
+## Mở trải nghiệm
 
-## Các mốc cần duyệt
+- Windows: nhấp đúp **start.bat**. Nếu có Node.js, mở local server và trình duyệt; nếu chưa có, mở index.html trực tiếp.
+- Có thể mở **index.html** bằng Edge/Chrome khi không có Internet. WebGL bundle và toàn bộ ảnh đều cục bộ.
+- macOS: `chmod +x start.command` một lần, sau đó mở `start.command`; launcher macOS chưa được chạy thử trên máy Mac thật.
+- Chọn **Bắt đầu tự chạy** để phát đủ hành trình, hoặc **Tự khám phá** để cuộn/kéo/giữ nút đi qua từng khoảnh khắc.
 
-| Mốc | Cảnh | Nội dung |
-| --- | --- | --- |
-| 00:50 | F10 | Xe khách đỗ sát lề, ba người ngồi hướng về đầu xe. |
-| 00:54 | F11 | Xe qua cầu, chạy sang trái. |
-| 00:56.4 | F11A | Tiến tới cổng Emerald Hồ Tràm và xoay sang cửa sổ phải. |
-| 01:00 | F12–F15 | Xem ảnh biển, quay về kính lái, nhìn thấy KDI Holdings bên cửa sổ. |
-| 01:36 | F18 | Toàn cảnh mặt cắt bốn tầng theo bố cục F27 cũ. |
-| 01:39 | F19–F26 | Máy quay tiến gần từng phòng cùng STEM Town và hai học sinh. Mỗi phòng có hai lượt thoại minh họa. |
-| 02:28 | F27 | Đoàn tập trung lại ở sảnh. |
-| 03:46 | F40 | Học sinh vẫy tay, thầy cô đáp lời trước khi đi xe máy. |
+Nhấp bắt đầu cũng kích hoạt âm thanh theo quy định trình duyệt. Nếu máy không có giọng tiếng Việt offline, chỉ có SFX và phụ đề. Cần bổ sung voice đã duyệt để bảo đảm lời đọc.
 
-## Chỉnh sửa
+## Thao tác
 
-- Bản dựng dùng HTML, JavaScript và Canvas 2D. Tọa độ được quy về 1920 × 1080. Canvas xuất 2304 × 1296. Đổi width và height của canvas trong index.html để giảm tải cho máy yếu.
-- timeline.json chứa 49 mục shots. Mỗi mục có bản riêng trong layouts. data.js chứa cùng dữ liệu dưới dạng globalThis.YEP để trình duyệt đọc được khi mở ngoại tuyến. Sau khi sửa JSON, cập nhật data.js bằng cách đặt toàn bộ JSON sau dấu bằng. Không cần thay data.js nếu chỉ thay ảnh cùng tên.
-- Với cảnh có layers, có thể thử kéo vị trí, ẩn hiện lớp và xuất JSON trong layers.html. Tọa độ tính từ góc trên trái. Mục này hiển thị bố cục tĩnh, chuyển động thực xem ở index.html.
-- Với cảnh có renderer, danh sách assets dẫn đến tài nguyên sử dụng. Tọa độ, lớp che, nội suy và chuyển động nằm trong engine.js. Sửa các hàm coach, front, side, portal cho F10–F15, building, room, tour cho F18–F27 và farewell cho F40. Các ảnh art/bus.webp và art/side.png đã ghép người với ghế và khung cửa để giữ chính xác phần bị che. art/bye.webp là một nhóm nhân vật. Những ảnh này di chuyển theo nhóm.
-- Thay ảnh chuyến đi tại background/resort.webp, background/beach.webp và background/trip.webp, ưu tiên ảnh 16:9. YEP_V6.srt chứa lời thoại dự kiến. F01 dùng ảnh minh họa, F33 dùng đồ thị mẫu. Chưa có phim nội bộ, bản thu âm hay số liệu được duyệt. Các cảnh ngoài phạm vi chỉnh sửa vẫn có đoạn giữ ảnh tĩnh hoặc chuyển động đơn giản.
-- Ảnh nền đã được xuất WebP 2304 × 1296. Một phần được vẽ lại, một phần tăng nét từ bản V4. Độ chi tiết thực phụ thuộc tư liệu gốc và mức phóng to.
+| Thao tác | Chức năng |
+|---|---|
+| Cuộn, kéo trên màn hình, ← → / ↑ ↓ / A D | Tiến/lùi mượt, chuyển sang Khám phá |
+| Giữ nút Đi lại / Đi tiếp | Lùi/tiến liên tục |
+| Chọn chặng ở thanh dưới | Đi tới mốc, giữ trạng thái phát/dừng |
+| Space / nút giữa | Phát hoặc dừng |
+| F / biểu tượng toàn màn hình | Fullscreen |
+| M / biểu tượng âm thanh | Mute/unmute |
+| C / CC | Phụ đề |
+| Shift + ← → | Chuyển scene |
+| Home / End | Đầu / cuối hành trình |
+| ☷ | Scene, speed, quality, restart, presentation |
 
-## Âm thanh và chuyển động V6
+Chế độ tự chạy ẩn controls sau 2.6 giây; rê chuột để hiện lại. Không có gameplay bắt buộc. Không tự lặp khi kết thúc. Khi đổi tab, phim tạm dừng và tiếp tục lúc quay lại, không nhảy mất đoạn. Wake Lock được dùng nếu trình duyệt cho phép.
 
-Chọn Bật tiếng một lần. Web Audio tạo tiếng gió, máy xe, mưa, bước chân, vỗ tay, chuyển cảnh và âm báo nhận vật phẩm. Trình phát dùng Web Speech khi trình duyệt có giọng vi-VN. Nếu máy không cung cấp giọng tiếng Việt, chỉ có hiệu ứng và chữ. Giọng hệ thống có thể cần Internet. Kiểm tra trước tại máy chiếu. Không có nhạc nền.
+Query: `?debug=true`, `?scene=F19&pause=1`, `?t=99&pause=1`, `?mode=presentation`, `?autoplay=1`. Autoplay bằng query không tự bật audio. Debug có frame step, FPS, camera, cache, bounds/path, layer và xuất số đo.
 
-## Bàn giao cho Codex
+## Phát triển / production
 
-- Mở toàn bộ thư mục. Không cần npm để chạy. Dùng node check.cjs để kiểm tra dữ liệu. Nếu sửa timeline.json, chạy node check.cjs --sync để ghi lại data.js và layouts. Đối chiếu và sửa riêng SRT nếu thay lời.
-- preview.js điều phối thời gian theo giây. Hàm createFilm trong engine.js nhận context, ảnh, danh sách cảnh rồi trả về hàm vẽ tại thời điểm t. Cảnh F11A bắt đầu ở 56.4 giây. F12 dùng art/side.png, lớp ảnh và bờ biển chuyển động riêng phía sau kính.
-- road.js dựng hình học 3D theo mét, chiếu phối cảnh lên Canvas 2D. Điều chỉnh khoảng cách camera bằng distance, độ cong bằng bend và vị trí ngang bằng shift. Mặt đường, vạch, cổng, hàng cây và kết cấu hầm là hình học lập trình. Khoang lái, xe, cảnh xa và vật cản là ảnh 2D. Ánh sáng mô phỏng bằng lớp màu và gradient động. Không cần WebGL hoặc tải mô hình ngoài.
-- art/walk.png gồm 4 hàng KDI, KDC, STEM Town, học sinh. Mỗi hàng bốn pha. walk() chọn tư thế dựa trên thời gian. Các cử chỉ riêng như vẫy tay, nhận bằng vẫn dùng hình có sẵn. tour() lấy mốc từng phòng từ shots, building() điều khiển mức phóng 2.43 lần. Nếu đổi thời lượng hãy kiểm tra cả mốc tuyệt đối trong engine.js và sound.js.
-- sound.js quản lý âm thanh theo giây. Để thu âm chính thức hãy thay phần speechSynthesis bằng bản thu đã duyệt. Kiểm tra tua ngược, phát lại và tắt tiếng.
-- Điểm duyệt đề xuất theo giây 57, 61, 70, 81, 101, 113, 145, 151, 205, 228, 234, 255, 267, 276, 286, 292. Kiểm tra hiệu năng ở độ phân giải thực của máy chiếu.
+Yêu cầu Node.js 20+ cho các lệnh bên dưới. Việc trình chiếu bản dựng không cần cài dependency.
+
+```sh
+npm ci
+npm run dev
+npm run check
+npm run lint
+npm test
+npm run test:browser
+npm run build
+npm run preview
+```
+
+`dev`/`preview` mặc định localhost:4173, tự chọn cổng kế nếu bận. `dist/` là bản trình chiếu độc lập. Copy toàn bộ `dist` sang máy sự kiện, mở start.bat hoặc index.html. Không cần Internet/CDN/Google Fonts. `npm run lint` hiện kiểm tra cú pháp JavaScript bằng Node.
+
+Browser tests dùng Playwright với Edge đã cài trên Windows; chạy `node tests/browser.cjs --full` để kiểm tra ba lần phát (1×, 2×, 2×). Test phát dài tạo kết quả trong docs/evidence. Xem báo cáo để biết chính xác những gì đã được kiểm chứng.
+
+## Cấu hình và tư liệu
+
+- `config/media.js`: recap MP4, ảnh, slide, logo, file thoại, subtitle override. Xem [hướng dẫn thay tư liệu](docs/MEDIA_REPLACEMENT.md).
+- `config/experience.js`: chiều cao chuẩn, chapter, camera, effect, âm lượng và quality.
+- `config/characters.js`: visible bounds từng sprite/ô. Không thay nhận diện ba nhân vật.
+- `timeline.json`, `data.js`, `layouts/*.json`, `YEP_V6.srt`: dữ liệu V6 được khóa SHA-256. `npm run check` phát hiện thay đổi ngoài ý muốn.
+- `layers.html`: công cụ layout tĩnh V6, dành cho phát triển; không thay kịch bản khi chưa được duyệt.
+
+Chưa có video/voice/số liệu nội bộ chính thức. Placeholder V6 được giữ. Các sprite hiện có chỉ đủ bốn pha đi bộ; phần wave/high-five/clap và nền parallax đầy đủ còn cần thêm asset. Xem [ASSET_GAPS](docs/ASSET_GAPS.md) trước khi nghiệm thu chất lượng nghệ thuật.
+
+## Trình chiếu màn hình lớn
+
+Ưu tiên Edge/Chrome, màn 16:9, cắm nguồn, bật chế độ không làm phiền của hệ điều hành. Chạy thử đủ 5 phút trên đúng máy và thiết bị âm thanh. Bật fullscreen bằng nút; nếu vô tình thoát, nhấn F để vào lại. Bắt đầu High; giảm Medium/Low nếu máy chậm. Ultra tăng kích thước Canvas nhưng nền V6 chưa có chi tiết 4K thật.
+
+Trước sự kiện cần thay asset theo danh sách thiếu, duyệt tiếng Việt và kiểm tra offline. Không xem bản placeholder là tư liệu nội bộ đã duyệt.
+
+## Tài liệu
+
+[Audit](docs/AUDIT_V6.md) · [Kiến trúc](docs/ARCHITECTURE.md) · [Timeline](docs/SCENE_TIMELINE.md) · [Nhân vật](docs/CHARACTER_ANIMATION.md) · [Camera](docs/CAMERA_SYSTEM.md) · [Ánh sáng](docs/LIGHTING_SYSTEM.md) · [Âm thanh](docs/AUDIO_SYSTEM.md) · [Kiểm thử](docs/TEST_REPORT.md) · [Hiệu năng](docs/PERFORMANCE_REPORT.md) · [Changelog](docs/CHANGELOG_V7.md)
+
+Bản V6 gốc: commit `ffabdf4`, ZIP `D:/KDC_YEP/YEP_Web_V6-original-ffabdf4.zip`. Source V7 đang ở branch `upgrade/yep-v7`.
