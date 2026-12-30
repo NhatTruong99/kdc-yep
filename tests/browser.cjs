@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path');
 const {shots}=require('../timeline.json');
-const finalPlayback=process.argv.includes('--final'),full=process.argv.includes('--full')||finalPlayback,base=process.env.YEP_URL||'http://localhost:4173',evidence=path.resolve('docs/evidence');
+const finalPlayback=process.argv.includes('--final'),full=process.argv.includes('--full')||finalPlayback,base=process.env.YEP_URL||'http://localhost:4173',evidence=path.resolve(process.env.YEP_EVIDENCE||'docs/evidence');
 fs.mkdirSync(evidence,{recursive:true});
 (async()=>{
  const browser=await chromium.launch({channel:'msedge',headless:true,args:['--enable-webgl','--ignore-gpu-blocklist']});
@@ -17,7 +17,8 @@ fs.mkdirSync(evidence,{recursive:true});
  await page.click('#cc');assert.equal(await page.getAttribute('#cc','aria-pressed'),'false');await page.click('#cc');checks.push('Subtitle toggle');
  await page.click('#audio');await page.click('#audio');checks.push('Audio toggle');
  async function seek(t){await page.evaluate(t=>YEPApp.seek(t,{pause:true}),t);await page.waitForFunction(()=>!YEPApp.buffering);await page.waitForTimeout(80);assert(Math.abs(await page.evaluate(()=>YEPApp.player.time)-t)<.02);}
- if(full){await seek(256.5);assert(await page.evaluate(()=>YEPWebGL.info.camera.x)>0);await seek(265.5);assert(await page.evaluate(()=>YEPWebGL.info.camera.x)<0);await seek(283);assert(await page.evaluate(()=>YEPWebGL.info.camera.z)<-324);checks.push('Final tunnel right/left avoidance and 3D portal verified');}
+ const lateral=()=>page.evaluate(()=>YEPWebGL.info.lane??YEPWebGL.info.camera.x);
+ if(full){await seek(256.5);assert(await lateral()>0);await seek(265.5);assert(await lateral()<0);await seek(283);assert(await page.evaluate(()=>YEPWebGL.info.camera.z)<-324);checks.push('Final tunnel right/left avoidance and 3D portal verified');}
  if(!full){
   await page.click('#settings');await page.selectOption('#speed','2');assert.equal(await page.evaluate(()=>YEPApp.player.speed),2);await page.selectOption('#speed','1');await page.selectOption('#quality','low');assert.equal(await page.evaluate(()=>document.getElementById('screen').width),1280);await page.selectOption('#quality','auto');await page.click('#close-options');checks.push('Playback speed and quality presets');
   await page.click('#full');await page.waitForFunction(()=>!!document.fullscreenElement);await page.click('#full');await page.waitForFunction(()=>!document.fullscreenElement);checks.push('Fullscreen enter / exit');
@@ -31,7 +32,7 @@ fs.mkdirSync(evidence,{recursive:true});
   checks.push('1366 / 1920 / 2560 / 3840 and mobile resize');await page.setViewportSize({width:1920,height:1080});
   await page.evaluate(()=>{YEPApp.setMode('auto');YEPApp.play(true);});const beforeTab=await page.evaluate(()=>YEPApp.player.time);const other=await context.newPage();await other.goto('about:blank');await other.bringToFront();await page.waitForTimeout(350);await page.bringToFront();await page.waitForTimeout(150);await other.close();assert(await page.evaluate(()=>YEPApp.player.time)<beforeTab+2);checks.push('Tab switch / return without timeline jump');await page.evaluate(()=>YEPApp.play(false));
   await seek(57);assert.equal(await page.evaluate(()=>YEPWebGL.active),true);assert(await page.evaluate(()=>YEPWebGL.info.drawCalls)>0);checks.push('Real WebGL world rendered');
-  await seek(256.5);assert(await page.evaluate(()=>YEPWebGL.info.camera.x)>0);await seek(265.5);assert(await page.evaluate(()=>YEPWebGL.info.camera.x)<0);checks.push('Tunnel steers right then left');await seek(283);assert(await page.evaluate(()=>YEPWebGL.info.camera.z)<-324);checks.push('World-space final portal');
+  await seek(256.5);assert(await lateral()>0);await seek(265.5);assert(await lateral()<0);checks.push('Tunnel steers right then left');await seek(283);assert(await page.evaluate(()=>YEPWebGL.info.camera.z)<-324);checks.push('World-space final portal');
   await seek(279);assert.equal(await page.evaluate(()=>YEPApp.player.gems.filter(Boolean).length),6);checks.push('All six gems collected');
   await seek(300);assert.equal(await page.evaluate(()=>YEPApp.player.playing),false);await page.waitForTimeout(100);assert.equal(await page.evaluate(()=>YEPApp.player.time),300);checks.push('Final screen holds');
   await page.goto(base+'/?debug=true&scene=F19&pause=1');await page.waitForFunction(()=>globalThis.YEPApp?.ready);assert.equal(await page.evaluate(()=>YEPApp.player.scene.id),'F19');assert(await page.locator('#debug').isVisible());await page.click('#frame-next');assert(Math.abs(await page.evaluate(()=>YEPApp.player.time)-99-1/60)<.001);await page.click('#bounds');await page.screenshot({path:path.join(evidence,'debug.png')});checks.push('Debug query, frame step and bounds');

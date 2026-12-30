@@ -1,7 +1,7 @@
-# Ánh sáng
+# Hệ thống ánh sáng V7.1
 
-WebGL có HemisphereLight, DirectionalLight, phong materials, fog theo khoảng cách và SpotLight đi theo xe. Ban ngày có shadow map 1024 và cây đổ bóng lên đường. Tunnel tăng độ sáng ambient để đọc mặt đường, dùng strip emissive và headlight tăng theo số đá; vật cản nhận ánh sáng world. Cửa cuối dùng mặt sáng emissive phía sau hai panel.
+Các world dùng `DirectionalLight`, `HemisphereLight` và HDR day/rain đã lọc qua PMREM. PBR dùng ACES Filmic và xuất sRGB. Mức bóng động ngoài trời là 512, 1024 hoặc 2048 theo preset, tắt ở Low. FXAA chạy trên lớp 3D ở High và Ultra trước khi ghép Canvas 2D.
 
-2D giữ palette V6, không phủ cam toàn cảnh. LightingManager bổ sung window spill 08:30, stage beams chuyển động, highlight tại đập tay, dust và vignette nhẹ. Mưa có ba lớp tốc độ khác nhau. Nền đã ghép sẵn không có normal map/light map nên ánh sáng 2D chưa tương tác chính xác với mọi bề mặt. Không gọi gradient 2D là hệ thống lighting vật lý.
+Phố mưa có đèn và vệt phản sáng, fog đổi dần khi F43 vào hầm. Đèn xe trong hầm mở góc theo số đá, hai chùm dần nhập lại. Đèn trần, đèn dọc vách, hiệu ứng nước và tia lửa dùng thời gian tuyệt đối. F47 dùng HDR mưa ở nền, pha fog vàng, đèn portal, halo và lớp sáng Canvas 2D khi ra cửa.
 
-Không có post-process bloom toàn khung làm nhòe pixel art. Ánh sáng chuyển cảnh trắng được giới hạn alpha .22 và chỉ trong khoảng 287–289 giây. Số particle theo preset, không ảnh hưởng nội dung.
+Phụ đề và nhân vật gốc được ghép sau tone mapping. `LightingManager` giữ quầng sáng, lớp tối viền và các cue 2D hiện có. Có thể xem độ đọc của bảng cổng và tương phản hầm trong [bảng ảnh](../previews/v7.1/review-01.jpg) và [các khung mở cửa](../previews/v7.1/review-04.jpg).

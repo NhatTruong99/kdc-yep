@@ -1,17 +1,29 @@
 {
   "name": "we-are-one-yep-v7",
-  "version": "7.0.0",
+  "version": "7.1.0",
   "private": true,
   "scripts": {
     "dev": "node scripts/server.cjs",
     "preview": "node scripts/server.cjs dist",
-    "bundle": "esbuild src/road-webgl.js --bundle --format=iife --minify --outfile=vendor/road-webgl.js",
+    "bundle": "esbuild src/driving-3d/DrivingRenderer.js --bundle --format=iife --minify --outfile=vendor/road-webgl.js",
     "build": "npm run check && npm run bundle && node scripts/build.cjs",
     "check": "node check.cjs && node scripts/verify.cjs",
     "lint": "node scripts/syntax.cjs",
-    "test": "node --test tests/core.test.cjs",
-    "test:browser": "node tests/browser.cjs"
+    "test": "node --test tests/core.test.cjs tests/driving.test.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "test:models": "node scripts/validate-glb.cjs",
+    "test:driving": "node tests/driving-browser.cjs",
+    "test:cuts": "node tests/driving-playback.cjs",
+    "test:release": "node tests/release.cjs",
+    "test:full": "node tests/release.cjs full",
+    "export:previews": "node tests/release.cjs video"
   },
-  "dependencies": { "three": "^0.182.0" },
-  "devDependencies": { "@playwright/test": "^1.57.0", "esbuild": "^0.27.0" }
+  "dependencies": {
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "esbuild": "^0.27.0",
+    "gltf-validator": "^2.0.0-dev.3.10"
+  }
 }

@@ -2,4 +2,14 @@ node_modules/
 dist/
 test-results/
 *.log
+_integration/review.jpg
+_integration/phase2-env/
+_integration/validator/
+_integration/edit.py
+docs/evidence/v7.2/*.png
 docs/evidence/*.png
+docs/evidence/v7.1/*.png
+_integration/yep-v7-driving-3d/
+previews/v7.1/frames/
+previews/v7.1/*.png
+previews/v7.1/*.mp4

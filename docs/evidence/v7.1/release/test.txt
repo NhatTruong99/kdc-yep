@@ -1,0 +1,25 @@
+﻿
+> we-are-one-yep-v7@7.1.0 test
+> node --test tests/core.test.cjs tests/driving.test.cjs
+
+✔ all scene boundaries and reverse seeks restore the scene deterministically (12.4011ms)
+✔ 300-second playback stops on the final screen without looping (28.9312ms)
+✔ same elapsed time at 30/60/144 FPS gives equivalent timeline (40.6706ms)
+✔ pause, speed, restart and six collectibles survive arbitrary seeks (0.6058ms)
+✔ hidden-tab delay is bounded and interactive travel stays inside story (0.3446ms)
+✔ navigation position, distance and facing derive only from absolute time (7.5934ms)
+✔ camera fits actual room bounds and uses continuous keyframes (0.8146ms)
+✔ three identities normalize visible standing bounds to the same foot anchor (37.141ms)
+✔ visitors remain inside the building corridor and separate at room stops (17.8713ms)
+✔ arc length, lane width and heading stay continuous along all five routes (362.967ms)
+✔ coach passes both arches on cue and police stop is stationary (51.7836ms)
+✔ bike fits the gap between obstacles and reaches the portal only after opening (6.7904ms)
+✔ road tiles and terrain overlap, and the camera clears the arches, tunnel and open door (1375.1512ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2576.8868

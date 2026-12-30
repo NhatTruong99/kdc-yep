@@ -1,0 +1,1494 @@
+{
+  "models": [
+    {
+      "path": "models/coach-cabin.glb",
+      "role": "Buồng lái xe khách",
+      "unit": "m",
+      "front": "-Z",
+      "nodes": {
+        "Dashboard": {
+          "sizeXYZ": [
+            3.61,
+            2.685,
+            3.4
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 13544
+        },
+        "Instruments": {
+          "sizeXYZ": [
+            1.03,
+            0.2565,
+            0.1885
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1140
+        },
+        "Mirrors": {
+          "sizeXYZ": [
+            2.594,
+            0.68,
+            0.084
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 3400
+        },
+        "Rearview": {
+          "sizeXYZ": [
+            0.3,
+            0.11,
+            0.07
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 344
+        },
+        "SideWindow": {
+          "sizeXYZ": [
+            0.008,
+            1.12,
+            2.8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 12
+        },
+        "SteeringWheel": {
+          "sizeXYZ": [
+            1.0475,
+            0.596,
+            0.4685
+          ],
+          "origin": [
+            0,
+            1.5399999618530273,
+            -0.6700000166893005
+          ],
+          "triangles": 6964
+        },
+        "Windshield": {
+          "sizeXYZ": [
+            2.26,
+            1.06,
+            0.009
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 12
+        },
+        "Wiper0": {
+          "sizeXYZ": [
+            0.82,
+            0.0435,
+            0.019
+          ],
+          "origin": [
+            -0.49000000953674316,
+            1.684999942779541,
+            -1.440000057220459
+          ],
+          "triangles": 24
+        },
+        "Wiper1": {
+          "sizeXYZ": [
+            0.82,
+            0.0435,
+            0.019
+          ],
+          "origin": [
+            0.4000000059604645,
+            1.684999942779541,
+            -1.440000057220459
+          ],
+          "triangles": 24
+        }
+      },
+      "triangles": 25464,
+      "materials": [
+        "Black",
+        "Trim",
+        "Chrome",
+        "LED",
+        "Red",
+        "Blue",
+        "Orange",
+        "White",
+        "Gold",
+        "Iron",
+        "Window",
+        "Sleeve",
+        "Skin"
+      ],
+      "textures": [
+        "textures/glass-base.jpg",
+        "textures/glass-normal.jpg",
+        "textures/glass-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F11A",
+        "F14"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/diamond-gate.glb",
+      "role": "Cổng Đảo Kim Cương",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Arch": {
+          "sizeXYZ": [
+            16.62,
+            9.6141,
+            1.8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 22560
+        },
+        "BlankBoard": {
+          "sizeXYZ": [
+            9.68,
+            1.22,
+            0.11
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 188
+        }
+      },
+      "triangles": 22748,
+      "materials": [
+        "Ivory",
+        "Kerb",
+        "Panel",
+        "Blue",
+        "White"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/wall-base.jpg",
+        "textures/wall-normal.jpg",
+        "textures/wall-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F14"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/gems.glb",
+      "role": "Sáu viên đá",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Gem0": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        },
+        "Gem1": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        },
+        "Gem2": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        },
+        "Gem3": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        },
+        "Gem4": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        },
+        "Gem5": {
+          "sizeXYZ": [
+            0.7258,
+            0.9452,
+            0.7256
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 416
+        }
+      },
+      "triangles": 2496,
+      "materials": [
+        "Aura0",
+        "White",
+        "Aura1",
+        "Aura2",
+        "Aura3",
+        "Aura4",
+        "Aura5"
+      ],
+      "textures": [],
+      "lod": [],
+      "shots": [
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/motorbike-cockpit.glb",
+      "role": "Tay lái xe máy",
+      "unit": "m",
+      "front": "-Z",
+      "nodes": {
+        "Handlebar": {
+          "sizeXYZ": [
+            1.2961,
+            0.6012,
+            0.5881
+          ],
+          "origin": [
+            0,
+            0.9800000190734863,
+            -0.6899999976158142
+          ],
+          "triangles": 7748
+        },
+        "Mirrors": {
+          "sizeXYZ": [
+            1.394,
+            0.3103,
+            0.084
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 3400
+        }
+      },
+      "triangles": 11148,
+      "materials": [
+        "Iron",
+        "Black",
+        "Trim",
+        "Red",
+        "Sleeve",
+        "Skin",
+        "Chrome",
+        "Blue",
+        "LED",
+        "Window"
+      ],
+      "textures": [
+        "textures/glass-base.jpg",
+        "textures/glass-normal.jpg",
+        "textures/glass-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F41",
+        "F44",
+        "F45",
+        "F46"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/nature-kit.glb",
+      "role": "Ba cây cọ, hai cây tán rộng, bụi cây",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Garden": {
+          "sizeXYZ": [
+            1.7389,
+            0.9314,
+            2.5453
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1484
+        },
+        "Palm0": {
+          "sizeXYZ": [
+            7.84,
+            7.9587,
+            8.6272
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 4920
+        },
+        "Palm0_LOD1": {
+          "sizeXYZ": [
+            7.4788,
+            8.0112,
+            8.0264
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 284
+        },
+        "Palm1": {
+          "sizeXYZ": [
+            8.7939,
+            9.9346,
+            8.1191
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 4920
+        },
+        "Palm1_LOD1": {
+          "sizeXYZ": [
+            8.5515,
+            9.9904,
+            8.4324
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 284
+        },
+        "Palm2": {
+          "sizeXYZ": [
+            8.0193,
+            7.3461,
+            8.7341
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 4920
+        },
+        "Palm2_LOD1": {
+          "sizeXYZ": [
+            7.9611,
+            6.9532,
+            9.0956
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 284
+        },
+        "Tree3": {
+          "sizeXYZ": [
+            6.8087,
+            8.2606,
+            6.1664
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 3104
+        },
+        "Tree3_LOD1": {
+          "sizeXYZ": [
+            6.0811,
+            7.7097,
+            6.0914
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 518
+        },
+        "Tree4": {
+          "sizeXYZ": [
+            6.7776,
+            7.7715,
+            7.142
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 3104
+        },
+        "Tree4_LOD1": {
+          "sizeXYZ": [
+            5.6135,
+            6.9105,
+            6.517
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 518
+        }
+      },
+      "triangles": 24340,
+      "materials": [
+        "Frond",
+        "Amber",
+        "Canopy",
+        "Flower",
+        "Wood",
+        "Leaves"
+      ],
+      "textures": [
+        "textures/bark-base.jpg",
+        "textures/bark-normal.jpg",
+        "textures/bark-orm.jpg",
+        "textures/leaf-base.jpg",
+        "textures/leaf-normal.jpg",
+        "textures/leaf-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/leaf-mask.png"
+      ],
+      "lod": [
+        "Palm0_LOD1",
+        "Palm1_LOD1",
+        "Palm2_LOD1",
+        "Tree3_LOD1",
+        "Tree4_LOD1"
+      ],
+      "shots": [
+        "F11A",
+        "F14",
+        "F41",
+        "F43"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/obstacle-kit.glb",
+      "role": "Vật cản",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Barrier": {
+          "sizeXYZ": [
+            2.22,
+            1.2789,
+            0.82
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 2984
+        },
+        "Cable": {
+          "sizeXYZ": [
+            2.3787,
+            0.1449,
+            0.4424
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 360
+        },
+        "Cone": {
+          "sizeXYZ": [
+            0.48,
+            0.82,
+            0.48
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 312
+        },
+        "Fan": {
+          "sizeXYZ": [
+            2.3874,
+            2.3885,
+            1.7
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 14780
+        },
+        "Fracture": {
+          "sizeXYZ": [
+            2.2083,
+            0.6401,
+            2.21
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 192
+        },
+        "Hole": {
+          "sizeXYZ": [
+            2.7805,
+            0.453,
+            2.1149
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 476
+        },
+        "Pipe": {
+          "sizeXYZ": [
+            1.7318,
+            1.7679,
+            3.8104
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 17852
+        },
+        "Puddle": {
+          "sizeXYZ": [
+            3.1,
+            0.05,
+            2.24
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 144
+        },
+        "Rubble": {
+          "sizeXYZ": [
+            3.4656,
+            1.9062,
+            2.0088
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1224
+        }
+      },
+      "triangles": 38324,
+      "materials": [
+        "Trim",
+        "Black",
+        "Gold",
+        "Amber",
+        "Orange",
+        "White",
+        "Iron",
+        "Chrome",
+        "Stone",
+        "Pool"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/glass-base.jpg",
+        "textures/glass-normal.jpg",
+        "textures/glass-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F44",
+        "F45",
+        "F46"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/portal-door.glb",
+      "role": "Vòng đá và hai cánh trượt",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Dawn": {
+          "sizeXYZ": [
+            160.0,
+            160.0,
+            1
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 188
+        },
+        "LeftDoor": {
+          "sizeXYZ": [
+            4,
+            7.8,
+            0.44
+          ],
+          "origin": [
+            -2,
+            3.5,
+            -0.9800000190734863
+          ],
+          "triangles": 2348
+        },
+        "RightDoor": {
+          "sizeXYZ": [
+            4,
+            7.8,
+            0.44
+          ],
+          "origin": [
+            2,
+            3.5,
+            -0.9800000190734863
+          ],
+          "triangles": 2348
+        },
+        "Socket0": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            3.740000009536743,
+            3.25,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "Socket1": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            1.8700000047683716,
+            5.796114921569824,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "Socket2": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            -1.8700000047683716,
+            5.796114921569824,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "Socket3": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            -3.740000009536743,
+            3.25,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "Socket4": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            -1.8700000047683716,
+            0.7038853168487549,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "Socket5": {
+          "sizeXYZ": [
+            0.9782,
+            0.9669,
+            0.12
+          ],
+          "origin": [
+            1.8700000047683716,
+            0.7038853168487549,
+            0.550000011920929
+          ],
+          "triangles": 504
+        },
+        "StoneRing": {
+          "sizeXYZ": [
+            14.5,
+            9.705,
+            1.6207
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 49908
+        }
+      },
+      "triangles": 57816,
+      "materials": [
+        "White",
+        "Trim",
+        "Panel",
+        "LED",
+        "Gold",
+        "Aura0",
+        "Aura1",
+        "Aura2",
+        "Aura3",
+        "Aura4",
+        "Aura5",
+        "Stone",
+        "Iron"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg",
+        "textures/wall-base.jpg",
+        "textures/wall-normal.jpg",
+        "textures/wall-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F47"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/resort-gate.glb",
+      "role": "Cổng resort",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Arch": {
+          "sizeXYZ": [
+            13.94,
+            8.2157,
+            1.8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 22372
+        },
+        "BlankBoard": {
+          "sizeXYZ": [
+            9.68,
+            1.22,
+            0.11
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 188
+        }
+      },
+      "triangles": 22560,
+      "materials": [
+        "Ivory",
+        "Kerb",
+        "Amber",
+        "Iron"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F11A"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/road-kit.glb",
+      "role": "Đường, lề, đèn, lan can, biển và địa hình",
+      "unit": "m",
+      "front": "-Z",
+      "nodes": {
+        "Beach": {
+          "sizeXYZ": [
+            60,
+            0.49,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 24
+        },
+        "Crossing": {
+          "sizeXYZ": [
+            8.804,
+            0.005,
+            2.3
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 180
+        },
+        "Dry": {
+          "sizeXYZ": [
+            12.64,
+            0.3515,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 516
+        },
+        "Lamp": {
+          "sizeXYZ": [
+            1.8964,
+            6.4025,
+            0.36
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1672
+        },
+        "Marker": {
+          "sizeXYZ": [
+            1.0,
+            2.7,
+            0.1
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 48
+        },
+        "NarrowVerge": {
+          "sizeXYZ": [
+            3.7,
+            0.5,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 12
+        },
+        "Rail": {
+          "sizeXYZ": [
+            0.16,
+            1.0,
+            8.085
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 120
+        },
+        "Verge": {
+          "sizeXYZ": [
+            35.0,
+            1.932,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 112
+        },
+        "Wet": {
+          "sizeXYZ": [
+            12.64,
+            0.3515,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 516
+        },
+        "WetCut": {
+          "sizeXYZ": [
+            12.64,
+            0.3515,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 480
+        }
+      },
+      "triangles": 3680,
+      "materials": [
+        "Sand",
+        "Sea",
+        "Paint",
+        "Road",
+        "Kerb",
+        "Iron",
+        "Chrome",
+        "White",
+        "Blue",
+        "Ivory",
+        "Soil",
+        "Wood",
+        "RainRoad"
+      ],
+      "textures": [
+        "textures/asphalt-base.jpg",
+        "textures/asphalt-normal.jpg",
+        "textures/asphalt-orm.jpg",
+        "textures/bark-base.jpg",
+        "textures/bark-normal.jpg",
+        "textures/bark-orm.jpg",
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/glass-base.jpg",
+        "textures/glass-normal.jpg",
+        "textures/glass-orm.jpg",
+        "textures/line-base.jpg",
+        "textures/line-normal.jpg",
+        "textures/line-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg",
+        "textures/wet-base.jpg",
+        "textures/wet-normal.jpg",
+        "textures/wet-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F11A",
+        "F14",
+        "F41",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/tunnel-entrance.glb",
+      "role": "Cửa hầm",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Arch": {
+          "sizeXYZ": [
+            38.9175,
+            11.0504,
+            9.3614
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 31904
+        },
+        "BlankBoard": {
+          "sizeXYZ": [
+            9.68,
+            1.22,
+            0.11
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 188
+        }
+      },
+      "triangles": 32092,
+      "materials": [
+        "Stone",
+        "Kerb",
+        "Panel",
+        "Amber",
+        "Black"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/wall-base.jpg",
+        "textures/wall-normal.jpg",
+        "textures/wall-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F43"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/tunnel-kit.glb",
+      "role": "Vòm, ống, đèn, cửa kỹ thuật và quạt",
+      "unit": "m",
+      "front": "-Z",
+      "nodes": {
+        "Service": {
+          "sizeXYZ": [
+            6.3625,
+            5.8775,
+            3.915
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1908
+        },
+        "Tray": {
+          "sizeXYZ": [
+            9.8255,
+            3.9065,
+            8.0641
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1388
+        },
+        "Vault": {
+          "sizeXYZ": [
+            12.1,
+            6.99,
+            8
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 1836
+        }
+      },
+      "triangles": 5132,
+      "materials": [
+        "Trim",
+        "Chrome",
+        "Gold",
+        "Iron",
+        "Black",
+        "Amber",
+        "Panel",
+        "Copper",
+        "LED"
+      ],
+      "textures": [
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg",
+        "textures/wall-base.jpg",
+        "textures/wall-normal.jpg",
+        "textures/wall-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    },
+    {
+      "path": "models/urban-kit.glb",
+      "role": "Cao ốc, cầu cạn, tường",
+      "unit": "m",
+      "front": "+Z",
+      "nodes": {
+        "Fence": {
+          "sizeXYZ": [
+            0.42,
+            1.7,
+            5.0
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 24
+        },
+        "Metro": {
+          "sizeXYZ": [
+            5.12,
+            9,
+            12
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 564
+        },
+        "Shop": {
+          "sizeXYZ": [
+            6.52,
+            10,
+            7.135
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 372
+        },
+        "Tower": {
+          "sizeXYZ": [
+            11.23,
+            29,
+            10.31
+          ],
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "triangles": 288
+        }
+      },
+      "triangles": 1248,
+      "materials": [
+        "Ivory",
+        "Iron",
+        "Kerb",
+        "Window",
+        "Trim",
+        "Red",
+        "Gold",
+        "Chrome",
+        "Panel"
+      ],
+      "textures": [
+        "textures/concrete-base.jpg",
+        "textures/concrete-normal.jpg",
+        "textures/concrete-orm.jpg",
+        "textures/glass-base.jpg",
+        "textures/glass-normal.jpg",
+        "textures/glass-orm.jpg",
+        "textures/paint-base.jpg",
+        "textures/paint-normal.jpg",
+        "textures/paint-orm.jpg",
+        "textures/plastic-base.jpg",
+        "textures/plastic-normal.jpg",
+        "textures/plastic-orm.jpg",
+        "textures/steel-base.jpg",
+        "textures/steel-normal.jpg",
+        "textures/steel-orm.jpg",
+        "textures/wall-base.jpg",
+        "textures/wall-normal.jpg",
+        "textures/wall-orm.jpg"
+      ],
+      "lod": [],
+      "shots": [
+        "F14",
+        "F41"
+      ],
+      "status": "GLTFLoader + validator + Blender reopen"
+    }
+  ],
+  "files": [
+    "art/bike1.webp",
+    "art/bike2.webp",
+    "art/cockpit.webp",
+    "art/facade-original.webp",
+    "art/handle.webp",
+    "art/kdc-back.webp",
+    "art/kdc-scooter.webp",
+    "art/kdi-back.webp",
+    "art/kdi-scooter.webp",
+    "art/police.webp",
+    "art/side.webp",
+    "art/stem-back.webp",
+    "art/tunnel-lit.webp",
+    "config/asset-manifest.json",
+    "config/camera-paths.json",
+    "config/labels.json",
+    "config/materials.json",
+    "config/scene-config.json",
+    "decals/crack.png",
+    "decals/damp.png",
+    "decals/diamond.png",
+    "decals/dirt.png",
+    "decals/entrance.png",
+    "decals/gem0.svg",
+    "decals/gem1.svg",
+    "decals/gem2.svg",
+    "decals/gem3.svg",
+    "decals/gem4.svg",
+    "decals/gem5.svg",
+    "decals/patch.png",
+    "decals/pool.png",
+    "decals/resort.png",
+    "decals/sign.png",
+    "decals/tyre.png",
+    "environments/day.hdr",
+    "environments/day.jpg",
+    "environments/rain.hdr",
+    "environments/rain.jpg",
+    "models/coach-cabin.glb",
+    "models/diamond-gate.glb",
+    "models/gems.glb",
+    "models/motorbike-cockpit.glb",
+    "models/nature-kit.glb",
+    "models/obstacle-kit.glb",
+    "models/portal-door.glb",
+    "models/resort-gate.glb",
+    "models/road-kit.glb",
+    "models/tunnel-entrance.glb",
+    "models/tunnel-kit.glb",
+    "models/urban-kit.glb",
+    "textures/asphalt-base.jpg",
+    "textures/asphalt-normal.jpg",
+    "textures/asphalt-orm.jpg",
+    "textures/bark-base.jpg",
+    "textures/bark-normal.jpg",
+    "textures/bark-orm.jpg",
+    "textures/concrete-base.jpg",
+    "textures/concrete-normal.jpg",
+    "textures/concrete-orm.jpg",
+    "textures/glass-base.jpg",
+    "textures/glass-normal.jpg",
+    "textures/glass-orm.jpg",
+    "textures/leaf-base.jpg",
+    "textures/leaf-mask.png",
+    "textures/leaf-normal.jpg",
+    "textures/leaf-orm.jpg",
+    "textures/line-base.jpg",
+    "textures/line-normal.jpg",
+    "textures/line-orm.jpg",
+    "textures/paint-base.jpg",
+    "textures/paint-normal.jpg",
+    "textures/paint-orm.jpg",
+    "textures/plastic-base.jpg",
+    "textures/plastic-normal.jpg",
+    "textures/plastic-orm.jpg",
+    "textures/steel-base.jpg",
+    "textures/steel-normal.jpg",
+    "textures/steel-orm.jpg",
+    "textures/wall-base.jpg",
+    "textures/wall-normal.jpg",
+    "textures/wall-orm.jpg",
+    "textures/wet-base.jpg",
+    "textures/wet-normal.jpg",
+    "textures/wet-orm.jpg"
+  ]
+}

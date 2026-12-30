@@ -4,6 +4,8 @@ const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const smooth=x=>(x=clamp(x),x*x*(3-2*x));
 const cubic=x=>(x=clamp(x),x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2);
 const lerp=(a,b,p)=>a+(b-a)*p;
+const GEM_TIMES=Object.freeze([255.9,260.4,264.9,269.4,273.9,278.4]);
+const gemsAt=time=>GEM_TIMES.map(hit=>time>=hit);
 class TimelineManager{
  constructor(shots,duration=300){this.shots=shots;this.duration=duration;this.time=0;this.playing=false;this.speed=1;this.mode='explore';this.target=0;}
  get scene(){return this.shots.find(s=>this.time<s.end)||this.shots.at(-1);}
@@ -14,7 +16,7 @@ class TimelineManager{
  update(dt){if(this.playing){this.time=clamp(this.time+clamp(dt,0,.1)*this.speed,0,this.duration);this.target=this.time;if(this.time===this.duration)this.pause();}else if(this.mode==='explore'){this.time=lerp(this.time,this.target,1-Math.exp(-15*clamp(dt,0,.1)));if(Math.abs(this.target-this.time)<.001)this.time=this.target;}return this.time;}
  travel(seconds){this.pause();this.target=clamp(this.target+seconds,0,this.duration);}
  jump(id){const s=this.shots.find(s=>s.id===id);if(s)this.seek(s.start);}
- get gems(){return [255.9,260.4,264.9,269.4,273.9,278.4].map(t=>this.time>=t);}
+ get gems(){return gemsAt(this.time);}
 }
 class CameraManager{
  constructor(){this.state={x:960,y:540,zoom:1};}
@@ -27,7 +29,7 @@ class MotionPath{
 }
 class AssetManager{
  constructor(shots,images,options={}){this.shots=shots;this.images=images;this.pending=new Map();this.failed=new Set();this.last=new Map();this.budget=options.budget||240*1024*1024;this.bytes=0;this.loaded=0;this.onProgress=()=>{};}
- paths(scene){const m=globalThis.YEPMedia,extra=[];if(m){if(scene?.renderer==='coach')extra.push(...m.companyTrip.images.map(p=>p.src));if(scene?.id==='F33')extra.push(...m.kickoff.slides.map(p=>p.src));if(['F37','F38'].includes(scene?.id))extra.push(...m.classroom.images.map(p=>p.src));if(['F06','F48'].includes(scene?.id))extra.push(...Object.values(m.logos).filter(Boolean));}return [...new Set([...(scene?.layers||[]).filter(l=>!l.hidden).map(l=>l.src),...(scene?.assets||[]),'art/walk.png',...extra])];}
+ paths(scene){const m=globalThis.YEPMedia,extra=[];if(['F14','F15'].includes(scene?.id))extra.push('media/facade-original.png');if(m){if(scene?.renderer==='coach')extra.push(...m.companyTrip.images.map(p=>p.src));if(scene?.id==='F33')extra.push(...m.kickoff.slides.map(p=>p.src));if(['F37','F38'].includes(scene?.id))extra.push(...m.classroom.images.map(p=>p.src));if(['F06','F48'].includes(scene?.id))extra.push(...Object.values(m.logos).filter(Boolean));}return [...new Set([...(scene?.layers||[]).filter(l=>!l.hidden).map(l=>l.src),...(scene?.assets||[]),'art/walk.png',...extra])];}
  async load(path){if(this.images[path]){this.last.set(path,performance.now());return;}if(this.pending.has(path))return this.pending.get(path);const task=(async()=>{let im;for(let attempt=0;attempt<2;attempt++){try{im=new Image();im.decoding='async';await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=reject;im.src=globalThis.YEPMedia?.replacements?.[path]||path;});await im.decode().catch(()=>{});break;}catch{im=null;}}
   if(!im){this.failed.add(path);im=document.createElement('canvas');im.width=32;im.height=18;const c=im.getContext('2d');c.fillStyle='#1a3040';c.fillRect(0,0,32,18);}
  this.images[path]=im;this.bytes+=im.width*im.height*4;this.last.set(path,performance.now());this.loaded++;this.onProgress(this.loaded,path);})().finally(()=>this.pending.delete(path));this.pending.set(path,task);return task;}
@@ -43,5 +45,5 @@ class PerformanceManager{
  report(){const sorted=[...this.samples].sort((a,b)=>a-b),pct=p=>sorted[Math.min(sorted.length-1,Math.floor(sorted.length*p))]||0,avg=this.samples.reduce((a,b)=>a+b,0)/Math.max(1,this.samples.length),tail=sorted.slice(-Math.max(1,Math.ceil(sorted.length*.01))),low=tail.reduce((a,b)=>a+b,0)/Math.max(1,tail.length);return {frames:this.samples.length,averageFPS:avg?1000/avg:0,onePercentLowFPS:low?1000/low:0,meanFrameMs:avg,p95FrameMs:pct(.95),p99FrameMs:pct(.99),meanRenderMs:this.renders.reduce((a,b)=>a+b,0)/Math.max(1,this.renders.length),longTasks:this.longTasks,heapBytes:performance.memory?.usedJSHeapSize||null};}
  dispose(){this.observer?.disconnect();}
 }
-const api={clamp,smooth,cubic,lerp,TimelineManager,CameraManager,MotionPath,AssetManager,PerformanceManager};root.YEPCore=api;if(typeof module!=='undefined')module.exports=api;
+const api={clamp,smooth,cubic,lerp,GEM_TIMES,gemsAt,TimelineManager,CameraManager,MotionPath,AssetManager,PerformanceManager};root.YEPCore=api;if(typeof module!=='undefined')module.exports=api;
 })(globalThis);

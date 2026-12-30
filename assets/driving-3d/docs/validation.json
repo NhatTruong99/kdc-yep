@@ -1,0 +1,110 @@
+{
+  "models/coach-cabin.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 25464,
+    "nodes": 9,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/diamond-gate.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 22748,
+    "nodes": 2,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/gems.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 2496,
+    "nodes": 6,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/motorbike-cockpit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 11148,
+    "nodes": 2,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/nature-kit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 24340,
+    "nodes": 11,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/obstacle-kit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 38324,
+    "nodes": 9,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/portal-door.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 57816,
+    "nodes": 10,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/resort-gate.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 22560,
+    "nodes": 2,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/road-kit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 3680,
+    "nodes": 10,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/tunnel-entrance.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 32092,
+    "nodes": 2,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/tunnel-kit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 5132,
+    "nodes": 3,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  "models/urban-kit.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 1248,
+    "nodes": 4,
+    "info": [
+      "UNUSED_OBJECT"
+    ]
+  }
+}

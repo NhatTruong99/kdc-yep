@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-30T08:52:20.240Z",
+  "build": {
+    "version": "7.1.0",
+    "builtAt": "2026-12-30T08:38:05.959Z",
+    "storySource": "ffabdf4",
+    "duration": 300,
+    "scenes": 49
+  },
+  "browser": "159.0.4402.78",
+  "renderer": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "shadingLanguage": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "parallelCompile": true,
+    "error": 0
+  },
+  "loadMs": 2044,
+  "clips": [
+    {
+      "name": "F11A",
+      "start": 56.4,
+      "length": 3.6,
+      "fps": 30,
+      "total": 108,
+      "samples": [
+        {
+          "index": 0,
+          "time": 56.4,
+          "sha256": "1675361fa2ed0fb8a3d438ccdd19488f9f255ef6ba2c986d09dab8ab525c29d0"
+        },
+        {
+          "index": 54,
+          "time": 58.199999999999996,
+          "sha256": "24045ccc8896099d00a04a2119f59b7c4ce9bdae1e4bf0eb05e7f14e1b654a68"
+        },
+        {
+          "index": 107,
+          "time": 59.96666666666667,
+          "sha256": "139ac20788c2b8f9d07645d5ec1a436e4fd1db09770d2f56b05571fb544f005f"
+        }
+      ],
+      "sha256": "9eea172c618e7f10ee01a3bd032c7598335fcb7624815402a3a81853eb2a9679",
+      "bytes": 12126038
+    },
+    {
+      "name": "F14",
+      "start": 75,
+      "length": 5,
+      "fps": 30,
+      "total": 150,
+      "samples": [
+        {
+          "index": 0,
+          "time": 75,
+          "sha256": "58e3730dcfe3e0e32ea759d492acfed2aed311d6cb1014458dd24cd311e768e7"
+        },
+        {
+          "index": 75,
+          "time": 77.5,
+          "sha256": "e3889795197ea59707fdd0b2ceef00f1c9e91a866564e49b8a6edb385fd96052"
+        },
+        {
+          "index": 149,
+          "time": 79.96666666666667,
+          "sha256": "810b86bd7245fd444308cd339936ff0dc0c7742e1230c311a7cf201f7e4b3388"
+        }
+      ],
+      "sha256": "34fbce8c79ad1cd4d96fa8b045e095060ebf812c48ee3214c565c1ad5593c7c0",
+      "bytes": 16466985
+    },
+    {
+      "name": "F41",
+      "start": 231,
+      "length": 7,
+      "fps": 30,
+      "total": 210,
+      "samples": [
+        {
+          "index": 0,
+          "time": 231,
+          "sha256": "955cb19166854bc8e12081c7ec4f44dcd70d90838dd856b5f8ee167c81367b90"
+        },
+        {
+          "index": 105,
+          "time": 234.5,
+          "sha256": "fe1982a6185a8fb0af8e2b7cf418dfef6b831cfeeedbfe5ad9ff1a242768df64"
+        },
+        {
+          "index": 209,
+          "time": 237.96666666666667,
+          "sha256": "268f30c75cfe1011e6e830b00084d548d77d9117d6b01230788632303c2e2ceb"
+        }
+      ],
+      "sha256": "0f36309da0b5ccbc60523cb7e9e697c418985d368008523c32c537244dbabc1d",
+      "bytes": 13099192
+    },
+    {
+      "name": "F43",
+      "start": 246,
+      "length": 6,
+      "fps": 30,
+      "total": 180,
+      "samples": [
+        {
+          "index": 0,
+          "time": 246,
+          "sha256": "a80b1acbaa05ea13740f307fe414180e6f48ed90c21970280af3853a95b57bf7"
+        },
+        {
+          "index": 90,
+          "time": 249,
+          "sha256": "159287a4e156a8c24bd5e71264a840fb64acd3394e8d9b805c000c8929aba13f"
+        },
+        {
+          "index": 179,
+          "time": 251.96666666666667,
+          "sha256": "954fbc4b21635d3a99a418a73521e105436722bff94e0939dbac96c8155c6171"
+        }
+      ],
+      "sha256": "5d25338ce68bdcc6df7dc734cc132d02a53ff68b08bb69e4f6b031e2756e3b4f",
+      "bytes": 20292547
+    },
+    {
+      "name": "F44-F47",
+      "start": 252,
+      "length": 36,
+      "fps": 30,
+      "total": 1080,
+      "samples": [
+        {
+          "index": 0,
+          "time": 252,
+          "sha256": "e2929352f66392018b9300eb424ab2cfddcdcc6082947d2e2cd6a0c695db7aaf"
+        },
+        {
+          "index": 540,
+          "time": 270,
+          "sha256": "9553803ab0aace560c2db74a05beb8dd9474aad21c43371eb9925a293bf6b3ec"
+        },
+        {
+          "index": 1079,
+          "time": 287.9666666666667,
+          "sha256": "e1f0c5caa9d2d4de42375a4b9ff4ed2e0d6bf94fab5c955bfa550429dbd121db"
+        }
+      ],
+      "sha256": "3981be462387963a2265514937ed7a56f05411c43326073737a8fca579e46bf2",
+      "bytes": 112906778
+    }
+  ],
+  "network": {
+    "errors": [],
+    "failures": [],
+    "external": []
+  }
+}

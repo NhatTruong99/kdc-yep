@@ -1,0 +1,4 @@
+﻿D:\KDC_YEP\YEP_Web_V6\dist
+scripts\server.cjs --open
+/d/KDC_YEP/YEP_Web_V6
+scripts/server.cjs --open

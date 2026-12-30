@@ -1,42 +1,23 @@
-# Kiểm thử V7
+# Báo cáo kiểm thử V7.1 · Phiên 3
 
-- `npm run check`: 49 cảnh, 126 asset V6 tồn tại, liên tục 300 giây; 52 file khóa không thay đổi.
-- `npm run lint`: kiểm tra cú pháp JS bằng Node, không phải ESLint hay TypeScript.
-- `npm test`: 9 test chức năng timeline, boundary, FPS independence, pause/speed, đá, path, camera, chiều cao ba nhân vật và biên hành lang/formation.
+Các báo cáo release ghi `builtAt` từ `dist/BUILD.json`. Môi trường Windows build 26300, Edge 159 headless, Node.js 24.22.1, WebGL2 trên Intel UHD/ANGLE D3D11. Playwright chặn request khác origin loopback, tắt service worker, ghi lỗi console, request thất bại và phản hồi HTTP lỗi.
 
-Browser: Edge 159.0.4402.78, chạy 2026-12-29T08:17:27.709Z; 0 lỗi JavaScript, 0 HTTP lỗi trong các request bình thường.
+Lượt cuối kiểm 193 tài nguyên runtime và 18 file tham chiếu phía nguồn. Trong 193 tài nguyên runtime có 182 file được trình phát yêu cầu khi duyệt cảnh. Cả 24 phép tua trùng PNG, kể cả mốc dừng cuối hành trình. Ba lượt phát lại từ F48 về F01 đều chạy được. SHA-256 khớp với JSON cho 62 PNG và 5 MP4 đã bàn giao.
 
-- PASS: Explore starts paused
-- PASS: Wheel advances master timeline
-- PASS: Keyboard travel
-- PASS: Hold-to-travel
-- PASS: Auto mode / pause
-- PASS: Subtitle toggle
-- PASS: Audio toggle
-- PASS: Playback speed and quality presets
-- PASS: Fullscreen enter / exit
-- PASS: All 49 scenes seek and render
-- PASS: Important scene start/end captures
-- PASS: Reverse seek through all scene boundaries
-- PASS: 1366 / 1920 / 2560 / 3840 and mobile resize
-- PASS: Tab switch / return without timeline jump
-- PASS: Real WebGL world rendered
-- PASS: All six gems collected
-- PASS: Final screen holds
-- PASS: Debug query, frame step and bounds
-- PASS: file:// offline including WebGL
-- PASS: Missing image fallback keeps story running
+| Phép thử | Dữ liệu kiểm tra |
+|---|---|
+| Check, lint và unit | 52 tệp khóa, 49 cảnh, 300 giây, 13 bài test. [Check](evidence/v7.1/release/check.txt) · [Lint](evidence/v7.1/release/lint.txt) · [Unit](evidence/v7.1/release/test.txt) |
+| Validator | 12 GLB cùng các thuộc tính và tên node. [Nhật ký](evidence/v7.1/release/test-models.txt) |
+| Cảnh và assets | 62 PNG 1920×1080, 49 điểm giữa cảnh, kiểm inventory gồm art, GLB, HDR, decal, PBR; kiểm cả ảnh tham chiếu và JSON dành cho phát triển. Mỗi ảnh có timestamp, cảnh và SHA-256 trong [JSON](evidence/v7.1/release/functional.json). |
+| Tua và tạm dừng | 3 vòng trên 8 cặp mốc, xác nhận 3 lần phát lại từ cuối. Kiểm cả hai phía mỗi lần thu đá, dừng trong lúc thu đá và mở cửa, kiểm liên tục qua 261/270/279 s. |
+| Hình học | Kiểm độ dài tile, lề/terrain, bề rộng các khoảng né, camera trong vòm, hở cổng và cửa F47. Kết hợp duyệt các [bảng ảnh](../previews/v7.1/). |
+| MIME và launcher | HEAD và byte range cho 10 phần mở rộng. Kiểm shell syntax và đường dẫn gọi Node ở Windows/Git Bash. [Launcher](evidence/v7.1/release/launchers.txt) |
+| Luồng 1× | Từ 0 đến 300 giây trên cùng trang, đủ 49 cảnh, âm thanh có tín hiệu Web Audio. [Số liệu và lỗi](evidence/v7.1/release/full-playback.json) |
+| Video | FFprobe kiểm H.264, một video track, 1920×1080, 30 FPS, số frame và thời lượng từng clip. Ba frame của mỗi clip được render lại để đối chiếu độc lập. [Video](evidence/v7.1/release/video.json) |
+| ZIP trình chiếu | Tạo thư mục giải nén sạch, so byte với `dist`, chạy 7 mốc 2D/3D và đo tín hiệu Web Audio sau thao tác bật. Kiểm trạng thái suspend khi dừng và nút mute. [Smoke](evidence/v7.1/release/extracted-smoke.json) |
 
-| Lượt phát | Tốc độ | Số cảnh thấy | Thời gian thực (s) | Đá |
-|---|---:|---:|---:|---:|
-| 1 | 1× | 49 | 303.86 | 6/6 |
-| 2 | 2× | 49 | 153.45 | 6/6 |
-| 3 | 2× | 49 | 152.85 | 6/6 |
+Quan sát trực quan cho thấy hai vòm cổng và bảng chữ đọc được trước khi vượt qua. F41 giữ cảnh sát phía trước lúc dừng và tiếp tục sau khi đường thông. F43 chuyển từ hai xe sang góc nhìn đi vào hầm. F44–F46 giữ đường và vách qua các mốc thu đá. F47 hiện lần lượt các viên đá, hai cánh mở, khung trắng vàng rồi sang cảnh hợp đoàn F48. Các mốc chính xác ngay lúc cắt giữ hình cảnh trước theo alpha của fade.
 
-Playbacks: 0 lỗi JavaScript; 0 tài nguyên lỗi. Số đo từng lượt là cửa sổ mẫu tích lũy có giới hạn, không phải benchmark độc lập. Lượt đầu chạy đồng thời một số kiểm tra giao diện nên chịu tranh chấp tài nguyên.
+Regression F47 được khoanh vùng vào hai sprite xe. [Khung tham chiếu trước sửa](evidence/v7.1/release/before-fix-F47-reference.png) · [Khung tua trước sửa](evidence/v7.1/release/before-fix-F47-seek.png) · [Ảnh sai khác trước sửa](evidence/v7.1/release/before-fix-F47-difference.png)
 
-Lượt nghiệm thu production sau chỉnh sửa hình cuối: 49/49 cảnh, 6/6 đá, 1×, 306.07 giây thực (bao gồm buffer), 0 lỗi JavaScript. Bằng chứng: evidence/final-playback-results.json. Đã xác nhận camera F44 đi phải, F45 đi trái, F47 là portal trong world 3D.
-
-Rà hình: contact sheet 49 scene, ảnh đầu/giữa/cuối 19 scene quan trọng và viewport 1366, 1920, 2560, 3840, 390 px. Đã sửa gallery tách khung, đoàn đứng chồng, subtitle sát controls, fall path và sân khấu. Một số screenshot đầu được giữ làm bằng chứng quá trình; contact sheet cuối được tạo lại từ code bàn giao. Không dùng screenshot để chứng nhận animation 8–12 frame khi asset chỉ có 4 frame.
-
-Chưa kiểm chứng đầy đủ: Chrome riêng, Safari/macOS launcher trên máy thật; projector/sound card thực; nghe duyệt tiếng Việt bởi người vận hành; GPU peak VRAM và process peak memory; clip nội bộ, file voice và slide thật. Tua nhanh có ảnh fallback không dừng phim; cần thay ảnh thiếu trước sự kiện.
+Khi tua về cùng mốc, cảnh, đồng hồ, camera, đá, trạng thái cửa và trạng thái phát phải khớp chính xác. Khung 3D phải trùng PNG. Với Canvas 2D, Chromium có thể lọc mép sprite khác nhau giữa các lần chụp. Sai số màu trung bình được giới hạn ở 0,35 trên thang 255, chênh lớn nhất ở 64 và số pixel chênh trên 8 ở 1,5% ảnh. Báo cáo ghi riêng lần khớp pixel và lần nằm trong dung sai.

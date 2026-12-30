@@ -1,0 +1,5 @@
+﻿
+> we-are-one-yep-v7@7.1.0 lint
+> node scripts/syntax.cjs
+
+Syntax OK: 44 JavaScript files.

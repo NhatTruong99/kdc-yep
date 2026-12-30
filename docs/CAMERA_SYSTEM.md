@@ -1,9 +1,16 @@
-# Camera
+# Hệ thống camera V7.1
 
-2D dùng hệ world 1920×1080. `CameraManager.fit` lấy room bounds, coverage mặc định 68%, max 2.8×. `BuildingNavigation.cameraAt` tạo keyframe overview → room → room kế → sảnh, nội suy cubic. Tâm Y clamp theo nền để không lộ ngoài canvas. Đoàn và phòng đều dùng cùng hệ tọa độ.
+`RoadSpline` lấy mẫu Catmull–Rom theo quãng đường tính bằng mét và dựng hệ trục ngang từ tiếp tuyến. `VehicleController` tính quãng đường, làn, góc nghiêng và nhấp nhô theo thời gian tuyệt đối. `DrivingCamera` dùng near 0,048 m, far 230 m, FOV cơ sở 62°. Mắt xe khách cao 2,15 m và xe máy cao 1,45 m trước khi cộng chuyển động.
 
-3D dùng PerspectiveCamera FOV 62°, near .12 m, far 210 m. Mắt bus 2.15 m; xe máy 1.45 m. Vị trí world đi theo quãng đường, có look-ahead, bob ~.018 m và roll nhẹ. CatmullRomCurve3 cung cấp độ lệch đường trục, né vật cản theo quỹ đạo định sẵn: F44 đi phải, F45 đi trái, F46 qua giữa. Các vật cản tồn tại trong world, không phải PNG dán màn hình.
+| Cảnh | Điều khiển camera và chuyển động |
+|---|---|
+| F11A | Tiến qua mặt cổng tại 58,84 s. Quét phải 58,98–60,22 s, nối sang cửa sổ F12. |
+| F14 | Quay về phía trước từ cuối F13. Qua cổng tại 78 s. Quét sang cửa sổ 78,58–80,45 s. |
+| F41 | Giảm tốc, đứng yên tại 232,68–235,90 s, sau đó tăng tốc khi cảnh sát tránh sang bên. |
+| F43 | Camera ngoài hơi cao và lệch trái rồi hạ dần. Hai xe được chiếu trên hai làn riêng. |
+| F44–F46 | Camera né phải, né trái rồi về giữa. Giữ vị trí liên tục qua 261, 270 và 279 s. |
+| F47 | Giảm tốc, nhìn lên cửa và theo các viên đá về ổ. Cửa mở từ 285 đến 286,50 s, camera đi qua sau đó. |
 
-Cổng Company Trip có cột, dầm, độ dày, texture Canvas chữ Unicode. Đọc ba dòng trước khi camera đi qua. F47 camera giảm tốc đến cánh cửa, các viên đá bay vào vị trí, hai panel mở và camera đi xuyên qua.
+Các kiểm tra hình học lấy mẫu mỗi 10 ms trên đường cổng và hầm. Bài test vật cản dùng kích thước node trong manifest. Mắt camera, bề rộng dự trù và khe cửa được kiểm theo quỹ đạo đã có. [Bài test](../tests/driving.test.cjs)
 
-Góc quay sang cửa sổ dùng wipe có quỹ đạo, giữ `art/side.png` một nữ KDC bên trái. Khoang lái/cửa sổ vẫn là composite 2D; vô lăng chưa tách để xoay riêng. Các loại camera chưa cần trong kịch bản không được tạo module rỗng.
+Camera 2D dùng không gian 1920×1080. Camera tòa nhà nội suy keyframe toàn cảnh, phòng và sảnh. Giới hạn điểm ngắm theo nền để giữ các phòng trong vùng vẽ.

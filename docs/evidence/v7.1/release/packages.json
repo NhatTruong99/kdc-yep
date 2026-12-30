@@ -1,0 +1,15 @@
+{
+  "presentation": {
+    "path": "D:\\KDC_YEP\\YEP_Web_V7_1_Presentation.zip",
+    "files": 309,
+    "bytes": 117093212,
+    "sha256": "386ce6592a4e8f0adcd668cc46e13430a2645f449f79deaa57f3cab9d469be7b",
+    "extractedSmoke": true
+  },
+  "source": {
+    "path": "D:\\KDC_YEP\\YEP_Web_V7_1_Source.zip",
+    "files": 624,
+    "bytes": 747437751,
+    "sha256": "6e2a96af960f8c17d62ded77f169a466086c37c3f4eb5405f8e189c0411889c3"
+  }
+}

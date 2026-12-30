@@ -1,0 +1,6 @@
+﻿
+> we-are-one-yep-v7@7.1.0 check
+> node check.cjs && node scripts/verify.cjs
+
+49 scenes, 126 assets, 300 seconds
+Story lock intact: 52 files, 49 scenes / 300 seconds.

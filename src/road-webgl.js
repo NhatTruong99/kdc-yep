@@ -4,11 +4,9 @@ import * as THREE from 'three';
 const W=1280,H=720, colors=[0x59dac1,0xf7bb5f,0x65b5ff,0xc0a0ff,0xff819b,0xf6e381];
 const clamp=THREE.MathUtils.clamp;
 const laneAt=sec=>sec<18?1.7*Math.sin(sec/9*Math.PI):.65*Math.sin((sec-18)/9*Math.PI*2);
-class RoadWorld{
- constructor(){
-  this.renderer=new THREE.WebGLRenderer({alpha:false,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});
-  this.renderer.setSize(W,H,false);this.renderer.setPixelRatio(1);this.renderer.outputColorSpace=THREE.SRGBColorSpace;this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.2;
-  this.renderer.shadowMap.enabled=true;this.renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+export class RoadWorld{
+ constructor(renderer){
+  this.renderer=renderer;
   this.canvas=this.renderer.domElement;this.scene=new THREE.Scene();this.camera=new THREE.PerspectiveCamera(62,16/9,.12,210);this.info={};this.materials=new Map();this.geometries=[];this.textures=[];
   this.day=new THREE.Group();this.night=new THREE.Group();this.scene.add(this.day,this.night);
   this.sun=new THREE.DirectionalLight(0xffefd0,2.1);this.sun.position.set(-24,36,5);this.sun.castShadow=true;this.sun.shadow.mapSize.set(1024,1024);Object.assign(this.sun.shadow.camera,{left:-28,right:28,top:35,bottom:-35,near:1,far:110});this.sun.shadow.bias=-.001;this.scene.add(this.sun,this.sun.target);this.ambient=new THREE.HemisphereLight(0xd2edff,0x53614b,2);this.scene.add(this.ambient);
@@ -17,7 +15,6 @@ class RoadWorld{
   this.buildRoad();this.buildDay();this.buildTunnel();this.buildGates();this.buildItems();this.buildDoor();
   this.curve=new THREE.CatmullRomCurve3([new THREE.Vector3(0,0,0),new THREE.Vector3(.6,0,-90),new THREE.Vector3(-.6,0,-180),new THREE.Vector3(.4,0,-320),new THREE.Vector3(0,0,-450)]);
   this.point=new THREE.Vector3();this.target=new THREE.Vector3();
-  this.canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();this.lost=true;});this.canvas.addEventListener('webglcontextrestored',()=>{this.lost=false;});
  }
  mat(color,glow=0){const key=color+':'+glow;if(!this.materials.has(key))this.materials.set(key,new THREE.MeshPhongMaterial({color,flatShading:true,shininess:glow?25:12,emissive:glow?color:0,emissiveIntensity:glow}));return this.materials.get(key);}
  box(group,x,y,z,w,h,d,color,glow=0){const mesh=new THREE.Mesh(this.boxGeo,this.mat(color,glow));mesh.position.set(x,y,z);mesh.scale.set(w,h,d);group.add(mesh);return mesh;}
@@ -72,7 +69,8 @@ class RoadWorld{
  }
  buildDoor(){this.door=new THREE.Group();this.door.position.z=-350;this.night.add(this.door);for(const s of [-1,1]){this.box(this.door,s*5,3,0,.4,6,.8,0x93b2bd);this.box(this.door,s*4.6,3,.4,.05,6,.05,0x91dce7,1);}this.box(this.door,0,6,0,10.5,.4,.8,0x8aaeba);this.panels=[-1,1].map(s=>this.box(this.door,s*2.4,3,0,4.8,6,.3,0x314e60));this.box(this.door,0,3,-.5,9.6,6,.1,0xd9ffff,2);}
  render(c,t,mode){
-  if(this.lost)return false;
+  if(this.canvas.width!==W)this.renderer.setSize(W,H,false);
+  this.renderer.toneMappingExposure=1.2;
   const portal=mode==='portal',tunnel=mode==='tunnel'||portal,city=mode==='city',entrance=mode==='entrance',home=mode==='home',start=tunnel?252:city?231:entrance?246:home?74.45:56.4,sec=Math.max(0,t-start);
   let distance=sec*(tunnel?12:entrance?6:home?10:10.8);
   if(portal){const p=clamp((sec-27)/9,0,1);distance=324+36*p*p*(3-2*p);}
@@ -94,7 +92,5 @@ class RoadWorld{
   this.info={renderer:'WebGL2 / Three.js',drawCalls:this.renderer.info.render.calls,triangles:this.renderer.info.render.triangles,camera:{x:this.camera.position.x,y:this.camera.position.y,z:this.camera.position.z,fov:this.camera.fov},gems:collected,textureCount:this.renderer.info.memory.textures};
   return true;
  }
- dispose(){this.geometries.forEach(g=>g.dispose());this.materials.forEach(m=>m.dispose());this.textures.forEach(t=>t.dispose());this.renderer.dispose();}
+ dispose(){this.geometries.forEach(g=>g.dispose());this.materials.forEach(m=>m.dispose());this.textures.forEach(t=>t.dispose());this.sun.shadow.dispose();this.scene.traverse(object=>{if(object.isInstancedMesh)object.dispose();});this.scene.clear();}
 }
-let world=null,unavailable=false;
-globalThis.YEPWebGL={active:false,render(c,t,mode){if(unavailable)return false;try{world??=new RoadWorld();this.active=world.render(c,t,mode);this.info=world.info;return this.active;}catch(error){unavailable=true;this.active=false;this.error=String(error);console.warn('WebGL unavailable; using Canvas fallback.',error);return false;}},dispose(){world?.dispose();world=null;},get canvas(){return world?.canvas;}};

@@ -1,11 +1,11 @@
-# WE ARE ONE · YEP V7
+# WE ARE ONE · YEP V7.1 Cinematic 3D
 
 Hành trình KDI · KDC Education · STEM Town, giữ nguyên 49 phân cảnh V6 và timeline 300 giây.
 
 ## Mở trải nghiệm
 
-- Windows: nhấp đúp **start.bat**. Nếu có Node.js, mở local server và trình duyệt; nếu chưa có, mở index.html trực tiếp.
-- Có thể mở **index.html** bằng Edge/Chrome khi không có Internet. WebGL bundle và toàn bộ ảnh đều cục bộ.
+- Windows: nhấp đúp **start.bat** để mở máy chủ cục bộ và chạy Cinematic 3D bằng Edge/Chrome. Máy cần có Node.js.
+- Mở **index.html** trực tiếp để dùng trình xem V7 offline qua `file://`.
 - macOS: `chmod +x start.command` một lần, sau đó mở `start.command`; launcher macOS chưa được chạy thử trên máy Mac thật.
 - Chọn **Bắt đầu tự chạy** để phát đủ hành trình, hoặc **Tự khám phá** để cuộn/kéo/giữ nút đi qua từng khoảnh khắc.
 
@@ -30,6 +30,8 @@ Chế độ tự chạy ẩn controls sau 2.6 giây; rê chuột để hiện l�
 
 Query: `?debug=true`, `?scene=F19&pause=1`, `?t=99&pause=1`, `?mode=presentation`, `?autoplay=1`. Autoplay bằng query không tự bật audio. Debug có frame step, FPS, camera, cache, bounds/path, layer và xuất số đo.
 
+Cinematic 3D mặc định trên máy chủ cục bộ. Dùng `?renderer=3d&scene=F11A&pause=1` và `?renderer=legacy&scene=F11A&pause=1` để so sánh cùng mốc. `?debug=true` hiển thị renderer đang vẽ.
+
 ## Phát triển / production
 
 Yêu cầu Node.js 20+ cho các lệnh bên dưới. Việc trình chiếu bản dựng không cần cài dependency.
@@ -41,11 +43,12 @@ npm run check
 npm run lint
 npm test
 npm run test:browser
+npm run test:driving
 npm run build
 npm run preview
 ```
 
-`dev`/`preview` mặc định localhost:4173, tự chọn cổng kế nếu bận. `dist/` là bản trình chiếu độc lập. Copy toàn bộ `dist` sang máy sự kiện, mở start.bat hoặc index.html. Không cần Internet/CDN/Google Fonts. `npm run lint` hiện kiểm tra cú pháp JavaScript bằng Node.
+`dev`/`preview` mặc định localhost:4173, tự chọn cổng kế nếu bận. `dist/` là bản trình chiếu độc lập. Copy toàn bộ `dist` sang máy sự kiện và mở `dist/start.bat` để dùng Cinematic 3D offline. `npm run lint` kiểm tra cú pháp JavaScript bằng Node.
 
 Browser tests dùng Playwright với Edge đã cài trên Windows; chạy `node tests/browser.cjs --full` để kiểm tra ba lần phát (1×, 2×, 2×). Test phát dài tạo kết quả trong docs/evidence. Xem báo cáo để biết chính xác những gì đã được kiểm chứng.
 
@@ -66,6 +69,8 @@ Chưa có video/voice/số liệu nội bộ chính thức. Placeholder V6 đư�
 Trước sự kiện cần thay asset theo danh sách thiếu, duyệt tiếng Việt và kiểm tra offline. Không xem bản placeholder là tư liệu nội bộ đã duyệt.
 
 ## Tài liệu
+
+[Audit V7.1](docs/AUDIT_V7_1.md) · [Nghiệm thu và bàn giao Phiên 1](docs/PHIEN_1_V7_1.md) · [Blender, cảnh lái và kiểm thử Phiên 2](docs/PHIEN_2_V7_1.md)
 
 [Audit](docs/AUDIT_V6.md) · [Kiến trúc](docs/ARCHITECTURE.md) · [Timeline](docs/SCENE_TIMELINE.md) · [Nhân vật](docs/CHARACTER_ANIMATION.md) · [Camera](docs/CAMERA_SYSTEM.md) · [Ánh sáng](docs/LIGHTING_SYSTEM.md) · [Âm thanh](docs/AUDIO_SYSTEM.md) · [Kiểm thử](docs/TEST_REPORT.md) · [Hiệu năng](docs/PERFORMANCE_REPORT.md) · [Changelog](docs/CHANGELOG_V7.md)
 

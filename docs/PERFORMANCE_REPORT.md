@@ -1,26 +1,28 @@
-# Báo cáo hiệu năng trung thực
+# Báo cáo hiệu năng V7.1 · Phiên 3
 
-Môi trường: Windows, Edge headless; số đo không thay thế máy trình chiếu thật. Không cam kết 60 FPS trên mọi máy.
+Lượt phát ngày 30/12/2026 đi từ 0 đến 300 giây, tốc độ 1×, đủ 49 cảnh, tự dừng ở cuối. Thời gian tường 309,58 giây. Bộ đo chạy trong Edge 159 headless, viewport 1920×1080, preset Auto đổi giữa High và Medium. WebGL2 báo Intel UHD Graphics qua ANGLE Direct3D11. [Dữ liệu 1× và frame time thô](evidence/v7.1/release/full-playback.json)
 
-Baseline V6: `evidence/baseline.json` chỉ đo nhịp rAF khi pause (16.50 ms) và JS heap ~1.94 MB. Nó không đo decode/GPU texture và không được dùng để khẳng định V7 nhanh hơn.
+| Chỉ số | Giá trị |
+|---|---:|
+| Số khoảng giữa hai khung `requestAnimationFrame` | 16.863 |
+| FPS trung bình | 54,47 |
+| FPS trung vị | 59,88 |
+| FPS nhóm 1% khung chậm nhất | 7,40 |
+| Frame time trung vị | 16,70 ms |
+| Frame time P95 / P99 / Max | 16,90 / 49,90 / 1.150,00 ms |
+| Draw calls 3D cao nhất | 231, F41 |
+| Tam giác 3D cao nhất | 294.064, F11A |
+| Texture WebGL resident cao nhất quan sát được | 64, F44 |
+| VRAM ước tính cao nhất lấy mẫu | 248,93 MiB |
+| JS heap cao nhất lấy mẫu | 66,81 MiB |
+| Long tasks ≥ 50 ms trong lượt phát | 98 |
+| Điều hướng đến khi ứng dụng sẵn sàng | 992 ms |
+| `DOMContentLoaded` | 394,10 ms |
 
-Các đoạn render đo cùng cách, rAF đang phát; mỗi bản 180 frame/cảnh, không chạy lại đồng thời bài test khác.
+`compileAsync` đo từ lúc gọi đến lúc hoàn tất theo từng world, với coast 886,80 ms, diamond 5,20 ms, rain 283,90 ms, entrance 491,20 ms và tunnel 357,40 ms. Edge báo có `KHR_parallel_shader_compile`. Phép đo bao gồm thời gian chờ lập lịch và các chương trình dùng lại. Một số shader biến thể chỉ được dùng khi vẽ khung thật.
 
-| Bản / cảnh | FPS TB | 1% low FPS | Frame TB ms | P95 ms | P99 ms | Render CPU TB ms |
-|---|---:|---:|---:|---:|---:|---:|
-| V6 / F19 | 60.00 | 59.00 | 16.67 | 16.80 | 16.90 | 1.33 |
-| V6 / F11A | 59.01 | 23.98 | 16.95 | 16.80 | 33.30 | 1.76 |
-| V6 / F45 | 60.01 | 59.17 | 16.66 | 16.80 | 16.90 | 1.24 |
-| V6 / F48 | 60.00 | 59.00 | 16.67 | 16.80 | 16.80 | 0.15 |
-| V7 / F19 | 59.01 | 23.95 | 16.95 | 16.90 | 33.40 | 0.94 |
-| V7 / F11A | 55.65 | 8.59 | 17.97 | 17.00 | 116.40 | 2.43 |
-| V7 / F45 | 60.00 | 57.47 | 16.67 | 16.80 | 17.00 | 1.42 |
-| V7 / F48 | 60.00 | 58.82 | 16.67 | 16.90 | 17.00 | 0.32 |
+FPS đo từ khoảng cách giữa các callback rAF ở tiền cảnh. 1% low là nghịch đảo của thời gian trung bình của 1% khoảng khung dài nhất. Mẫu giữ cả khung trên 500 ms. Đồng hồ trình phát giới hạn bước cập nhật tối đa 100 ms, nên các khung dài có thể kéo dài thời gian tường. Chênh lệch 9,58 giây và 1% low 7,40 FPS ghi nhận giật ngắn trong lượt đo. Không có ngưỡng FPS hoặc thời gian khung được quy định cho máy kiểm thử này.
 
-Lượt production cuối, 1× toàn bộ hành trình: FPS TB 58.44, 1% low 16.32, P95 16.80 ms, P99 16.90 ms. Cache ảnh đang giữ 236.3 MiB. Đây là RAM ước tính từ width×height×4, không phải phép đo peak RSS/VRAM. 1% low lấy trung bình 1% frame chậm nhất; giá trị cùng tên trong ba lượt thử sớm là 1000/P99 (ước lượng cũ), không dùng để so sánh.
+Draw calls và tam giác lấy từ Three.js ở lượt dựng cảnh 3D. Bộ đếm draw calls cộng lượt FXAA. Cache GPU được ước tính từ texture và kích thước mip, buffer hình học/instance và bộ đệm canvas. Mẫu heap và VRAM lấy mỗi 500 ms. Bộ nhớ thực trên thiết bị, driver và công cụ hệ thống chưa được đo. Audio analyser ghi nhận biên độ đỉnh 0,104 sau khi bấm bắt đầu.
 
-Các tối ưu có code: scene loading thay cho decode toàn bộ, cache budget mềm, prefetch 2 cảnh, no redraw khi pause, throttle HUD, instancing, dùng chung geometry/material, preset resolution. Dữ liệu WebGL draw calls/triangles và camera hiện trong developer; nút xuất JSON ghi FPS, frame time, long tasks và JS heap nếu browser hỗ trợ.
-
-Chưa kiểm chứng: peak process memory, GPU texture memory thực, 4K native trên màn chiếu, before/after peak VRAM. Các background gốc 2304×1296 không có chi tiết 4K thật. WebGL render buffer 1280×720 được composite vào Canvas; đây là giới hạn chất lượng cần cân đối với hiệu năng.
-
-Đo tại sự kiện: mở `?debug=true`, bật High rồi Ultra, chạy đủ 5 phút ba lần, xuất JSON mỗi lần, ghi CPU/GPU và độ phân giải; dùng Edge/Chrome Performance + Memory để đo long task, heap, GPU; kiểm tra âm thanh, nhiệt độ máy và nguồn điện. Chọn Medium/Low nếu frame time thường xuyên vượt 33.3 ms.
+Video preview xuất từng khung ở timeline 30 FPS. Thời gian xuất phụ thuộc render, readback, nén JPEG trung gian và FFmpeg. Các file MP4 dùng để duyệt hình ảnh.

@@ -1,0 +1,405 @@
+{
+  "browser": "159.0.4402.78",
+  "context": {
+    "count": 1,
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A8) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "frames": {
+    "254": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F44",
+      "world": "tunnel",
+      "time": 254,
+      "drawCalls": 127,
+      "triangles": 95504,
+      "textureCount": 44,
+      "models": [
+        "road-kit",
+        "motorbike-cockpit",
+        "tunnel-kit",
+        "obstacle-kit",
+        "gems",
+        "portal-door"
+      ],
+      "camera": {
+        "x": 1.159752449561411,
+        "y": 1.4474289695164493,
+        "z": -24.008229532301648,
+        "fov": 62,
+        "pan": 0
+      },
+      "distance": 24,
+      "lane": 1.17578125,
+      "gems": 0,
+      "collected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "gemColors": [
+        "#329AFF",
+        "#FF8427",
+        "#00ECBF",
+        "#FF3159",
+        "#B970FF",
+        "#FFD436"
+      ],
+      "headlightAngle": 0.46,
+      "playerGems": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "258": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F44",
+      "world": "tunnel",
+      "time": 258,
+      "drawCalls": 117,
+      "triangles": 95862,
+      "textureCount": 44,
+      "models": [
+        "road-kit",
+        "motorbike-cockpit",
+        "tunnel-kit",
+        "obstacle-kit",
+        "gems",
+        "portal-door"
+      ],
+      "camera": {
+        "x": 4.3067901877634736,
+        "y": 1.4427589924357571,
+        "z": -71.73393883231901,
+        "fov": 62,
+        "pan": 0
+      },
+      "distance": 72,
+      "lane": 1.6247230320699708,
+      "gems": 1,
+      "collected": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "gemColors": [
+        "#329AFF",
+        "#FF8427",
+        "#00ECBF",
+        "#FF3159",
+        "#B970FF",
+        "#FFD436"
+      ],
+      "headlightAngle": 0.505,
+      "playerGems": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "56.8": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F11A",
+      "world": "coast",
+      "time": 56.8,
+      "drawCalls": 186,
+      "triangles": 289944,
+      "textureCount": 37,
+      "models": [
+        "road-kit",
+        "coach-cabin",
+        "nature-kit",
+        "resort-gate"
+      ],
+      "camera": {
+        "x": 0.08191074319679431,
+        "y": 2.161703088672035,
+        "z": -1.3797771619650898,
+        "fov": 62,
+        "pan": 0
+      },
+      "distance": 1.3797771619650898,
+      "lane": 0.08191074319679431,
+      "gems": 0,
+      "collected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "playerGems": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "58.5": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F11A",
+      "world": "coast",
+      "time": 58.5,
+      "drawCalls": 174,
+      "triangles": 274284,
+      "textureCount": 37,
+      "models": [
+        "road-kit",
+        "coach-cabin",
+        "nature-kit",
+        "resort-gate"
+      ],
+      "camera": {
+        "x": -0.1050090548826239,
+        "y": 2.140198416189731,
+        "z": -18.597616320308692,
+        "fov": 70.91276951316402,
+        "pan": 0
+      },
+      "distance": 18.597616320308692,
+      "lane": -0.1050090548826239,
+      "gems": 0,
+      "collected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "playerGems": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "58.84": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F11A",
+      "world": "coast",
+      "time": 58.84,
+      "drawCalls": 170,
+      "triangles": 270344,
+      "textureCount": 37,
+      "models": [
+        "road-kit",
+        "coach-cabin",
+        "nature-kit",
+        "resort-gate"
+      ],
+      "camera": {
+        "x": -0.13562503266883263,
+        "y": 2.152823506303751,
+        "z": -26.39916133185384,
+        "fov": 64.24085929540777,
+        "pan": 0
+      },
+      "distance": 26.4,
+      "lane": -0.10081252120587576,
+      "gems": 0,
+      "collected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "playerGems": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "59.5": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F11A",
+      "world": "coast",
+      "time": 59.5,
+      "drawCalls": 164,
+      "triangles": 268924,
+      "textureCount": 37,
+      "models": [
+        "road-kit",
+        "coach-cabin",
+        "nature-kit",
+        "resort-gate"
+      ],
+      "camera": {
+        "x": 0.0046752760897103805,
+        "y": 2.156713275056847,
+        "z": -39.12194202879624,
+        "fov": 62,
+        "pan": 0.38008123258702564
+      },
+      "distance": 39.12245537567486,
+      "lane": 0.024736244023869088,
+      "gems": 0,
+      "collected": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "playerGems": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "255.9": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F44",
+      "world": "tunnel",
+      "time": 255.9,
+      "drawCalls": 114,
+      "triangles": 92152,
+      "textureCount": 44,
+      "models": [
+        "road-kit",
+        "motorbike-cockpit",
+        "tunnel-kit",
+        "obstacle-kit",
+        "gems",
+        "portal-door"
+      ],
+      "camera": {
+        "x": 1.908677836786859,
+        "y": 1.4390481096190666,
+        "z": -46.74211932568431,
+        "fov": 62,
+        "pan": 0
+      },
+      "distance": 46.80000000000007,
+      "lane": 1.72,
+      "gems": 1,
+      "collected": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "gemColors": [
+        "#329AFF",
+        "#FF8427",
+        "#00ECBF",
+        "#FF3159",
+        "#B970FF",
+        "#FFD436"
+      ],
+      "headlightAngle": 0.505,
+      "playerGems": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    },
+    "260.4": {
+      "renderer": "WebGL2 / Three.js · Cinematic 3D",
+      "backend": "3d",
+      "scene": "F44",
+      "world": "tunnel",
+      "time": 260.4,
+      "drawCalls": 104,
+      "triangles": 81320,
+      "textureCount": 44,
+      "models": [
+        "road-kit",
+        "motorbike-cockpit",
+        "tunnel-kit",
+        "obstacle-kit",
+        "gems",
+        "portal-door"
+      ],
+      "camera": {
+        "x": 7.2325058307703936,
+        "y": 1.4405488951675425,
+        "z": -100.78360338281496,
+        "fov": 62,
+        "pan": 0
+      },
+      "distance": 100.79999999999973,
+      "lane": 0.1343104373177937,
+      "gems": 2,
+      "collected": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "gemColors": [
+        "#329AFF",
+        "#FF8427",
+        "#00ECBF",
+        "#FF3159",
+        "#B970FF",
+        "#FFD436"
+      ],
+      "headlightAngle": 0.55,
+      "playerGems": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "error": ""
+    }
+  },
+  "fallback": {
+    "missingGate": "legacy",
+    "tunnel": "3d"
+  },
+  "errors": [],
+  "failures": [],
+  "external": []
+}
