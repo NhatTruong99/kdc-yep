@@ -6,6 +6,5 @@ globalThis.YEPMedia={
  classroom:{images:[]},
  logos:{kdi:'',kdc:'',stem:''},
  subtitles:{},
- voice:[],
- replacements:{}
+ replacements:{'media/pair.webp':'media/pair-match-close.png'}
 };

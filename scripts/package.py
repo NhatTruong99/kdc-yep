@@ -23,7 +23,7 @@ RUNTIME_FILES = {'BUILD.json', 'scripts/server.cjs', 'src/core.js', 'src/visual.
 )
 RUNTIME_3D = {'models', 'textures', 'decals', 'environments'}
 OMIT_EXTENSIONS = {'.zip', '.7z', '.tar', '.gz', '.bak', '.old', '.tmp', '.log', '.pyc'}
-COMPRESSED_EXTENSIONS = {'.blend', '.jpeg', '.jpg', '.mp4', '.png', '.webp'}
+COMPRESSED_EXTENSIONS = {'.blend', '.jpeg', '.jpg', '.mp3', '.mp4', '.png', '.webp'}
 
 
 def sha256(file):
@@ -55,6 +55,7 @@ def presentation_files():
         relative = file.relative_to(DIST)
         parts = relative.parts
         accepted = (relative.as_posix() in RUNTIME_FILES or parts[0] in RUNTIME_DIRS
+                    or parts[:2] in {('assets', 'audio'), ('assets', 'fonts'), ('assets', 'v7')}
                     or len(parts) == 4 and parts[:2] == ('assets', 'driving-3d') and parts[2] in RUNTIME_3D)
         if not accepted or not allowed(file) or file.suffix.lower() in {'.blend', '.py', '.cjs'} and relative.as_posix() != 'scripts/server.cjs':
             raise ValueError(f'Unexpected runtime file: {relative}')
@@ -64,6 +65,7 @@ def presentation_files():
 def archive_files(target, base, files, presentation=False):
     entries = {file.relative_to(base).as_posix(): file for file in files}
     required = {'index.html', 'scripts/server.cjs', 'start.bat', 'start.command'}
+    required |= {'config/edit.js', 'assets/audio/music/we-are-one.mp3', 'assets/fonts/be-vietnam-pro/OFL.txt'}
     required |= {'BUILD.json'} if presentation else {'package-lock.json', 'tests/release.cjs', 'docs/DELIVERY_REPORT.md'}
     if missing := required - entries.keys():
         raise ValueError(f'Incomplete archive: {sorted(missing)}')

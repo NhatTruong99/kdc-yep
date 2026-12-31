@@ -9,7 +9,7 @@ Hành trình KDI · KDC Education · STEM Town, giữ nguyên 49 phân cảnh V6
 - macOS: `chmod +x start.command` một lần, sau đó mở `start.command`; launcher macOS chưa được chạy thử trên máy Mac thật.
 - Chọn **Bắt đầu tự chạy** để phát đủ hành trình, hoặc **Tự khám phá** để cuộn/kéo/giữ nút đi qua từng khoảnh khắc.
 
-Nhấp bắt đầu cũng kích hoạt âm thanh theo quy định trình duyệt. Nếu máy không có giọng tiếng Việt offline, chỉ có SFX và phụ đề. Cần bổ sung voice đã duyệt để bảo đảm lời đọc.
+Nhấp **Bắt đầu tự chạy** để phát ở 1× và kích hoạt nhạc nền offline, hiệu ứng, âm thanh môi trường. Phụ đề và hội thoại hiển thị trực tiếp trong cảnh.
 
 ## Thao tác
 
@@ -54,13 +54,14 @@ Browser tests dùng Playwright với Edge đã cài trên Windows; chạy `node 
 
 ## Cấu hình và tư liệu
 
-- `config/media.js`: recap MP4, ảnh, slide, logo, file thoại, subtitle override. Xem [hướng dẫn thay tư liệu](docs/MEDIA_REPLACEMENT.md).
+- `config/media.js` cấu hình recap MP4, ảnh, slide, logo và phụ đề thay thế. [Hướng dẫn thay tư liệu](docs/MEDIA_REPLACEMENT.md)
+- `config/edit.js` ghi các mốc timing của bản trình chiếu. Các mốc này được dùng cho hình, phụ đề, điều khiển timeline và âm thanh.
 - `config/experience.js`: chiều cao chuẩn, chapter, camera, effect, âm lượng và quality.
 - `config/characters.js`: visible bounds từng sprite/ô. Không thay nhận diện ba nhân vật.
 - `timeline.json`, `data.js`, `layouts/*.json`, `YEP_V6.srt`: dữ liệu V6 được khóa SHA-256. `npm run check` phát hiện thay đổi ngoài ý muốn.
 - `layers.html`: công cụ layout tĩnh V6, dành cho phát triển; không thay kịch bản khi chưa được duyệt.
 
-Chưa có video/voice/số liệu nội bộ chính thức. Placeholder V6 được giữ. Các sprite hiện có chỉ đủ bốn pha đi bộ; phần wave/high-five/clap và nền parallax đầy đủ còn cần thêm asset. Xem [ASSET_GAPS](docs/ASSET_GAPS.md) trước khi nghiệm thu chất lượng nghệ thuật.
+Clip recap và slide số liệu nội bộ vẫn dùng hình và biểu đồ minh họa trong dự án. [Danh sách tư liệu](docs/ASSET_GAPS.md)
 
 ## Trình chiếu màn hình lớn
 

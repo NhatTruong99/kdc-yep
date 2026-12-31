@@ -20,7 +20,7 @@
   <div class="gate-content"><p class="eyebrow">YEAR END PARTY <span>2025 — 2026</span></p><h1>WE ARE<br><em>ONE.</em></h1><p class="gate-description">Ba sắc áo. Một hành trình.<br>Cùng nhìn lại những khoảnh khắc đã làm nên chúng ta.</p>
    <div class="company-list"><span><i class="kdi"></i>KDI</span><span><i class="kdc"></i>KDC EDUCATION</span><span><i class="stem"></i>STEM TOWN</span></div>
    <div class="start-actions"><button id="start-auto" class="primary">Bắt đầu tự chạy <span>↗</span></button><button id="start-explore" class="secondary">Tự khám phá <span>→</span></button></div>
-   <p class="gate-note">05 phút <b>·</b> Nên bật âm thanh <b>·</b> Cuộn hoặc dùng phím ← → để khám phá</p>
+   <p class="gate-note">5 phút <b>·</b> Nên bật âm thanh <b>·</b> Cuộn hoặc dùng phím ← → để khám phá</p>
   </div><div class="gate-index" aria-hidden="true">MỖI KHOẢNH KHẮC<br>LÀ MỘT PHẦN CỦA CHÚNG TA.</div>
  </section>
  <div id="status" role="status"><div class="loader-emblem"><i></i><i></i><i></i></div><p id="message">Đang chuẩn bị hành trình</p><progress id="loading" max="100" value="0"></progress><span id="load-caption">KDI · KDC Education · STEM Town</span></div>
@@ -29,7 +29,7 @@
  <aside id="options" class="panel" hidden aria-label="Tùy chọn">
   <div class="panel-heading">Trình chiếu <button id="close-options" aria-label="Đóng tùy chọn">×</button></div>
   <label>Chuyển đến cảnh<select id="scene" aria-label="Chọn cảnh"></select></label>
-  <div class="option-row"><label>Tốc độ<select id="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><label>Chất lượng<select id="quality"><option value="auto">Tự động</option><option value="low">Low · 720p</option><option value="medium">Medium · 900p</option><option value="high">High · 1080p</option><option value="ultra">Ultra · 1440p</option></select></label></div>
+  <div class="option-row"><label>Tốc độ<select id="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".85">0.85×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><label>Chất lượng<select id="quality"><option value="auto">Tự động</option><option value="low">Low · 720p</option><option value="medium">Medium · 900p</option><option value="high">High · 1080p</option><option value="ultra">Ultra · 1440p</option></select></label></div>
   <button id="restart" class="panel-action">↺ Phát lại từ đầu</button><button id="present" class="panel-action">⛶ Trình chiếu toàn màn hình</button><a href="?debug=true" class="panel-link">Mở chế độ phát triển ↗</a><p>Space: phát / dừng · F: toàn màn hình<br>M: âm thanh · C: phụ đề · Esc: đóng tùy chọn</p>
  </aside>
  <aside id="debug" hidden><div class="debug-title">V7 · DEVELOPER <span id="debug-scene"></span></div><pre id="stats"></pre><div class="debug-buttons"><button id="frame-back">−1 frame</button><button id="frame-next">+1 frame</button><button id="bounds" aria-pressed="false">Bounds / path</button><button id="export-stats">Xuất số đo</button></div><div id="layer-list"></div><a href="layers.html">Mở công cụ bố cục ↗</a></aside>
@@ -40,5 +40,5 @@
  </footer>
  <div id="aria-scene" class="sr-only" role="status" aria-live="polite"></div>
 </main>
-<script src="data.js"></script><script src="config/experience.js"></script><script src="config/media.js"></script><script src="config/characters.js"></script><script src="src/core.js"></script><script src="src/visual.js"></script><script src="vendor/road-webgl.js"></script><script src="sound.js"></script><script src="road.js"></script><script src="engine.js"></script><script src="preview.js"></script>
+<script src="data.js"></script><script src="config/experience.js"></script><script src="config/edit.js"></script><script src="config/media.js"></script><script src="config/characters.js"></script><script src="config/sprites-v7.js"></script><script src="src/core.js"></script><script src="src/visual.js"></script><script src="vendor/road-webgl.js"></script><script src="sound.js"></script><script src="road.js"></script><script src="engine.js"></script><script src="preview.js"></script>
 </body></html>

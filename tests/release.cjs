@@ -9,6 +9,8 @@ const { open, serve, assertClean, withBrowser } = require('./release-browser.cjs
 const { shots, assets, duration } = require('../timeline.json');
 const manifest = require('../assets/driving-3d/config/asset-manifest.json');
 const { GEM_TIMES } = require('../src/core.js');
+require('../config/edit.js');
+const { toShow, toSource } = YEPEdit;
 
 const root = path.resolve(process.env.YEP_ROOT || 'dist');
 const evidence = path.resolve(process.env.YEP_EVIDENCE || 'docs/evidence/v7.1/release');
@@ -19,10 +21,11 @@ const times = [54,56.39,56.4,56.8,57.2,57.5,58,58.5,58.84,59,59.5,59.99,60,60.2,
   246,247,249,251.9,252,254,255.8,255.9,256,260.4,260.99,261,264.9,269.4,269.99,270,
   273.9,276,278.4,278.99,279,280,282,284,285,286,286.5,287,287.9,288,299.99];
 const stills = { F11A: 57.5, F14: 77, F41: 234, F43: 249, F44: 256, F45: 264.9, F46: 273.9, F47: 286.5 };
-const clips = [['F11A', 56.4, 3.6], ['F14', 75, 5], ['F41', 231, 7], ['F43', 246, 6], ['F44-F47', 252, 36]];
+const clips = [['F11A',56.4,60], ['F14',75,80], ['F41',231,238], ['F43',246,252], ['F44-F47',252,288]]
+  .map(([id,start,end]) => [id,toShow(start),Number((toShow(end)-toShow(start)).toFixed(3))]);
 const cinematic = new Set(['F11A','F12','F13','F14','F15','F41','F43','F44','F45','F46','F47']);
 const sceneAt = time => shots.find(shot => time < shot.end) || shots.at(-1);
-const expect3D = (id, t) => cinematic.has(id) && (id !== 'F12' || t < 60.22) &&
+const expect3D = (id, t) => cinematic.has(id) && (id !== 'F12' || t < 60.11) &&
   (id !== 'F13' || t >= 74.1) && (id !== 'F15' || t < 80.45);
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
@@ -39,7 +42,7 @@ function checkFrame(time, frame) {
   assert.equal(frame.error, '', `${id} at ${time}`);
   assert.equal(frame.info?.backend === '3d', expect3D(id, time), `${id} at ${time}`);
   if (frame.info?.backend === '3d') {
-    assert.equal(frame.info.time, time);
+    assert(Math.abs(frame.info.time-time)<1e-7);
     assert(frame.info.drawCalls > 0 && frame.info.textureCount > 0);
     assert.deepEqual(frame.info.collected, GEM_TIMES.map(hit => time >= hit));
   }
@@ -47,7 +50,8 @@ function checkFrame(time, frame) {
 
 async function mimeChecks() {
   const types = { glb:'model/gltf-binary', hdr:'image/vnd.radiance', ktx2:'image/ktx2', js:'text/javascript',
-    json:'application/json', webp:'image/webp', png:'image/png', svg:'image/svg+xml', mp4:'video/mp4', wav:'audio/wav' };
+    json:'application/json', webp:'image/webp', png:'image/png', svg:'image/svg+xml', mp4:'video/mp4', wav:'audio/wav',
+    mp3:'audio/mpeg', ttf:'font/ttf' };
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'yep-mime-'));
   let server;
   try {
@@ -97,7 +101,7 @@ async function seek(page, time, snapshot = false) {
     return { scene:YEPApp.player.scene.id, info:YEPWebGL.info, error:YEPWebGL.error,
       time:YEPApp.player.time, gems:YEPApp.player.gems, backend: YEPWebGL.info?.backend,
       data:snapshot ? YEPApp.snapshot().toDataURL() : null, playing:YEPApp.player.playing };
-  }, { t:time, snapshot });
+  }, { t:toShow(time), snapshot });
 }
 
 async function rasterDifference(page, expected, actual) {
@@ -132,7 +136,7 @@ async function rasterDifference(page, expected, actual) {
 
 async function functional(browser, base, smoke) {
   const { page, network, received, loadMs } = await open(browser, base, '?t=0&pause=1&capture=1', smoke);
-  const capture = time => page.evaluate(t => YEPApp.capture(t), time);
+  const capture = time => page.evaluate(t => YEPApp.capture(t), toShow(time));
   const checkpoints = {};
   const actualTimes = smoke ? [0, 57.5, 86, 234, 255.9, 286.5, 299.99] : times;
   if (!smoke) fs.mkdirSync(path.join(previews, 'frames'), { recursive: true });
@@ -160,7 +164,9 @@ async function functional(browser, base, smoke) {
     await page.waitForFunction(() => {
       const { context, analyser, values } = qaAudio;
       analyser.getFloatTimeDomainData(values);
-      return context.state === 'running' && values.some(value => Math.abs(value) > .002);
+      const { music } = YEPApp.sound;
+      return context.state === 'running' && values.some(value => Math.abs(value) > .002) &&
+        !music.paused && !music.error && Math.abs(music.currentTime - YEPApp.player.time) < .3;
     });
     await page.click('#play');
     await page.waitForFunction(() => qaAudio.context.state === 'suspended');
@@ -185,7 +191,7 @@ async function functional(browser, base, smoke) {
   const stable = new Map();
   for (const time of [0,300,280,254,287,56.4,79,58,255.9,286]) {
     const frame = await seek(page, time, true);
-    assert.equal(frame.time, time);
+    assert.equal(frame.time, toShow(time));
     stable.set(time, frame);
   }
   const seekComparisons = [];
@@ -317,7 +323,7 @@ async function video(browser, base) {
       for (let index = 0; index < total; index++) {
         const time = start + index / fps;
         const frame = await page.evaluate(t => YEPApp.capture(t, 'image/jpeg'), time);
-        checkFrame(time, frame);
+        checkFrame(toSource(time), frame);
         const jpeg = pixels(frame.data);
         if (index === 0 || index === total - 1 || index === Math.floor(total / 2)) samples.push({ index, time, sha256:digest(jpeg) });
         await Promise.race([streamFailed,

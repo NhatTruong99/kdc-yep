@@ -1,0 +1,43 @@
+{
+  "browser": "159.0.4402.78",
+  "date": "2026-12-31T02:16:18.218Z",
+  "mode": "functional and visual",
+  "checks": [
+    "Explore starts paused",
+    "Wheel advances master timeline",
+    "Keyboard travel",
+    "Hold-to-travel",
+    "Auto mode / pause",
+    "Subtitle toggle",
+    "Audio toggle",
+    "Playback speed and quality presets",
+    "Fullscreen enter / exit",
+    "All 49 scenes seek and render",
+    "Important scene start/end captures",
+    "Reverse seek through all scene boundaries",
+    "1366 / 1920 / 2560 / 3840 and mobile resize",
+    "Tab switch / return without timeline jump",
+    "Real WebGL world rendered",
+    "Tunnel steers right then left",
+    "World-space final portal",
+    "All six gems collected",
+    "Final screen holds",
+    "Debug query, frame step and bounds",
+    "file:// offline including WebGL",
+    "Missing image fallback keeps story running"
+  ],
+  "errors": [],
+  "failed": [],
+  "initialLoadMs": 281,
+  "performance": {
+    "frames": 79,
+    "averageFPS": 51.52285919259114,
+    "onePercentLowFPS": 7.4962518740629696,
+    "meanFrameMs": 19.40886075949367,
+    "p95FrameMs": 16.800000000000182,
+    "p99FrameMs": 133.39999999999998,
+    "meanRenderMs": 0.09999999701976776,
+    "longTasks": 2,
+    "heapBytes": 3972484
+  }
+}

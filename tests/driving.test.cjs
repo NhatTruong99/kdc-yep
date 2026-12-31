@@ -96,3 +96,13 @@ test('road tiles and terrain overlap, and the camera clears the arches, tunnel a
     }
   }
 });
+
+test('coach looks right on the coast and left after Diamond Island',async()=>{
+  const { DrivingCamera } = await import('../src/driving-3d/DrivingCamera.js');
+  for(const [id,kind,time,sign] of [['F11A','coast',59.65,1],['F14','diamond',79.62,-1]]){
+    const v=await vehicle(id,kind);
+    const camera=new DrivingCamera();
+    const pose=camera.sample(v.spline,paths[id],kind,time,v.sample(time));
+    assert.equal(Math.sign(pose.pan),sign);
+  }
+});

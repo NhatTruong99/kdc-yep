@@ -20,5 +20,6 @@ globalThis.YEPConfig={
  gems:['Đoàn kết','Sáng tạo','Thích ứng','Kiên trì','Đồng hành','Bứt phá'],
  camera:{roadFov:62,roadEye:2.15,bikeEye:1.45,roomCoverage:.68},
  effects:{rain:180,dust:32,confetti:90,vignette:.16},
- audio:{master:.5,voice:1,ambience:.22,vehicle:.22,footsteps:.4,ui:.25,effects:.45}
+ audio:{score:'assets/audio/music/we-are-one.mp3',music:.67,master:.52,
+  ambience:.25,vehicle:.22,footsteps:.34,ui:.28,effects:.48}
 };

@@ -1,15 +1,26 @@
-# Asset còn thiếu / chất lượng chưa đạt mục tiêu cuối
+# Tài nguyên 2.5D và phần còn thiếu
 
-| Ưu tiên | Asset / hạn chế | Đề xuất kích thước, định dạng, frame | Vị trí dự kiến / scene |
-|---|---|---|---|
-| P0 nội dung | Recap chính thức, voice được duyệt, số liệu kinh doanh chưa có | MP4 H.264 1080p 10 s; WAV 48 kHz; slide 1920×1080 | `media/opening/`, `media/voice/`, `media/kickoff/`; F01, thoại, F33 |
-| P1 | Walk/run chỉ 4 pha, còn chân trượt nhẹ và phong cách khác sprite đứng | PNG RGBA 320×320/ô, walk 8–12, run 8–12; 3 hàng nhân vật + học sinh | `art/walk.png` hoặc atlas mới; F09, F17–F29, F31 |
-| P1 | High-five, landing, clap, wave, talk, turn chưa có chuỗi frame thực đầy đủ | PNG atlas 384×384/ô; idle 4–6, high-five 8–12, land 3–5, clap 6–8, wave 6–10 | `characters/animations/`; F05–F09, phòng ban, sân khấu, F40, F48 |
-| P1 | Bus/cockpit/window là composite: người ngồi, tóc, mắt, tay lái chưa rig độc lập | PNG RGBA 2304×1296 tách cabin/window/wheel/arms/face; 6–10 frame ngồi | `art/`; F10–F15 |
-| P1 | Nền 2D đa phần không tách sky/far/mid/foreground; chưa đủ parallax thực ở mọi cảnh | 3–5 layer WebP/PNG 3840×2160, bù phần bị che | `background/layers/`; HQ, cầu, trường, hội trường |
-| P1 | Nhóm tạm biệt và crowd dùng ảnh ghép, chưa có clip riêng từng học sinh | PNG RGBA 320×320/ô, wave 6–10, clap 6–8 | `characters/students/`; F31–F40 |
-| P2 | Một số nền 2304×1296 đã upscale từ V4; không phải chi tiết 4K thật | Tranh/ảnh gốc 3840×2160 trở lên, không upscale để báo đạt | `background/`; toàn hành trình |
-| P2 | WebGL procedural dùng mô hình đơn giản, chưa đạt art direction REPLACED | GLB low-poly có quyền sử dụng hoặc mesh/texture nguyên bản 2K | `media/models/`; F11A, F14, F41, F44–F47 |
-| P2 | SFX procedural chưa có keyboard/crowd/trẻ em/xe riêng chất lượng thu âm | WAV mono/stereo 48 kHz, loop sạch; không nhạc | `media/audio/`; văn phòng, sân khấu, trường, đường |
+| Bộ ảnh | Tích hợp trong V7.1 |
+|---|---|
+| Phase 1 | Idle, walk và STEM run cho ba nhân vật chính và hai học sinh. |
+| Phase 2 Interactions v2 | Đập tay, tiếp đất, đỡ bạn và vẫy tay. Hai nhân vật của mỗi cảnh đôi dùng chung bảng thời lượng và hệ tọa độ ghép. Cảnh chân dung F05 dùng cặp atlas Smooth. |
+| Sprites v2 | Nhân viên, STEM ở phòng lab, diễn giả, nhận giải, khán giả, KDC giảng bài và học sinh giơ tay. |
+| Bus và side | Nội thất, hành khách, thân xe, bánh độc lập, lưng ghế, thân, ba tư thế đầu và khung kính. |
+| Nền tách lớp | Tám phòng, bục hội trường, tủ lớp học và ba bộ parallax Thông tấn xã, trường, bờ sông. |
+| F40 và F48 | Học sinh tạm biệt, hai lớp người lớn và hàng đồng đội. |
 
-Không tạo thêm nhân vật chính, không đổi áo/tóc/kính để lấp asset thiếu. Không có asset trò chơi/phim tham chiếu được tải hoặc sao chép. Placeholder V6 vẫn được giữ ở các slot chưa có tư liệu thật.
+Script kiểm từng PNG nhân vật với atlas tương ứng, rồi xuất WebP lossless và đối chiếu kênh alpha. Manifest giữ lưới, neo, vùng alpha, thứ tự phát, thời lượng và metadata ghép đôi. [Script import](../scripts/import-v7.py) · [Manifest](../config/sprites-v7.js)
+
+Để nạp lại hai gói vào source, chạy lệnh sau từ thư mục dự án với Pillow hỗ trợ WebP.
+
+```powershell
+python scripts/import-v7.py --phase1 "$env:USERPROFILE/Downloads/YEP_V7_Phase1(1)/phase1" --phase2 "$env:USERPROFILE/Downloads/YEP_V7_Phase2_Interactions_v2/phase2"
+```
+
+Các chỉnh sửa trên bản sao runtime gồm vệt sáng ở cột trái và dải thừa chân mask tòa nhà, lưới và điểm rời trên tán cây Thông tấn xã, mảng xanh trên cột đá, phần tường và hàng rào dính dưới tán hoa trường, cùng viền tròn bánh xe. Cảnh cuối dùng khung máy cắt phần lát gạch phản chiếu ở đáy nguồn. Nền hội trường đã có sàn sạch, phần bục được vẽ từ lớp riêng.
+
+## Phần còn thiếu
+
+- Recap, bản thu thoại chính thức, logo và slide/số liệu Kick-off vẫn là các mục trống trong cấu hình media. Trình phát dùng nội dung sẵn có cho các mục đó. [Cấu hình media](../config/media.js)
+- Bộ HQ, cầu và các nền ngoài phạm vi gói mới tiếp tục dùng ảnh nền gốc. Bộ tách lớp cửa sổ có ba tư thế đầu tác giả cung cấp. Mắt và tóc đổi cùng tư thế đầu.
+- F31–F34 tiếp tục dùng các nhóm nhân vật theo bố cục kịch bản. Các frame khán giả là ảnh theo hàng và được chia thành ba vùng thời gian để lệch pha vỗ tay.

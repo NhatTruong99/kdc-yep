@@ -21,18 +21,19 @@ export class DrivingCamera {
       * (1 - MathUtils.smoothstep(time - crossing, -.32, .15)) : 0;
     const incoming = kind === 'diamond'
       ? (1 - settle(time - 74.1, 3.25)) * (1 - MathUtils.smoothstep(time, 75.27, 76.1)) : 0;
-    this.pan = coach ? MathUtils.smoothstep(time, ...path.pan) + incoming : 0;
+    const yaw = coach ? MathUtils.smoothstep(time, ...path.pan) : 0;
+    this.pan = incoming + (kind === 'diamond' ? -yaw : yaw);
     const portal = kind === 'tunnel' ? settle(time - 279, 4) : 0;
     const chase = kind === 'entrance' ? 1 - MathUtils.smoothstep(time, 250.7, 252) : 0;
     const eye = path.eye + bob + chase * 1.18 + portal * .54;
-    const ahead = 8 + .38 * speed;
+    const ahead = coach ? 12 + .22 * speed : 8 + .38 * speed;
     spline.point(distance, lane - 2.4 * chase, eye, camera.position);
-    const pitch = coach ? .01 + .34 * approach : -.057 + .129 * portal + .066 * chase;
+    const pitch = coach ? .01 + .23 * approach : -.057 + .129 * portal + .066 * chase;
     spline.point(distance + ahead, lane * .94, eye + pitch * ahead, target);
     camera.lookAt(target);
     camera.rotateY(-this.pan * Math.PI / 2);
-    camera.rotateZ(MathUtils.clamp(turn * .21, -.035, .035));
-    camera.fov = 62 + 9 * approach - 16 * portal * (1 - MathUtils.smoothstep(time, 285, 287));
+    camera.rotateZ(coach ? MathUtils.clamp(turn * .08, -.013, .013) : MathUtils.clamp(turn * .21, -.035, .035));
+    camera.fov = 62 + (coach ? 2 + 6 * approach : 0) - 16 * portal * (1 - MathUtils.smoothstep(time, 285, 287));
     camera.updateProjectionMatrix();
     camera.updateMatrixWorld();
     return this;

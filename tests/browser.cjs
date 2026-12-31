@@ -1,5 +1,6 @@
 const {chromium}=require('playwright'),fs=require('node:fs'),assert=require('node:assert/strict'),path=require('node:path');
-const {shots}=require('../timeline.json');
+require('../config/edit.js');
+const shots=YEPEdit.presentationShots(require('../timeline.json').shots);
 const finalPlayback=process.argv.includes('--final'),full=process.argv.includes('--full')||finalPlayback,base=process.env.YEP_URL||'http://localhost:4173',evidence=path.resolve(process.env.YEP_EVIDENCE||'docs/evidence');
 fs.mkdirSync(evidence,{recursive:true});
 (async()=>{
@@ -16,8 +17,16 @@ fs.mkdirSync(evidence,{recursive:true});
  await page.click('#mode');await page.waitForTimeout(350);assert.equal(await page.evaluate(()=>YEPApp.player.playing),true);await page.click('#play');const paused=await page.evaluate(()=>YEPApp.player.time);await page.waitForTimeout(200);assert.equal(await page.evaluate(()=>YEPApp.player.time),paused);checks.push('Auto mode / pause');
  await page.click('#cc');assert.equal(await page.getAttribute('#cc','aria-pressed'),'false');await page.click('#cc');checks.push('Subtitle toggle');
  await page.click('#audio');await page.click('#audio');checks.push('Audio toggle');
+ await page.waitForFunction(()=>YEPApp.sound.music.readyState>=1);
+ assert.equal(await page.evaluate(()=>YEPApp.sound.voiceSupported),false);
+ assert(await page.evaluate(()=>Math.abs(YEPApp.sound.music.duration-300)<.08));
  async function seek(t){await page.evaluate(t=>YEPApp.seek(t,{pause:true}),t);await page.waitForFunction(()=>!YEPApp.buffering);await page.waitForTimeout(80);assert(Math.abs(await page.evaluate(()=>YEPApp.player.time)-t)<.02);}
  const lateral=()=>page.evaluate(()=>YEPWebGL.info.lane??YEPWebGL.info.camera.x);
+ await seek(151);
+ await page.waitForFunction(()=>YEPApp.sound.music.paused&&Math.abs(YEPApp.sound.music.currentTime-151)<.2);
+ await page.click('#play');await page.waitForFunction(()=>!YEPApp.sound.music.paused&&Math.abs(YEPApp.sound.music.currentTime-YEPApp.player.time)<.3);
+ await page.click('#play');await page.waitForFunction(()=>YEPApp.sound.music.paused);
+ checks.push('Offline score decodes, follows seek / play / pause and reports voice disabled');
  if(full){await seek(256.5);assert(await lateral()>0);await seek(265.5);assert(await lateral()<0);await seek(283);assert(await page.evaluate(()=>YEPWebGL.info.camera.z)<-324);checks.push('Final tunnel right/left avoidance and 3D portal verified');}
  if(!full){
   await page.click('#settings');await page.selectOption('#speed','2');assert.equal(await page.evaluate(()=>YEPApp.player.speed),2);await page.selectOption('#speed','1');await page.selectOption('#quality','low');assert.equal(await page.evaluate(()=>document.getElementById('screen').width),1280);await page.selectOption('#quality','auto');await page.click('#close-options');checks.push('Playback speed and quality presets');

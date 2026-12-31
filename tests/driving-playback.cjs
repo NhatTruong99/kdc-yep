@@ -17,12 +17,13 @@ async function measure() {
     await page.goto(base + '/?pause=1&t=56.8');
     await page.waitForFunction(() => globalThis.YEPApp?.ready);
     const cuts = [];
-    for (const t of [55.7, 58.4, 74.4, 77.7, 230.4, 236, 245.5, 250, 259.9, 268.7, 277.7, 285.9]) {
+    for (const t of [55.7, 59.2, 74.4, 79.3, 230.4, 236, 245.5, 250, 259.9, 268.7, 277.7, 285.9]) {
       await page.evaluate(t => YEPApp.seek(t, { pause: true }), t);
       await page.waitForFunction(() => !YEPApp.buffering);
       await page.evaluate(async () => {
-        const index = YEP.shots.findIndex(s => s.id === YEPApp.player.scene.id);
-        await Promise.all(YEP.shots.slice(index, index + 3).map(s => YEPWebGL.prepare(s.id)));
+        const { player } = YEPApp;
+        const index = player.shots.indexOf(player.scene);
+        await Promise.all(player.shots.slice(index, index + 3).map(s => YEPWebGL.prepare(s.id)));
         await YEPWebGL.resizing;
       });
       const cut = await page.evaluate(async time => {

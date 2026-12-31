@@ -2,6 +2,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
+const { failedRequest } = require('./release-browser.cjs');
+require('../config/edit.js');
 
 const base = process.env.YEP_URL || 'http://localhost:4173';
 const output = path.resolve(process.env.YEP_EVIDENCE || 'docs/evidence/v7.2');
@@ -20,7 +22,10 @@ async function main() {
     page.on('pageerror', error => errors.push(error.message));
     page.on('console', message => { if (message.type() === 'error' || /GL_INVALID|GL_OUT_OF_MEMORY/.test(message.text())) errors.push(message.text()); });
     page.on('response', response => { if (response.status() >= 400) failures.push(`${response.status()} ${response.url()}`); });
-    page.on('requestfailed', request => failures.push(`${request.failure().errorText} ${request.url()}`));
+    page.on('requestfailed', request => {
+      const failure = failedRequest(request);
+      if (failure) failures.push(failure);
+    });
     await page.route('**/*', route => {
       if (new URL(route.request().url()).origin === new URL(base).origin) return route.continue();
       external.push(route.request().url());
@@ -37,12 +42,15 @@ async function main() {
     });
 
     async function open(params) {
+      if (page.url().startsWith(base + '/')) {
+        await page.waitForFunction(() => !YEPApp.buffering && YEPApp.assets.pending.size === 0);
+      }
       await page.goto(`${base}/?${params}&pause=1`);
       await page.waitForFunction(() => globalThis.YEPApp?.ready);
     }
     async function seek(time) {
-      await page.evaluate(t => YEPApp.seek(t, { pause: true }), time);
-      await page.waitForFunction(t => !YEPApp.buffering && YEPWebGL.info?.time === t, time, { timeout: 15000 });
+      await page.evaluate(t => YEPApp.seek(YEPEdit.toShow(t), { pause: true }), time);
+      await page.waitForFunction(t => !YEPApp.buffering && Math.abs(YEPWebGL.info?.time - t) < 1e-7, time, { timeout: 15000 });
       return page.evaluate(() => ({ ...YEPWebGL.info, playerGems: YEPApp.player.gems, error: YEPWebGL.error }));
     }
     async function pixels() {
@@ -121,7 +129,7 @@ async function main() {
       assert.deepEqual(await page.evaluate(() => [YEPWebGL.canvas.width, document.querySelector('#screen').width]), [width,width]);
     }
     for (const time of [56.33,60.3,74,80.7,230.94,238.07,245.93,288.06,289.1,291.2]) {
-      await page.evaluate(t => YEPApp.seek(t, { pause:true }), time);
+      await page.evaluate(t => YEPApp.seek(YEPEdit.toShow(t), { pause:true }), time);
       await page.waitForFunction(() => !YEPApp.buffering && !YEPWebGL.active);
       await page.locator('#screen').screenshot({ path:path.join(output, 'cut-' + time + '.png') });
     }

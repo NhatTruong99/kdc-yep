@@ -1,4 +1,17 @@
-# Bàn giao WE ARE ONE — YEP V7.1 Cinematic 3D
+# Bàn giao WE ARE ONE — YEP V7.1
+
+## Nâng cấp hoạt hình và lớp ảnh 2.5D
+
+Bản chạy nằm trong [dist](../dist/). Mở `dist/index.html` trực tiếp hoặc dùng `npm run preview` để trình chiếu qua HTTP cục bộ. HTTP dùng tuyến WebGL Cinematic hiện có. `file://` dùng đường hiển thị WebGL dự phòng của trình phát ở các cảnh được hỗ trợ.
+
+- Bộ xuất đăng ký 34 clip animation và 27 lớp ảnh, gồm Phase 1 đã cập nhật, Phase 2 Interactions v2 và phần nội dung F40/F48. Sprite dùng đồng hồ timeline, hai nhân vật cảnh đôi dùng chung frame và tọa độ ghép. [Tài nguyên và lệnh nhập lại](ASSET_GAPS.md) · [Hoạt hình](CHARACTER_ANIMATION.md)
+- Đã giữ 52 tệp khóa nội dung, 49 cảnh, 300 giây và tuyến WebGL Cinematic. Các mốc ảnh, kiểm thử tua, cache và fallback của đợt này được ghi ở đầu báo cáo kiểm thử. [Kiểm thử](TEST_REPORT.md)
+
+Ảnh PNG 1920×1080 của bản cập nhật nằm trong `test-results/v7-art/` của workspace. Bảng ảnh của đợt 2.5D trước đó được lưu cùng tài liệu. [Hồ sơ hình ảnh trước Interactions v2](evidence/v7-art/)
+
+## Hồ sơ Cinematic 3D trước đợt tích hợp 2.5D
+
+Các số liệu, MP4 và ZIP dưới đây thuộc bản bàn giao Cinematic 3D trước đó. Bản 2.5D được bàn giao dưới dạng nguồn và thư mục `dist`.
 
 ## 01. Phiên bản và phạm vi
 

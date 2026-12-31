@@ -1,13 +1,21 @@
-# Nhân vật và animation
+# Nhân vật và animation V7.1
 
-KDI: nam, polo xanh đậm. KDC: nữ, tóc đen dài, polo cam. STEM Town: nam tóc đen, polo đen, không kính. Asset gốc được giữ nguyên.
+KDI mặc polo xanh đậm, KDC mặc polo cam, STEM Town mặc polo đen. Các sprite dùng neo tác giả và một hệ số tỉ lệ cố định trong mỗi clip. Chiều cao hiển thị chuẩn của cả ba là 240 px ở F09, 244 px ở F16 và 310 px ở F48.
 
-`config/characters.js` ghi kích thước và visible bounds lấy từ alpha > 90/255, loại vùng trong suốt và phần bóng mờ. CharacterController crop theo bounds, scale theo chiều cao hiển thị, neo ở chân, giữ tỷ lệ ngang/dọc. `characterBaseHeight=220`; F09 dùng cùng 240 px, F16 cùng 244 px. Nhân vật nhỏ hơn trong phòng, lớp, sân khấu theo phối cảnh. Tư thế nhảy/ngồi không bị ép bằng chiều cao đứng.
+| Nhóm | Cách chọn frame |
+|---|---|
+| Idle Phase 1 | 3 frame cho người lớn, giữ 820 / 690 / 90 ms. Hai học sinh có 2 frame, giữ 800 / 700 ms. Độ lệch pha lấy từ `clip.json`. |
+| Walk/run Phase 1 | Walk người lớn và STEM run có 6 frame mỗi clip, walk học sinh có 4. Quãng đường mỗi vòng lấy từ `cycleDistancePx`, quy đổi theo tỷ lệ sprite trên màn hình. Neo dọc giữ nguyên qua hai pha bay của STEM. |
+| F04–F09 | Cảnh cận và đoạn lơ lửng dùng atlas `assets/v7/portrait/pair-hd.png`. Điểm mắt được căn theo ảnh thật trong `config/edit.js`. Cặp nhân vật vỗ tay ở 39,76 s tại điểm `(297, 55)`, hạ xuống từ 39,88 s, chạm sân ở 40,43 s và đứng chính diện từ 40,63 s. F08 và F09 dùng chung vị trí, tỷ lệ và đồng hồ idle. |
+| F42 | Hai nhân vật dùng chung lịch 420 / 300 / 330 / 500 ms từ mốc 241,20 s trên timeline nguồn, sau đó giữ tư thế cuối. Tay chạm tại frame 02 và 03. |
+| Wave | 3 frame theo thứ tự 01 → 02 → 03 → 02, vòng lặp 540 ms tại F17, F34, F35, F40 và F48. F35 đặt STEM sau lớp kính của xe. |
+| Sprites v2 | Nhân viên, STEM lab, diễn giả, nhận giải, khán giả, KDC giảng và học sinh giơ tay dùng `durationsMs` và `loop` theo manifest. |
+| F40 và F48 | KDI và KDC bắt đầu clip vẫy ở 229,40 s tại F40, trong khi học sinh tiếp tục vòng 800 ms. Hàng đồng đội F48 dùng vòng 800 ms và neo `(642, 243)`. |
 
-Spritesheet `art/walk.png`: 4 hàng × 4 pha; hàng 0 KDI, 1 KDC, 2 STEM Town, 3 học sinh. Bounds từng ô được đo riêng. Chọn pha theo quãng đường / chiều dài sải, dừng khi vận tốc bằng 0. Không nhân bản frame để báo đủ 8–12 frame.
+Ở F06–F08 và F42, KDI được vẽ trước tại `(0, 0)`, rồi KDC tại `(210, 0)` trên khung tham chiếu 594×384. Tỉ lệ áp dụng cho cả ô 384×384 và các tọa độ ghép. Hai clip của cặp giữ hướng mặt từ ảnh gốc.
 
-Trạng thái có dùng: idle/talk (thở nhẹ), walk/run (4 pha), anticipation/highFive/land (pose sẵn + quỹ đạo), fall, wave (pose), receiveAward/raiseCertificate (pose + chuyển động). State được sample theo thời gian tuyệt đối. `wave`, `highFive`, `raiseCertificate` chưa phải clip nhiều frame đầy đủ. Chớp mắt, tóc, xoay người liên tục, rig tay/chân và handoff bằng thật: chờ sprite/rig.
+Phase 1 có 11 clip và 45 frame so với 62 frame trong prompt. Bộ giao thiếu một nhịp idle ở mỗi nhân vật, hai nhịp walk ở mỗi nhân vật và hai nhịp STEM run. Hai clip idle học sinh có hai dáng mở mắt. Phase 2 có đủ 9 clip và 31 frame. Các PNG ghép duyệt của F06–F07 và F42 khớp từng pixel với hai lớp nhân vật nguồn. Ba điểm chạm có alpha trên cả hai lớp tại tọa độ ghi trong `contacts.json`.
 
-Ảnh đứng và wave chính không bị flip để bảo toàn chữ áo. Walk dùng sprite nghiêng không có chữ đọc được. Bus giữ bố cục ghép ghế/người/kính gốc; không cắt nhân vật đứng để giả ngồi.
+Tại tòa nhà, tuyến của đoàn vẫn dùng `BuildingNavigation` trong hành lang x=808–1182. Mask cột và cầu thang được vẽ sau đoàn. Ở hội trường, bục đi trước khán giả, phía sau ba người quay lưng và thanh chắn gần máy quay. Trong lớp học, ba dáng của học sinh ở giữa dùng chung một sprite sheet và được căn theo mặt bàn. Khi cửa hầm F47 mở, ba nhân vật đứng trước cửa và mờ dần theo luồng sáng.
 
-Đường đoàn học sinh nằm trong khoảng hành lang world x=808–1182, nối các landing và hai nhánh cầu thang, có delay và formation riêng. Bounds/path/anchor bật trong developer để rà clip. Chưa có va chạm vật lý tổng quát; dùng đường đi có kiểm soát cho kịch bản cố định.
+Mỗi frame được tính từ thời gian trên timeline hoặc quãng đường suy ra từ thời gian. Bộ nạp dùng manifest JavaScript cục bộ, nạp trước hai cảnh và dùng ảnh gốc khi atlas hoặc lớp phụ bị thiếu. [Render](../engine.js) · [Bộ phát](../src/visual.js) · [Manifest](../config/sprites-v7.js)

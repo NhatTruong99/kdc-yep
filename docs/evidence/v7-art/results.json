@@ -1,0 +1,269 @@
+{
+  "browser": "159.0.4402.78",
+  "build": {
+    "version": "7.1.0",
+    "builtAt": "2026-12-31T02:15:39.043Z",
+    "storySource": "ffabdf4",
+    "duration": 300,
+    "scenes": 49
+  },
+  "fallbackVerified": true,
+  "reports": [
+    {
+      "protocol": "HTTP",
+      "boundaries": 98,
+      "maxCacheBytes": 251596300,
+      "repeatedFrames": [
+        {
+          "time": 32.7,
+          "mean": 0.03293981481481482,
+          "fraction": 0.00040123456790123454
+        },
+        {
+          "time": 41.2,
+          "mean": 0.03389146090534979,
+          "fraction": 0.0004089506172839506
+        },
+        {
+          "time": 52.5,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 86.1,
+          "mean": 0.149619341563786,
+          "fraction": 0.0023559670781893006
+        },
+        {
+          "time": 97.5,
+          "mean": 0.13771862139917695,
+          "fraction": 0.0014248971193415638
+        },
+        {
+          "time": 150,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 171.5,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 189,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 228.5,
+          "mean": 0.198125,
+          "fraction": 0.002698045267489712
+        },
+        {
+          "time": 294,
+          "mean": 0,
+          "fraction": 0
+        }
+      ],
+      "captures": [
+        {
+          "id": "F06",
+          "time": 32.7,
+          "filename": "F06-32.7s.png",
+          "sha256": "11ab9ca9ad34c2496fe60c6d7e01ad3d1a3e53642eeaa9626400184a2c2c671b"
+        },
+        {
+          "id": "F08",
+          "time": 41.2,
+          "filename": "F08-41.2s.png",
+          "sha256": "7f400d178eed97ee59415d55eeb17f70e0d6cd99f41532a8800706c9627d48de"
+        },
+        {
+          "id": "F08",
+          "time": 44.5,
+          "filename": "F08-44.5s.png",
+          "sha256": "9f7ace7924c23c9998e060affdda611e1f7792e625e77bb84b8b3371388b1ebc"
+        },
+        {
+          "id": "F09",
+          "time": 48,
+          "filename": "F09-48.0s.png",
+          "sha256": "529126253c1c986aeac8dca1f380bb81ef782c12e0c1a4709db2202f1cbc6819"
+        },
+        {
+          "id": "F10",
+          "time": 52.5,
+          "filename": "F10-52.5s.png",
+          "sha256": "b1d7425509ca26f7263a47a0786a2b30b81c840187313ae9e55757a5afbb3a06"
+        },
+        {
+          "id": "F12",
+          "time": 63,
+          "filename": "F12-63.0s.png",
+          "sha256": "18401db2672a57ea43d646de728a61a3e5ef5a37d260c8867cf5bb4f991f527c"
+        },
+        {
+          "id": "F15",
+          "time": 82,
+          "filename": "F15-82.0s.png",
+          "sha256": "2d736999ad067bf4b0026594c2d7dbdd5dd0f699dc844d4204f139c72b3beab6"
+        },
+        {
+          "id": "F17",
+          "time": 92,
+          "filename": "F17-92.0s.png",
+          "sha256": "855cbb95560ab5de87902464705e5f50ddd7daacfa3024df628b5f094efc7f28"
+        },
+        {
+          "id": "F18",
+          "time": 97.5,
+          "filename": "F18-97.5s.png",
+          "sha256": "61e847edf035037990868688f41b8f53a7ed13f054c4a0a5ef570a0727b8ff08"
+        },
+        {
+          "id": "F21",
+          "time": 114,
+          "filename": "F21-114.0s.png",
+          "sha256": "70333de35f584f1fde56b7a4d06cbda0e5964fd70b887239fce604c35e40e845"
+        },
+        {
+          "id": "F27",
+          "time": 150,
+          "filename": "F27-150.0s.png",
+          "sha256": "71d37015028e669e90d4ee2a7b5b70f8a0dfcc3cc4bf634b858e3d6173c3b2d8"
+        },
+        {
+          "id": "F32",
+          "time": 171.5,
+          "filename": "F32-171.5s.png",
+          "sha256": "e9377a9837f50aa111d6e2c18d4676bacbdeb88415750ff9c2ad68948a81d7bc"
+        },
+        {
+          "id": "F33",
+          "time": 180,
+          "filename": "F33-180.0s.png",
+          "sha256": "75a563dee3ba80c54a03dc230bf35089f7669ba18085b33e95d59a8a55aaa251"
+        },
+        {
+          "id": "F34",
+          "time": 189,
+          "filename": "F34-189.0s.png",
+          "sha256": "b48c6089b31a1b1d8c7ac8d1f79d89f5c407255fcad1d78c0b68555919179436"
+        },
+        {
+          "id": "F37",
+          "time": 208,
+          "filename": "F37-208.0s.png",
+          "sha256": "18af532d37422bacaba1fff0eba4bdd2575dae038082ed9be53b7836919657f8"
+        },
+        {
+          "id": "F38",
+          "time": 215,
+          "filename": "F38-215.0s.png",
+          "sha256": "adc05503ccc7b0fe5718a8b93ee8e0a2327e1b2ecca479a7435a987dc50dc087"
+        },
+        {
+          "id": "F40",
+          "time": 228.5,
+          "filename": "F40-228.5s.png",
+          "sha256": "0ce7f67b697b4660f823f794b5efa6d71aff3c5c2c873d03476c3795d8c6e265"
+        },
+        {
+          "id": "F40",
+          "time": 230,
+          "filename": "F40-230.0s.png",
+          "sha256": "455aa00842e435560d43f69edd41a2719bb1293d9cf807f5952571fc07fb6120"
+        },
+        {
+          "id": "F42",
+          "time": 242,
+          "filename": "F42-242.0s.png",
+          "sha256": "54a0327aa475d16f34a1766cc8f6f6cb75392c06e8a8e0076af069897cbb49ec"
+        },
+        {
+          "id": "F48",
+          "time": 294,
+          "filename": "F48-294.0s.png",
+          "sha256": "094d1ea6445dbb43e970c6f08e310e4aef5d6a79ace8cb7cb39297a1a9705093"
+        }
+      ],
+      "webgl": {
+        "active": true,
+        "backend": "3d"
+      },
+      "cinematic": {
+        "F14": "3d",
+        "F41": "3d",
+        "F43": "3d",
+        "F44": "3d",
+        "F45": "3d",
+        "F46": "3d",
+        "F47": "3d"
+      },
+      "v7Requests": 66
+    },
+    {
+      "protocol": "file",
+      "boundaries": 98,
+      "maxCacheBytes": 251596300,
+      "repeatedFrames": [
+        {
+          "time": 32.7,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 41.2,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 52.5,
+          "mean": 0.1454809670781893,
+          "fraction": 0.002425411522633745
+        },
+        {
+          "time": 86.1,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 97.5,
+          "mean": 0.0005169753086419753,
+          "fraction": 0
+        },
+        {
+          "time": 150,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 171.5,
+          "mean": 0.05645833333333333,
+          "fraction": 0.000684156378600823
+        },
+        {
+          "time": 189,
+          "mean": 0.05645576131687243,
+          "fraction": 0.000684156378600823
+        },
+        {
+          "time": 228.5,
+          "mean": 0,
+          "fraction": 0
+        },
+        {
+          "time": 294,
+          "mean": 0,
+          "fraction": 0
+        }
+      ],
+      "captures": [],
+      "webgl": {
+        "active": true,
+        "backend": "legacy"
+      },
+      "v7Requests": 66
+    }
+  ]
+}

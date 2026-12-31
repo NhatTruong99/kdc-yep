@@ -1,4 +1,36 @@
-# Báo cáo kiểm thử V7.1 · Phiên 3
+# Báo cáo kiểm thử V7.1
+
+## Ảnh nguồn Phase 1 và Phase 2 Interactions v2
+
+- 20 atlas WebP giữ nguyên alpha và RGB tại mọi pixel có alpha. Cả 20 GIF xem thử khớp thời lượng trong `clip.json`.
+- Ảnh ghép dùng để duyệt F06–F07 và F42 trùng từng pixel với ảnh ghép lại từ hai PNG nhân vật. Điểm chạm ở F06–F07/03 và F42/02–03 nằm trên phần có alpha của cả hai lớp.
+- Phase 1 có 45 frame trong 11 clip. Phase 2 có 31 frame trong 9 clip. [Đối chiếu với prompt](CHARACTER_ANIMATION.md)
+- Bản build qua 16 unit test và kiểm tra cú pháp 47 tệp JavaScript. Edge chạy 98 lượt tua ranh giới trên mỗi giao thức HTTP và `file://` với 0 lỗi trình duyệt trong hai lượt chính. Bài kiểm xác nhận thứ tự frame, mốc tia sáng, các khung hình sau khi tua lại và fallback khi thiếu atlas đập tay hoặc mask tòa nhà. Báo cáo và 26 ảnh chụp được ghi vào `test-results/v7-art/`.
+
+## Lượt kiểm thử 2.5D với atlas trước Interactions v2
+
+Bài kiểm trên Edge dùng bản build `dist` qua HTTP loopback và `file://`. Mỗi lượt tua đến đầu cảnh theo thứ tự thuận và điểm trước khi hết cảnh theo thứ tự ngược. Năm cặp kiểm tra lặp gồm F06↔F08, F10↔F16, F18↔F27, F32↔F34 và F40↔F48. Mỗi cặp đối chiếu khung ở cả hai đầu sau khi quay lại cùng timestamp.
+
+| Kiểm tra | Kết quả bản build cuối |
+|---|---|
+| Check, lint, test, build | PASS. 52 tệp khóa, 49 cảnh, 300 giây, 46 tệp JavaScript qua kiểm tra cú pháp và 13/13 unit test. |
+| Edge 159.0.4402.78 | 98 lượt tua ranh giới trên mỗi giao thức. 66/66 tệp V7 được yêu cầu theo cảnh. 0 lỗi console, 0 phản hồi HTTP lỗi và 0 tài nguyên thiếu trong hai lượt chính. |
+| Lặp lại cùng mốc | 20/20 lần trong dung sai. 11 lần trùng từng pixel và sai lệch trung bình lớn nhất là 0,1981 trên thang 255. |
+| Cache ảnh đã giải mã | Tối đa 239,94 MiB sau mỗi lần nạp trước và trim. Các cảnh phòng chỉ nạp nền cũ khi lớp mới bị lỗi. |
+| WebGL | F11A, F14, F41, F43 và F44–F47 dùng Cinematic 3D qua HTTP. F11A qua `file://` dùng WebGL dự phòng. |
+| Fallback | Qua hai phép thử chủ động làm lỗi atlas high-five và mask tòa nhà. Trình phát dùng sprite hoặc nền gốc tương ứng. |
+| Tương tác | Qua 22 kiểm tra trong bộ test trình duyệt hiện có, gồm Auto/Explore, cuộn, bàn phím, giữ nút, tua, tốc độ, chất lượng, toàn màn hình, phụ đề và âm thanh. Kiểm thêm thao tác kéo bằng chạm trên Edge. |
+| Phát liên tục 2× qua HTTP | Qua đủ 49 cảnh theo thứ tự, tự dừng ở 300 s, thu đủ sáu viên đá. Âm thanh ở trạng thái bật và trình duyệt ghi 0 lỗi. Cache ảnh khi kết thúc là 234,69 MiB. |
+
+[Kết quả HTTP và file, kèm hash 20 PNG](evidence/v7-art/results.json) · [Kết quả tương tác](evidence/v7-art/interaction.json) · [Kết quả phát liên tục 2×](evidence/v7-art/playback.json)
+
+20 ảnh được chụp ở 1920×1080 và rà trực quan. Các lượt rà ảnh dẫn đến sửa mất nền khi mở trực tiếp F08, vị trí bục ở F32, chart so với màn chiếu, mép tủ che KDC, học sinh giơ tay bị chồng ở F38 và thứ tự xe so với bồn cây ở F29/F35. Ở F35, chỉ STEM vẫy trong xe khi KDI và KDC đã ở ngoài. Các bản sửa nguồn ảnh còn xử lý vật liệu bám dưới tán hoa và vết sáng ở các mép mask.
+
+[Ảnh 1–5](evidence/v7-art/review-1.jpg) · [Ảnh 6–10](evidence/v7-art/review-2.jpg) · [Ảnh 11–15](evidence/v7-art/review-3.jpg) · [Ảnh 16–20](evidence/v7-art/review-4.jpg) · [Các mốc bổ sung](evidence/v7-art/review-extra.jpg)
+
+Chạy lại bằng `npm run check`, `npm run lint`, `npm test`, `npm run build` và `node tests/sprites-v7-browser.cjs`. Kết quả và ảnh gốc được ghi vào `test-results/v7-art/` theo mặc định. Có thể chọn thư mục khác bằng biến `YEP_V7_EVIDENCE`.
+
+## Hồ sơ kiểm thử Cinematic 3D trước đợt tích hợp 2.5D
 
 Các báo cáo release ghi `builtAt` từ `dist/BUILD.json`. Môi trường Windows build 26300, Edge 159 headless, Node.js 24.22.1, WebGL2 trên Intel UHD/ANGLE D3D11. Playwright chặn request khác origin loopback, tắt service worker, ghi lỗi console, request thất bại và phản hồi HTTP lỗi.
 

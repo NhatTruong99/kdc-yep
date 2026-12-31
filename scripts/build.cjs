@@ -4,6 +4,8 @@ fs.rmSync(target,{recursive:true,force:true});
 fs.mkdirSync(target,{recursive:true});
 const entries=['index.html','layers.html','layers.js','data.js','preview.js','engine.js','road.js','sound.js','timeline.json','YEP_V6.srt','README.md','start.bat','start.command','art','background','characters','vehicles','fx','props','media','ui','layouts','config','vendor'];
 for(const entry of entries)fs.cpSync(entry,path.join(target,entry),{recursive:true});
+fs.cpSync('assets/v7',path.join(target,'assets/v7'),{recursive:true});
+for(const folder of ['audio','fonts'])fs.cpSync('assets/'+folder,path.join(target,'assets',folder),{recursive:true});
 // The asset transfer and Blender sources stay outside the standalone show.
 for(const folder of ['models','textures','environments','decals']){
  const entry=path.join('assets','driving-3d',folder);

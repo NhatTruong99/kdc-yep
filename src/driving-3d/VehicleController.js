@@ -25,9 +25,10 @@ export class VehicleController {
       const crossing = this.kind === 'coast' ? 58.84 - start : 3;
       const progress = Math.min(1, t / crossing);
       const after = Math.max(0, t - crossing);
-      const crossingSpeed = 2.4 * gate / crossing;
-      return gate * (.3 * progress + .7 * progress ** 3) + 15 * after
-        + (crossingSpeed - 15) * (1 - Math.exp(-3.5 * after)) / 3.5;
+      const crossingSpeed = 2.2 * gate / crossing;
+      const cruise = 13.5;
+      return gate * (.4 * progress + .6 * Math.max(0,progress) ** 3) + cruise * after
+        + (crossingSpeed - cruise) * -Math.expm1(-2.4 * after) / 2.4;
     }
     if (stop) return 10 * (t - ramp(t, stop[0] - start) + ramp(time - stop[1], 1.45));
     if (this.kind === 'entrance') return t * speed + 6 * ramp(t - 4, 2);
@@ -37,7 +38,7 @@ export class VehicleController {
   }
 
   laneAt(time) {
-    if (this.coach) return .11 * Math.sin((time - this.path.start) * 2.1);
+    if (this.coach) return .052 * Math.sin((time - this.path.start) * 1.65);
     if (this.kind !== 'tunnel') return 0;
     const elapsed = time - this.path.start;
     if (elapsed < 9) return 1.72 * ease(0, 3.2, elapsed) * (1 - ease(5.5, 9, elapsed));
@@ -49,12 +50,14 @@ export class VehicleController {
   sample(time) {
     const state = this.state;
     state.distance = this.distanceAt(time);
-    state.speed = Math.max(0, (this.distanceAt(time + .001) - this.distanceAt(time - .001)) * 500);
+    const rate = this.coach ? globalThis.YEPEdit?.sourceRate(this.path.start + .01) ?? 1 : 1;
+    state.speed = Math.max(0, (this.distanceAt(time + .001) - this.distanceAt(time - .001)) * 500 * rate);
     state.lane = this.laneAt(time);
     state.yaw = this.spline.yaw(state.distance);
     state.turn = this.spline.yaw(state.distance + 9) - state.yaw
       - (this.laneAt(time + .18) - this.laneAt(time - .18)) * .22;
-    state.bob = .009 * Math.sin(state.distance * 1.3) + .003 * Math.sin(state.distance * 3.7);
+    state.bob = this.coach ? .004 * Math.sin(state.distance * .72) :
+      .009 * Math.sin(state.distance * 1.3) + .003 * Math.sin(state.distance * 3.7);
     this.spline.point(state.distance, state.lane, state.bob, state.position);
     return state;
   }

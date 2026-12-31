@@ -3,6 +3,17 @@ const { spawn } = require('node:child_process');
 const { chromium } = require('playwright');
 const path = require('node:path');
 
+function failedRequest(request) {
+  const error = request.failure().errorText;
+  const url = request.url();
+  // Chromium cancels an in-flight range when the score seeks or the page navigates.
+  const scorePath = '/assets/audio/music/we-are-one.mp3';
+  const { protocol, pathname } = new URL(url);
+  if (error === 'net::ERR_ABORTED' && request.resourceType() === 'media' &&
+      (pathname === scorePath || (protocol === 'file:' && pathname.endsWith(scorePath)))) return null;
+  return `${error} ${url}`;
+}
+
 async function serve(root, launcher = path.resolve(root, 'scripts/server.cjs')) {
   const directory = path.resolve(root);
   const server = spawn(process.execPath, [launcher, directory], {
@@ -42,7 +53,10 @@ async function open(browser, base, query = '', instrumentAudio = false) {
     if (status >= 400) network.failures.push(`${status} ${response.url()}`);
     else if (status < 300) received.add(new URL(response.url()).pathname.slice(1));
   });
-  page.on('requestfailed', request => network.failures.push(`${request.failure().errorText} ${request.url()}`));
+  page.on('requestfailed', request => {
+    const failure = failedRequest(request);
+    if (failure) network.failures.push(failure);
+  });
   if (instrumentAudio) await page.addInitScript(() => {
     const createGain = AudioContext.prototype.createGain;
     AudioContext.prototype.createGain = function () {
@@ -78,4 +92,4 @@ async function withBrowser(root, run) {
   }
 }
 
-module.exports = { serve, open, assertClean, withBrowser };
+module.exports = { serve, open, assertClean, withBrowser, failedRequest };

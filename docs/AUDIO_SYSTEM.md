@@ -1,15 +1,7 @@
 # Âm thanh
 
-Không nhạc nền. Không truy cập API/âm thanh ngoài mạng.
+`assets/audio/music/we-are-one.mp3` là nhạc nền dài 300 giây, với các đoạn chuyển màu phối khí được phối chồng 2.35–4.00 giây trong tệp. `sound.js` điều khiển một trình phát nhạc duy nhất theo đồng hồ trình chiếu khi bắt đầu, dừng, tua, phát lại, đổi tốc độ hoặc chuyển tab. MP3 và các tài nguyên khác được đóng gói cùng `dist/`. [Nguồn và mốc nhạc](../assets/audio/music/README.md)
 
-Web Audio có master và 6 bus: voice, ambience, vehicle, footsteps, UI, effects. Gain cấu hình trong `config/experience.js`; environmental audio crossfade bằng setTargetAtTime, giảm ambience khi có thoại. Wind/noise/engine hoạt động liên tục theo scene; SFX hit, land, cửa, bước, chuông, applause, rush, đá và click được tổng hợp từ oscillator/noise. Panning stereo cho crowd/vật phẩm. Engine pitch thay đổi nhẹ theo hành trình. Đây là sound design procedural, chưa thay thế chất lượng bộ thu âm riêng cho từng vật thể.
+Web Audio có các kênh ambience, động cơ, bước chân, UI và hiệu ứng. Mốc cue lấy theo đồng hồ trình chiếu hoặc được quy đổi từ mốc hoạt hình. Hiệu ứng gồm tiếng lướt, ảnh chạm vị trí, bấm máy, cửa xe, tiếp đất, chuông, đá phát sáng, âm thanh dâng trước cửa hầm, impact và vỗ tay tổng hợp. Âm nền mưa, đường ven biển và động cơ giảm hoặc tăng dần theo cảnh. Gain từng kênh đặt trong `config/experience.js`.
 
-Pause/mute/seek/đổi cảnh hủy nguồn one-shot đang schedule; file voice và speech cũng dừng. Nguồn tự disconnect khi kết thúc. Seek không replay hàng loạt cue đã đi qua. Tốc độ phát được truyền sang file voice/giọng và lịch footsteps. Không đảm bảo time-stretch chất lượng phòng thu.
-
-Thoại mặc định dùng giọng `vi-VN` có `localService=true`. Nếu máy không có, vẫn giữ phụ đề và SFX; không dùng giọng mạng để giả offline. Muốn bảo đảm tiếng Việt, điền voice file đã duyệt trong `config/media.js`:
-
-```js
-voice: [{ id: 'F19-0', src: 'media/voice/F19-0.wav' }]
-```
-
-ID là scene + thứ tự line từ 0. Thời lượng theo start/end conversation hoặc voiceStart/voiceEnd của timeline. Audio file được pause/seek theo master. File voice dùng HTMLAudio volume tổng hợp master×voice; chưa đi qua node ducking/panner của Web Audio. Không có bản thu chính thức trong bộ source này.
+Phụ đề và hội thoại dùng bộ vẽ Canvas độc lập. Recap MP4 được phát với track tiếng ở chế độ mute. Nút âm thanh trên thanh điều khiển bật hoặc tắt nhạc nền, SFX và ambience cùng lúc.
