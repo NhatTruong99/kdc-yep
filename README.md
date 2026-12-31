@@ -50,6 +50,8 @@ npm run preview
 
 `dev`/`preview` mặc định localhost:4173, tự chọn cổng kế nếu bận. `dist/` là bản trình chiếu độc lập. Copy toàn bộ `dist` sang máy sự kiện và mở `dist/start.bat` để dùng Cinematic 3D offline. `npm run lint` kiểm tra cú pháp JavaScript bằng Node.
 
+Khi deploy trên Vercel, đặt Root Directory ở gốc repo. `vercel.json` cài cả devDependencies để có esbuild, chạy `npm run build` và xuất bản `dist/`.
+
 Browser tests dùng Playwright với Edge đã cài trên Windows; chạy `node tests/browser.cjs --full` để kiểm tra ba lần phát (1×, 2×, 2×). Test phát dài tạo kết quả trong docs/evidence. Xem báo cáo để biết chính xác những gì đã được kiểm chứng.
 
 ## Cấu hình và tư liệu

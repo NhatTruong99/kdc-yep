@@ -1,0 +1,5 @@
+# The story lock verifies the exact bytes of these files.
+/timeline.json text eol=lf
+/data.js text eol=lf
+/YEP_V6.srt text eol=lf
+/layouts/*.json text eol=lf
